@@ -7,7 +7,6 @@ OUT = Path("materials")
 SIZE = 512
 SEED = 1172026
 
-# Periodic Fourier-filtered noise gives seamless opposite edges.
 def periodic_noise(rng, size, max_freq):
     white = rng.normal(0.0, 1.0, (size, size))
     fy = np.fft.fftfreq(size) * size
@@ -21,103 +20,148 @@ def periodic_noise(rng, size, max_freq):
     return field.astype(np.float32)
 
 BASE = {
-    "grass_1": (76,108,51), "grass_2": (87,112,58), "grass_3": (63,94,46),
-    "dirt_1": (112,82,56), "dirt_2": (96,71,51), "gravel": (119,113,99),
-    "rock_1": (119,116,106), "rock_2": (105,102,96), "rock_3": (126,121,111),
-    "rock_4": (97,98,94), "rock_5": (135,126,110), "rock_6": (112,119,119), "rock_7": (123,115,101),
-    "bark": (91,62,39), "wood_grain": (126,85,51),
-    "brick_path": (124,105,83), "hd_brick": (133,91,68),
-    "sand_1": (177,153,111), "sand_2": (190,164,118), "sand_3": (164,143,104),
-    "marble_1": (160,151,137), "marble_2": (137,145,149), "marble_3": (151,138,125),
-    "hd_roof_shingles_red": (100,63,52), "hd_roof_shingles_gray": (100,105,106),
-    "hd_wood_planks_1": (118,82,54), "hd_wood_planks_2": (102,73,49),
-    "hd_stone_pattern": (120,116,107),
+    "grass_1":(76,108,51),"grass_2":(87,112,58),"grass_3":(63,94,46),
+    "dirt_1":(112,82,56),"dirt_2":(96,71,51),"gravel":(119,113,99),
+    "rock_1":(119,116,106),"rock_2":(105,102,96),"rock_3":(126,121,111),
+    "rock_4":(97,98,94),"rock_5":(135,126,110),"rock_6":(112,119,119),"rock_7":(123,115,101),
+    "bark":(91,62,39),"wood_grain":(126,85,51),"wood_grain_2":(119,79,48),"wood_grain_3":(107,70,43),
+    "brick_path":(124,105,83),"falador_path_brick":(133,112,88),"hd_brick":(133,91,68),
+    "jagged_stone_tile":(111,106,95),"lassar_undercity_tiles":(105,100,94),
+    "sand_1":(177,153,111),"sand_2":(190,164,118),"sand_3":(164,143,104),
+    "marble_1":(160,151,137),"marble_2":(137,145,149),"marble_3":(151,138,125),"marble_4":(171,166,154),
+    "hd_roof_shingles_red":(100,63,52),"hd_roof_shingles_gray":(100,105,106),
+    "hd_wood_planks_1":(118,82,54),"hd_wood_planks_2":(102,73,49),
+    "hd_stone_pattern":(120,116,107),"hd_simple_grain_wood":(120,82,51),
+    "hd_concrete":(132,129,119),"stone":(119,116,106),"smooth_stone":(143,140,130),
+    "wall_stone":(119,115,104),"hd_sand_brick":(166,139,101),
+    "hd_roof_brick_tile":(126,81,61),"cam_torum_tiles":(110,105,98),
 }
 
-def build(name, seed):
+NORMALS = {
+    "dirt_1_n":"dirt_1","dirt_2_n":"dirt_2","gravel_n":"gravel",
+    "sand_1_n":"sand_1","sand_2_n":"sand_2","sand_3_n":"sand_3",
+    **{f"rock_{i}_n":f"rock_{i}" for i in range(1,7)},
+    "brick_path_n":"brick_path","falador_path_brick_n":"falador_path_brick",
+    "jagged_stone_tile_n":"jagged_stone_tile","marble_4_n":"marble_4",
+    "bark_n":"bark","wood_grain_2_n":"wood_grain_2","wood_grain_3_n":"wood_grain_3",
+    "hd_brick_n":"hd_brick","hd_roof_shingles_n":"hd_roof_shingles_red",
+    "hd_simple_grain_wood_n":"hd_simple_grain_wood","hd_stone_pattern_n":"hd_stone_pattern",
+    "stone_n":"stone","wall_stone_n":"wall_stone",
+    "hd_wood_planks_1_n":"hd_wood_planks_1","hd_wood_planks_2_n":"hd_wood_planks_2",
+    "hd_roof_brick_tile_n":"hd_roof_brick_tile","hd_sand_brick_n":"hd_sand_brick",
+    "lassar_undercity_tile_n":"lassar_undercity_tiles","hd_concrete_n":"hd_concrete",
+}
+
+DISPLACEMENT = {
+    "rock_3_d":"rock_3","rock_4_d":"rock_4","rock_5_d":"rock_5",
+    "falador_path_brick_d":"falador_path_brick","jagged_stone_tile_d":"jagged_stone_tile",
+    "lassar_undercity_tile_d":"lassar_undercity_tiles","wood_grain_3_d":"wood_grain_3",
+    "hd_brick_d":"hd_brick","hd_roof_shingles_d":"hd_roof_shingles_red",
+    "hd_simple_grain_wood_d":"hd_simple_grain_wood","hd_stone_pattern_d":"hd_stone_pattern",
+    "hd_concrete_d":"hd_concrete",
+}
+
+def fields(name, seed):
     rng = np.random.default_rng(seed)
-    broad = periodic_noise(rng, SIZE, 6)
-    mid = periodic_noise(rng, SIZE, 22)
-    fine = periodic_noise(rng, SIZE, 75)
-    micro = periodic_noise(rng, SIZE, 175)
-    y, x = np.mgrid[0:SIZE, 0:SIZE]
-    base = np.array(BASE[name], dtype=np.float32)
-    value = 3.4*broad + 4.0*mid + 3.2*fine + 1.8*micro
-    rgb = base + value[...,None] * np.array([1.0, 0.98, 0.86])
+    return (periodic_noise(rng,SIZE,6),periodic_noise(rng,SIZE,22),
+            periodic_noise(rng,SIZE,75),periodic_noise(rng,SIZE,175))
 
+def height_field(name, seed):
+    broad,mid,fine,micro = fields(name,seed)
+    y,x=np.mgrid[0:SIZE,0:SIZE]
+    h=.20*broad+.34*mid+.30*fine+.16*micro
     if name.startswith("grass"):
-        blades = np.zeros((SIZE,SIZE), dtype=np.float32)
-        for fx, fy, phase, amp in [(13,3,.4,1.7),(19,5,1.7,1.2),(29,2,2.4,.8),(37,7,.9,.6)]:
-            blades += amp*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
-        rgb += blades[...,None]*np.array([.8,1.15,.55])
-        rgb += np.maximum(fine-.65,0)[...,None]*np.array([1.1,3.2,.25])
-        rgb -= np.maximum(-micro-1.0,0)[...,None]*np.array([1.0,1.5,.4])
-    elif name.startswith("dirt"):
-        grains = np.maximum(fine-.55,0)
-        rgb += grains[...,None]*np.array([2.5,1.9,1.1])
-        rgb -= np.maximum(-micro-.8,0)[...,None]*np.array([2.8,2.1,1.3])
-    elif name.startswith("rock") or name == "hd_stone_pattern":
-        strata = 2.4*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad*.9+mid*.25)
-        fissures = np.maximum(0, .24-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid*.7)))
-        rgb += strata[...,None]*np.array([1.0,1.0,.93])
-        rgb -= fissures[...,None]*np.array([8.0,7.5,6.5])
-        rgb += np.maximum(micro-1.1,0)[...,None]*np.array([2.2,2.0,1.5])
-    elif name == "bark":
-        grooves = np.sin(2*np.pi*x*17/SIZE + broad*1.2) + .45*np.sin(2*np.pi*x*41/SIZE+mid)
-        rgb += grooves[...,None]*np.array([4.8,3.5,2.1])
-        rgb -= np.maximum(-fine-.6,0)[...,None]*np.array([2.8,2.0,1.2])
-    elif name in ("wood_grain","hd_wood_planks_1","hd_wood_planks_2"):
-        grain = 4.8*np.sin(2*np.pi*x*13/SIZE+broad*1.15) + 2.4*np.sin(2*np.pi*x*39/SIZE+mid)
-        rgb += grain[...,None]*np.array([1.2,.92,.64])
-        if name != "wood_grain":
-            seam = np.minimum(np.mod(x,128),128-np.mod(x,128))
-            board_edge = np.clip((seam-2)/5,0,1)
-            rgb -= (1-board_edge)[...,None]*np.array([13,10,7])
-        dx = np.minimum(np.mod(x-128,256),np.mod(128-x,256))
-        dy = np.minimum(np.mod(y-128,256),np.mod(128-y,256))
-        knots = np.exp(-((dx**2)/520+(dy**2)/1700))*4.5
-        rgb -= knots[...,None]*np.array([1.0,.82,.58])
-    elif name in ("brick_path","hd_brick"):
-        row = np.floor(y/64)
-        offset = np.mod(x+np.mod(row,2)*64,128)
-        d = np.minimum.reduce([offset,128-offset,np.mod(y,64),64-np.mod(y,64)])
-        edge = np.clip((d-2)/9,0,1)
-        bevel = np.exp(-((d-5.0)**2)/12.0)
-        rgb -= (1-edge)[...,None]*np.array([27,24,20])
-        rgb += bevel[...,None]*np.array([3.0,2.3,1.5])
+        h += .12*np.sin(2*np.pi*(x*13+y*3)/SIZE)
+    elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile"):
+        h += .24*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad)
+        h += .10*np.maximum(0,.22-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid)))
+    elif "brick" in name or name in ("cam_torum_tiles","lassar_undercity_tiles"):
+        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
+        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
+        h += .45*np.clip((d-2)/10,0,1)
+    elif "wood" in name or name in ("bark","wood_grain"):
+        h += .24*np.sin(2*np.pi*x*13/SIZE+broad)
     elif name.startswith("sand"):
-        ripple = 2.8*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad*1.2+mid*.3)
-        rgb += ripple[...,None]*np.array([1.05,1.0,.82])
-        rgb += np.maximum(micro-.8,0)[...,None]*np.array([1.3,1.1,.75])
+        h += .18*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad)
     elif name.startswith("marble"):
-        vein_wave = np.sin(2*np.pi*(x*5+y*2)/SIZE+broad*2.1+mid*.4)
-        veins = np.exp(-np.abs(vein_wave)*13.0)
-        rgb += (veins*5.0)[...,None]*np.array([1.0,1.0,1.05])
-    elif name.startswith("hd_roof_shingles"):
-        row = np.floor(y/64)
-        offset = np.mod(x+np.mod(row,2)*64,128)
-        d = np.minimum.reduce([offset,128-offset,np.mod(y,64),64-np.mod(y,64)])
-        edge = np.clip((d-2)/9,0,1)
-        rgb -= (1-edge)[...,None]*np.array([28,25,22])
-        rgb += np.exp(-((d-5.0)**2)/14.0)[...,None]*np.array([2.5,2.2,1.8])
-    return Image.fromarray(np.uint8(np.clip(rgb,0,255)), "RGB")
+        h += .10*np.exp(-np.abs(np.sin(2*np.pi*(x*5+y*2)/SIZE+broad*2))*12)
+    return h.astype(np.float32)
 
-OUT.mkdir(parents=True, exist_ok=True)
-names = list(BASE)
-manifest = {
-    "project": "Gielinor Realism HD",
-    "generator": "tools/generate_textures.py",
-    "texture_size": f"{SIZE}x{SIZE}",
-    "color_space": "sRGB",
-    "method": "Original deterministic Fourier-noise procedural seamless base-color textures with material-specific detail; no third-party source assets.",
-    "materials": []
-}
-for index, name in enumerate(names):
-    path = OUT / f"{name}.png"
-    build(name, SEED+index*101).save(path, format="PNG", optimize=True)
-    manifest["materials"].append({
-        "name": name.upper(), "file": str(path),
-        "size": f"{SIZE}x{SIZE}", "license": "Original project-generated asset"
-    })
-(OUT / "manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")
-print(f"Generated {len(names)} original seamless material maps at {SIZE}x{SIZE}.")
+def color_texture(name, seed):
+    broad,mid,fine,micro=fields(name,seed)
+    y,x=np.mgrid[0:SIZE,0:SIZE]
+    base=np.array(BASE[name],dtype=np.float32)
+    value=3.4*broad+4.0*mid+3.2*fine+1.8*micro
+    rgb=base+value[...,None]*np.array([1.0,.98,.86])
+    if name.startswith("grass"):
+        blades=sum(a*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
+                   for fx,fy,phase,a in [(13,3,.4,1.7),(19,5,1.7,1.2),(29,2,2.4,.8),(37,7,.9,.6)])
+        rgb+=blades[...,None]*np.array([.8,1.15,.55])
+        rgb+=np.maximum(fine-.65,0)[...,None]*np.array([1.1,3.2,.25])
+    elif name.startswith("dirt"):
+        rgb+=np.maximum(fine-.55,0)[...,None]*np.array([2.5,1.9,1.1])
+        rgb-=np.maximum(-micro-.8,0)[...,None]*np.array([2.8,2.1,1.3])
+    elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
+        strata=2.4*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad*.9+mid*.25)
+        fissures=np.maximum(0,.24-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid*.7)))
+        rgb+=strata[...,None]*np.array([1,1,.93])-fissures[...,None]*np.array([8,7.5,6.5])
+    elif name in ("bark","wood_grain","wood_grain_2","wood_grain_3","hd_wood_planks_1","hd_wood_planks_2","hd_simple_grain_wood"):
+        grain=4.8*np.sin(2*np.pi*x*13/SIZE+broad*1.15)+2.4*np.sin(2*np.pi*x*39/SIZE+mid)
+        rgb+=grain[...,None]*np.array([1.2,.92,.64])
+        if name!="bark" and name!="wood_grain":
+            seam=np.minimum(np.mod(x,128),128-np.mod(x,128))
+            rgb-=(1-np.clip((seam-2)/5,0,1))[...,None]*np.array([13,10,7])
+    elif "brick" in name or name in ("cam_torum_tiles","lassar_undercity_tiles"):
+        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
+        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
+        edge=np.clip((d-2)/9,0,1)
+        rgb-=(1-edge)[...,None]*np.array([27,24,20])
+        rgb+=np.exp(-((d-5.0)**2)/12.0)[...,None]*np.array([3,2.3,1.5])
+    elif name.startswith("sand"):
+        ripple=2.8*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad*1.2+mid*.3)
+        rgb+=ripple[...,None]*np.array([1.05,1,.82])
+    elif name.startswith("marble"):
+        vein=np.exp(-np.abs(np.sin(2*np.pi*(x*5+y*2)/SIZE+broad*2.1+mid*.4))*13)
+        rgb+=(vein*5)[...,None]*np.array([1,1,1.05])
+    elif name.startswith("hd_roof_shingles") or name=="hd_roof_brick_tile":
+        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
+        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
+        rgb-=(1-np.clip((d-2)/9,0,1))[...,None]*np.array([28,25,22])
+    return Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")
+
+def normal_texture(height, strength=10.0):
+    dy,dx=np.gradient(height)
+    nx=-dx*strength
+    ny=dy*strength
+    nz=np.ones_like(nx)
+    length=np.sqrt(nx*nx+ny*ny+nz*nz)
+    nx,ny,nz=nx/length,ny/length,nz/length
+    rgb=np.stack([(nx*.5+.5),(ny*.5+.5),(nz*.5+.5)],axis=-1)
+    return Image.fromarray(np.uint8(np.clip(rgb*255,0,255)),"RGB")
+
+def gray_texture(height, contrast=0.18):
+    v=np.clip(.5+(height-height.mean())*contrast,0,1)
+    return Image.fromarray(np.uint8(v*255),"L")
+
+OUT.mkdir(parents=True,exist_ok=True)
+manifest={"project":"Gielinor Realism HD","generator":"tools/generate_textures.py","texture_size":f"{SIZE}x{SIZE}","color_space":"sRGB","method":"Original deterministic seamless procedural color, tangent-space normal, and height textures. No third-party source assets.","materials":[]}
+for i,name in enumerate(BASE):
+    seed=SEED+i*101
+    color_texture(name,seed).save(OUT/f"{name}.png",format="PNG",optimize=True)
+    manifest["materials"].append({"name":name.upper(),"file":f"materials/{name}.png","map":"base_color","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
+for i,(map_name,base_name) in enumerate(NORMALS.items()):
+    height=height_field(base_name,SEED+(list(BASE).index(base_name))*101)
+    normal_texture(height, strength=11.0).save(OUT/f"{map_name}.png",format="PNG",optimize=True)
+    manifest["materials"].append({"name":map_name.upper(),"file":f"materials/{map_name}.png","map":"normal","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
+for i,(map_name,base_name) in enumerate(DISPLACEMENT.items()):
+    height=height_field(base_name,SEED+(list(BASE).index(base_name))*101)
+    gray_texture(height,contrast=.24).save(OUT/f"{map_name}.png",format="PNG",optimize=True)
+    manifest["materials"].append({"name":map_name.upper(),"file":f"materials/{map_name}.png","map":"height_displacement","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
+# Existing 117 HD AO slot for Cam Torum tile materials.
+h=height_field("cam_torum_tiles",SEED+(list(BASE).index("cam_torum_tiles"))*101)
+ao=np.clip(0.78-(h-h.mean())*.16,0,1)
+(OUT/"cam_torum_tile_ao.png").write_bytes(b"")
+Image.fromarray(np.uint8(ao*255),"L").save(OUT/"cam_torum_tile_ao.png",format="PNG",optimize=True)
+manifest["materials"].append({"name":"CAM_TORUM_TILE_AO","file":"materials/cam_torum_tile_ao.png","map":"ambient_occlusion","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
+(OUT/"manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
+print(f"Generated {len(manifest['materials'])} original 512px material maps.")
