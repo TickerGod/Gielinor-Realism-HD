@@ -45,6 +45,10 @@ Use the official RuneLite client and official 117 HD plugin. Do not install exec
 
 The target is high visual quality with stable frame pacing, not maximum benchmark numbers.
 
+## 117 HD settings
+
+See [the 1080p / 60 Hz quality preset](docs/117hd-graphics-preset.md) for recommended renderer settings on the reference PC.
+
 ## Upstream references
 
 - [117 HD source and schemas](https://github.com/117HD/RLHD)
