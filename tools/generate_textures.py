@@ -95,6 +95,15 @@ def height_field(name, seed):
     broad,mid,fine,micro = fields(name,seed)
     y,x=np.mgrid[0:SIZE,0:SIZE]
     h=.34*broad+.40*mid+.20*fine+.06*micro
+    if name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
+        dist,gap,owner=cellular_detail(seed+17,64)
+        h += .10*np.sin(owner*12.9898)-.18*np.exp(-gap/1.6)
+    elif name == "gravel":
+        dist,gap,owner=cellular_detail(seed+19,16)
+        h += .08*np.clip((8.0-dist)/4.0,0,1)-.06*np.exp(-gap/1.2)
+    elif name.startswith("dirt"):
+        dist,gap,owner=cellular_detail(seed+23,32)
+        h += .05*np.clip((14.0-dist)/6.0,0,1)
     if name.startswith("grass"):
         h += .12*np.sin(2*np.pi*(x*13+y*3)/SIZE)
     elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile"):
@@ -122,6 +131,23 @@ def color_texture(name, seed):
     base=np.array(BASE[name],dtype=np.float32)
     value=2.8*broad+4.0*mid+4.0*fine+2.2*micro
     rgb=base+value[...,None]*np.array([1.0,.98,.86])
+    if name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
+        dist,gap,owner=cellular_detail(seed+17,64)
+        shade=np.sin(owner*12.9898)*4.0
+        crack=np.exp(-gap/1.5)
+        rgb+=shade[...,None]*np.array([1.0,1.0,.92])
+        rgb-=crack[...,None]*np.array([13.0,12.0,10.0])
+    elif name == "gravel":
+        dist,gap,owner=cellular_detail(seed+19,16)
+        pebble=np.clip((8.0-dist)/4.0,0,1)
+        edge=np.exp(-((dist-7.0)**2)/2.5)
+        shade=np.sin(owner*12.9898)*3.0
+        rgb+=pebble[...,None]*np.array([5.0,4.8,4.0])+shade[...,None]*np.array([.7,.7,.6])
+        rgb-=edge[...,None]*np.array([5.0,4.7,4.0])
+    elif name.startswith("dirt"):
+        dist,gap,owner=cellular_detail(seed+23,32)
+        clod=np.clip((14.0-dist)/6.0,0,1)
+        rgb+=clod[...,None]*np.array([3.0,2.4,1.6])
     if name.startswith("grass"):
         blades=sum(a*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
                    for fx,fy,phase,a in [(13,3,.4,1.7),(19,5,1.7,1.2),(29,2,2.4,.8),(37,7,.9,.6)])
