@@ -72,7 +72,7 @@ jobs:
           fi
       - name: Package resource pack
         run: |
-          zip -r Gielinor-Realism-HD.zip pack.properties materials -x "materials/README.md" -x "materials/licenses.txt"
+          zip -r Gielinor-Realism-HD.zip pack.properties licenses.txt materials -x "materials/README.md" -x "materials/licenses.txt"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: Gielinor-Realism-HD-resource-pack
