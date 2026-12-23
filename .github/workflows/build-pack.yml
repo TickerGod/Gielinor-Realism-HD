@@ -42,25 +42,37 @@ jobs:
                   assert im.mode in ("RGB", "L"), (path, im.mode)
               print(f"OK {path}")
           PY
-      - name: Publish generated assets without branch races
+      - name: Publish generated assets with safe retry
         run: |
           mkdir -p /tmp/gielinor-generated
           cp materials/*.png materials/manifest.json /tmp/gielinor-generated/
-          git fetch origin main
-          git reset --hard origin/main
-          cp /tmp/gielinor-generated/* materials/
-          git add materials/*.png materials/manifest.json
-          if git diff --cached --quiet; then
-            echo "Generated assets already match main."
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pushed=false
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/gielinor-generated/* materials/
+            git add materials/*.png materials/manifest.json
+            if git diff --cached --quiet; then
+              echo "Generated assets already match main."
+              pushed=true
+              break
+            fi
             git commit -m "Build original 512px material textures [skip ci]"
-            git push origin HEAD:main
+            if git push origin HEAD:main; then
+              pushed=true
+              break
+            fi
+            echo "Main moved during push; retrying from latest main (attempt $attempt)."
+          done
+          if [ "$pushed" != true ]; then
+            echo "Could not publish generated assets after three attempts."
+            exit 1
           fi
       - name: Package resource pack
         run: |
-          zip -r Gielinor-Realism-HD.zip pack.properties materials -x "materials/README.md"
+          zip -r Gielinor-Realism-HD.zip pack.properties materials -x "materials/README.md" -x "materials/licenses.txt"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: Gielinor-Realism-HD-resource-pack
