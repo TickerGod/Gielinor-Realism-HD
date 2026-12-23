@@ -19,6 +19,31 @@ def periodic_noise(rng, size, max_freq):
     field /= field.std() + 1e-6
     return field.astype(np.float32)
 
+def cellular_detail(seed, cell_size):
+    # Periodic Worley/Voronoi field for stone fractures and small gravel/soil clasts.
+    cells = SIZE // cell_size
+    rng = np.random.default_rng(seed)
+    jitter_x = rng.uniform(.18,.82,(cells,cells))*cell_size
+    jitter_y = rng.uniform(.18,.82,(cells,cells))*cell_size
+    y,x=np.mgrid[0:SIZE,0:SIZE]
+    cx=x//cell_size; cy=y//cell_size
+    nearest=np.full((SIZE,SIZE),np.inf,dtype=np.float32)
+    second=np.full((SIZE,SIZE),np.inf,dtype=np.float32)
+    owner=np.zeros((SIZE,SIZE),dtype=np.int32)
+    for oy in (-1,0,1):
+        for ox in (-1,0,1):
+            ix=(cx+ox)%cells; iy=(cy+oy)%cells
+            px=ix*cell_size+jitter_x[iy,ix]
+            py=iy*cell_size+jitter_y[iy,ix]
+            dx=(x-px+SIZE/2)%SIZE-SIZE/2
+            dy=(y-py+SIZE/2)%SIZE-SIZE/2
+            dist=np.sqrt(dx*dx+dy*dy)
+            closer=dist<nearest
+            second=np.where(closer,nearest,np.minimum(second,dist))
+            nearest=np.minimum(nearest,dist)
+            owner=np.where(closer,iy*cells+ix,owner)
+    return nearest,second-nearest,owner
+
 BASE = {
     "grass_1":(76,108,51),"grass_2":(87,112,58),"grass_3":(63,94,46),
     "dirt_1":(112,82,56),"dirt_2":(96,71,51),"gravel":(119,113,99),
