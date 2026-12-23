@@ -182,8 +182,8 @@ for i,name in enumerate(BASE):
     color_texture(name,seed).save(OUT/f"{name}.png",format="PNG",optimize=True)
     manifest["materials"].append({"name":name.upper(),"file":f"materials/{name}.png","map":"base_color","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
 for i,(map_name,base_name) in enumerate(NORMALS.items()):
-    height=height_field(base_name,SEED+(list(BASE).index(base_name))*101)
-    normal_texture(height, strength=5.0).save(OUT/f"{map_name}.png",format="PNG",optimize=True)
+    height=normal_height_field(base_name,SEED+(list(BASE).index(base_name))*101)
+    normal_texture(height, strength=3.5).save(OUT/f"{map_name}.png",format="PNG",optimize=True)
     manifest["materials"].append({"name":map_name.upper(),"file":f"materials/{map_name}.png","map":"normal","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
 for i,(map_name,base_name) in enumerate(DISPLACEMENT.items()):
     height=height_field(base_name,SEED+(list(BASE).index(base_name))*101)
