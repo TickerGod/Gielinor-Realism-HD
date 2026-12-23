@@ -138,16 +138,16 @@ def color_texture(name, seed):
         rgb+=shade[...,None]*np.array([1.0,1.0,.92])
         rgb-=crack[...,None]*np.array([13.0,12.0,10.0])
     elif name == "gravel":
-        dist,gap,owner=cellular_detail(seed+19,16)
-        pebble=np.clip((8.0-dist)/4.0,0,1)
-        edge=np.exp(-((dist-7.0)**2)/2.5)
-        shade=np.sin(owner*12.9898)*3.0
-        rgb+=pebble[...,None]*np.array([5.0,4.8,4.0])+shade[...,None]*np.array([.7,.7,.6])
-        rgb-=edge[...,None]*np.array([5.0,4.7,4.0])
+        dist,gap,owner=cellular_detail(seed+19,32)
+        pebble=np.clip((18.0-dist)/9.0,0,1)
+        edge=np.exp(-((dist-17.0)**2)/6.0)
+        shade=np.sin(owner*12.9898)*8.0
+        rgb+=pebble[...,None]*np.array([13.0,12.0,10.0])+shade[...,None]*np.array([.7,.7,.6])
+        rgb-=edge[...,None]*np.array([13.0,12.0,10.0])
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
-        clod=np.clip((14.0-dist)/6.0,0,1)
-        rgb+=clod[...,None]*np.array([3.0,2.4,1.6])
+        clod=np.clip((18.0-dist)/8.0,0,1)
+        rgb+=clod[...,None]*np.array([9.0,7.0,4.5])
     if name.startswith("grass"):
         blades=sum(a*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
                    for fx,fy,phase,a in [(13,3,.4,1.7),(19,5,1.7,1.2),(29,2,2.4,.8),(37,7,.9,.6)])
