@@ -70,12 +70,14 @@ jobs:
             echo "Could not publish generated assets after three attempts."
             exit 1
           fi
-      - name: Package resource pack
-        run: |
-          zip -r Gielinor-Realism-HD.zip pack.properties licenses.txt materials -x "materials/README.md" -x "materials/licenses.txt"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: Gielinor-Realism-HD-resource-pack
-          path: Gielinor-Realism-HD.zip
+          path: |
+            pack.properties
+            licenses.txt
+            materials/
+            !materials/README.md
+            !materials/licenses.txt
           if-no-files-found: error
           retention-days: 30
