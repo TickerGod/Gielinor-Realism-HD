@@ -99,8 +99,8 @@ def height_field(name, seed):
         dist,gap,owner=cellular_detail(seed+17,64)
         h += .22*np.sin(owner*12.9898)-.38*np.exp(-gap/1.6)
     elif name == "gravel":
-        dist,gap,owner=cellular_detail(seed+19,16)
-        h += .16*np.clip((10.0-dist)/5.0,0,1)-.12*np.exp(-gap/1.2)
+        dist,gap,owner=cellular_detail(seed+19,32)
+        h += .16*np.clip((18.0-dist)/9.0,0,1)-.12*np.exp(-gap/1.2)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
         h += .12*np.clip((16.0-dist)/7.0,0,1)
