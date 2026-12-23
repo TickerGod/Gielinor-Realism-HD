@@ -1,35 +1,38 @@
 # Gielinor Realism HD
 
-A community-made 117 HD external resource pack exploring a richer, more atmospheric medieval-fantasy presentation for Old School RuneScape.
+An original 117 HD external resource pack exploring a more grounded, atmospheric medieval-fantasy presentation for Old School RuneScape.
 
-> **Status: foundation in progress.** This repository is not yet a finished or installable release. Do not install it as a completed pack until a tagged release and tested instructions are published.
+> **Development status:** texture generation and validation are being automated. This is not yet a tested release for everyday play. Wait for a versioned release before installing.
 
-## Design goals
+## Visual direction
 
-- Grounded medieval-fantasy art direction: natural stone, timber, soil, foliage, water, and believable lighting.
-- Preserve OSRS's recognizable visual identity rather than turning Gielinor into a different game.
-- Use only documented 117 HD external resource-pack capabilities.
-- Aim for smooth 1920×1080 gameplay at 60 FPS on the project's reference PC (RTX 4070, Core i9-12900K, 32 GB RAM).
-- Keep visual changes modular and reversible; test each material group and region before expanding.
+Aim for a believable, natural world while retaining the recognizable OSRS look: richer material response, grounded earthy palettes, distinct regional stone and timber, varied ground surfaces, and restrained contrast. We will push the supported graphics as far as the official 117 HD pack format allows, without claiming to replace the game's geometry or renderer.
+
+## Current material coverage
+
+The original procedural generator targets 28 existing 117 HD material identifiers:
+
+- Ground: grass variants, dirt variants, gravel, sand variants.
+- Natural surfaces: seven rock families, bark.
+- Construction: timber grain and planks, brick paths, HD brick, roof shingles, stone pattern.
+- Decorative stone: marble variants.
+
+The generator produces seamless 512×512 sRGB base-color PNGs. It does not yet create normal, roughness, displacement, or ambient-occlusion maps; those will be added only where the current 117 HD resource format and material definitions support them.
 
 ## Compatibility and safety
 
 This is a **resource pack**, not a standalone RuneLite plugin or modified game client. It is intended to be loaded by the official 117 HD plugin in RuneLite.
 
-It does not contain botting, macros, input automation, gameplay assistance, packet manipulation, credential handling, account access, or game-communication changes. It should never ask for a RuneScape password, Jagex login, session token, or authenticator code.
+It does not contain botting, macros, input automation, gameplay assistance, packet manipulation, credential handling, account access, or game-communication changes. It must never ask for a RuneScape password, Jagex login, session token, or authenticator code.
 
-Use the official RuneLite client and official 117 HD plugin. Never install executable files or unknown third-party clients for this project.
+Use the official RuneLite client and official 117 HD plugin. Do not install executable files or unknown third-party clients for this project.
 
-## Current development scope
+## Build and validation
 
-The recognized 117 HD resource-pack workflow uses a Git repository containing pack metadata and supported resource overrides. The upstream example pack currently demonstrates a `materials/` directory and a `pack.properties` file. We will add only original or properly licensed assets, with provenance recorded.
-
-Planned work:
-1. Establish the resource-pack metadata and repository structure.
-2. Create original, license-cleared material textures.
-3. Add and validate material overrides against the current 117 HD material names.
-4. Test appearance and performance in representative areas (Lumbridge, Varrock, Falador, forests, caves, coastlines, and varied lighting).
-5. Publish a versioned release and simple installation guide only after testing.
+- `tools/generate_textures.py` creates the original, deterministic material maps.
+- GitHub Actions validates PNG format, color mode, and dimensions, then packages a ZIP artifact.
+- `materials/manifest.json` records generated material identifiers and asset provenance.
+- Texture assets are project-generated; no third-party texture pack assets are copied.
 
 ## Reference hardware and target
 
@@ -38,7 +41,7 @@ Planned work:
 - RAM: 32 GB DDR4
 - Display target: 1920×1080 at 60 Hz
 
-The target is visual quality with stable frame pacing, not maximum benchmark numbers.
+The target is high visual quality with stable frame pacing, not maximum benchmark numbers.
 
 ## Upstream references
 
@@ -49,4 +52,4 @@ The target is visual quality with stable frame pacing, not maximum benchmark num
 
 ## Licensing
 
-No blanket license is granted for this repository yet. Each added asset must have a recorded author/source and license. Do not assume upstream 117 HD assets or third-party textures may be redistributed.
+The textures generated by this project are original project assets. The repository's project-wide license and redistribution terms still need to be finalized before a public release.
