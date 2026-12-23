@@ -133,6 +133,32 @@ def color_texture(name, seed):
         rgb-=(1-np.clip((d-2)/9,0,1))[...,None]*np.array([28,25,22])
     return Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")
 
+def normal_height_field(name, seed):
+    broad,mid,fine,micro=fields(name,seed)
+    y,x=np.mgrid[0:SIZE,0:SIZE]
+    # Keep high-frequency grain out of the normal map; it creates glitter rather than believable relief.
+    h=.60*broad+.32*mid+.08*fine
+    if name.startswith("grass"):
+        h += .20*np.sin(2*np.pi*(x*13+y*3)/SIZE)+.08*np.sin(2*np.pi*(x*29+y*7)/SIZE)
+    elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
+        h += .28*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad)
+        h += .12*np.maximum(0,.22-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid)))
+    elif "brick" in name or name in ("cam_torum_tiles","lassar_undercity_tiles"):
+        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
+        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
+        h += .70*np.clip((d-2)/10,0,1)
+    elif "wood" in name or name=="bark":
+        h += .34*np.sin(2*np.pi*x*13/SIZE+broad)+.14*np.sin(2*np.pi*x*39/SIZE+mid)
+    elif name.startswith("hd_roof_shingles") or name=="hd_roof_brick_tile":
+        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
+        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
+        h += .65*np.clip((d-2)/10,0,1)
+    elif name.startswith("sand"):
+        h += .20*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad)
+    elif name.startswith("marble"):
+        h += .12*np.exp(-np.abs(np.sin(2*np.pi*(x*5+y*2)/SIZE+broad*2))*12)
+    return h.astype(np.float32)
+
 def normal_texture(height, strength=10.0):
     dx=(np.roll(height,-1,axis=1)-np.roll(height,1,axis=1))*.5
     dy=(np.roll(height,-1,axis=0)-np.roll(height,1,axis=0))*.5
