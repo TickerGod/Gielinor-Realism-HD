@@ -7,15 +7,15 @@ OUT = Path("materials")
 SIZE = 512
 SEED = 1172026
 
-# Fourier-filtered noise is naturally periodic, so opposite texture edges tile.
+# Periodic Fourier-filtered noise gives seamless opposite edges.
 def periodic_noise(rng, size, max_freq):
     white = rng.normal(0.0, 1.0, (size, size))
     fy = np.fft.fftfreq(size) * size
     fx = np.fft.fftfreq(size) * size
     xx, yy = np.meshgrid(fx, fy)
     radius = np.sqrt(xx*xx + yy*yy)
-    cutoff = np.exp(-0.5 * (radius / max(max_freq, 1))**2)
-    field = np.fft.ifft2(np.fft.fft2(white) * cutoff).real
+    spectrum = np.exp(-0.5 * (radius / max(max_freq, 1))**2)
+    field = np.fft.ifft2(np.fft.fft2(white) * spectrum).real
     field -= field.mean()
     field /= field.std() + 1e-6
     return field.astype(np.float32)
@@ -36,49 +36,70 @@ BASE = {
 
 def build(name, seed):
     rng = np.random.default_rng(seed)
-    broad = periodic_noise(rng, SIZE, 7)
-    mid = periodic_noise(rng, SIZE, 25)
-    fine = periodic_noise(rng, SIZE, 78)
+    broad = periodic_noise(rng, SIZE, 6)
+    mid = periodic_noise(rng, SIZE, 22)
+    fine = periodic_noise(rng, SIZE, 75)
+    micro = periodic_noise(rng, SIZE, 175)
     y, x = np.mgrid[0:SIZE, 0:SIZE]
     base = np.array(BASE[name], dtype=np.float32)
-    value = 6.0*broad + 3.0*mid + 1.35*fine
-    rgb = base + value[...,None] * np.array([1.0, 0.97, 0.84])
+    value = 3.4*broad + 4.0*mid + 3.2*fine + 1.8*micro
+    rgb = base + value[...,None] * np.array([1.0, 0.98, 0.86])
 
     if name.startswith("grass"):
-        blades = 1.7*np.sin(2*np.pi*(x*11+y*3)/SIZE + 1.2*np.sin(2*np.pi*y*7/SIZE))
-        rgb += blades[...,None]*np.array([0.9,1.05,0.7])
-        rgb += np.maximum(fine-1.1,0)[...,None]*np.array([1.0,2.8,0.25])
+        blades = np.zeros((SIZE,SIZE), dtype=np.float32)
+        for fx, fy, phase, amp in [(13,3,.4,1.7),(19,5,1.7,1.2),(29,2,2.4,.8),(37,7,.9,.6)]:
+            blades += amp*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
+        rgb += blades[...,None]*np.array([.8,1.15,.55])
+        rgb += np.maximum(fine-.65,0)[...,None]*np.array([1.1,3.2,.25])
+        rgb -= np.maximum(-micro-1.0,0)[...,None]*np.array([1.0,1.5,.4])
     elif name.startswith("dirt"):
-        rgb -= np.maximum(fine-1.0,0)[...,None]*np.array([4.0,3.0,2.0])
+        grains = np.maximum(fine-.55,0)
+        rgb += grains[...,None]*np.array([2.5,1.9,1.1])
+        rgb -= np.maximum(-micro-.8,0)[...,None]*np.array([2.8,2.1,1.3])
     elif name.startswith("rock") or name == "hd_stone_pattern":
-        strata = 2.1*np.sin(2*np.pi*(x*6+y*2)/SIZE + broad*0.8)
-        rgb += strata[...,None]*np.array([1.0,1.0,0.92])
-    elif name in ("bark","wood_grain","hd_wood_planks_1","hd_wood_planks_2"):
-        grain = 4.2*np.sin(2*np.pi*x*13/SIZE+broad*1.15) + 2.0*np.sin(2*np.pi*x*39/SIZE+mid)
-        rgb += grain[...,None]*np.array([1.15,0.92,0.66])
-        if name != "bark":
-            # Four repeated knots make the pattern periodic at all borders.
-            dx = np.minimum(np.mod(x-128,SIZE), np.mod(128-x,SIZE))
-            dy = np.minimum(np.mod(y-128,SIZE), np.mod(128-y,SIZE))
-            knots = np.exp(-((dx**2)/520+(dy**2)/1700))*4.5
-            rgb -= knots[...,None]*np.array([1.0,0.82,0.58])
+        strata = 2.4*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad*.9+mid*.25)
+        fissures = np.maximum(0, .24-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid*.7)))
+        rgb += strata[...,None]*np.array([1.0,1.0,.93])
+        rgb -= fissures[...,None]*np.array([8.0,7.5,6.5])
+        rgb += np.maximum(micro-1.1,0)[...,None]*np.array([2.2,2.0,1.5])
+    elif name == "bark":
+        grooves = np.sin(2*np.pi*x*17/SIZE + broad*1.2) + .45*np.sin(2*np.pi*x*41/SIZE+mid)
+        rgb += grooves[...,None]*np.array([4.8,3.5,2.1])
+        rgb -= np.maximum(-fine-.6,0)[...,None]*np.array([2.8,2.0,1.2])
+    elif name in ("wood_grain","hd_wood_planks_1","hd_wood_planks_2"):
+        grain = 4.8*np.sin(2*np.pi*x*13/SIZE+broad*1.15) + 2.4*np.sin(2*np.pi*x*39/SIZE+mid)
+        rgb += grain[...,None]*np.array([1.2,.92,.64])
+        if name != "wood_grain":
+            seam = np.minimum(np.mod(x,128),128-np.mod(x,128))
+            board_edge = np.clip((seam-2)/5,0,1)
+            rgb -= (1-board_edge)[...,None]*np.array([13,10,7])
+        dx = np.minimum(np.mod(x-128,256),np.mod(128-x,256))
+        dy = np.minimum(np.mod(y-128,256),np.mod(128-y,256))
+        knots = np.exp(-((dx**2)/520+(dy**2)/1700))*4.5
+        rgb -= knots[...,None]*np.array([1.0,.82,.58])
     elif name in ("brick_path","hd_brick"):
         row = np.floor(y/64)
-        offset = np.mod(x + np.mod(row,2)*64, 128)
+        offset = np.mod(x+np.mod(row,2)*64,128)
         d = np.minimum.reduce([offset,128-offset,np.mod(y,64),64-np.mod(y,64)])
-        edge = np.clip((d-3)/7,0,1)
-        rgb -= (1-edge)[...,None]*np.array([24,22,18])
+        edge = np.clip((d-2)/9,0,1)
+        bevel = np.exp(-((d-5.0)**2)/12.0)
+        rgb -= (1-edge)[...,None]*np.array([27,24,20])
+        rgb += bevel[...,None]*np.array([3.0,2.3,1.5])
     elif name.startswith("sand"):
-        ripple = 2.0*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad)
-        rgb += ripple[...,None]*np.array([1.05,1.0,0.82])
+        ripple = 2.8*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad*1.2+mid*.3)
+        rgb += ripple[...,None]*np.array([1.05,1.0,.82])
+        rgb += np.maximum(micro-.8,0)[...,None]*np.array([1.3,1.1,.75])
     elif name.startswith("marble"):
-        veins = np.sin(2*np.pi*(x*5+y*2)/SIZE + broad*1.8 + mid*0.3)
-        rgb += (veins*3.0)[...,None]*np.array([1.0,1.0,1.04])
+        vein_wave = np.sin(2*np.pi*(x*5+y*2)/SIZE+broad*2.1+mid*.4)
+        veins = np.exp(-np.abs(vein_wave)*13.0)
+        rgb += (veins*5.0)[...,None]*np.array([1.0,1.0,1.05])
     elif name.startswith("hd_roof_shingles"):
         row = np.floor(y/64)
-        offset = np.mod(x + np.mod(row,2)*64, 128)
+        offset = np.mod(x+np.mod(row,2)*64,128)
         d = np.minimum.reduce([offset,128-offset,np.mod(y,64),64-np.mod(y,64)])
-        rgb -= (1-np.clip((d-3)/8,0,1))[...,None]*np.array([25,23,21])
+        edge = np.clip((d-2)/9,0,1)
+        rgb -= (1-edge)[...,None]*np.array([28,25,22])
+        rgb += np.exp(-((d-5.0)**2)/14.0)[...,None]*np.array([2.5,2.2,1.8])
     return Image.fromarray(np.uint8(np.clip(rgb,0,255)), "RGB")
 
 OUT.mkdir(parents=True, exist_ok=True)
@@ -88,15 +109,15 @@ manifest = {
     "generator": "tools/generate_textures.py",
     "texture_size": f"{SIZE}x{SIZE}",
     "color_space": "sRGB",
-    "method": "Original deterministic Fourier-noise procedural tileable base-color textures; no third-party source assets.",
+    "method": "Original deterministic Fourier-noise procedural seamless base-color textures with material-specific detail; no third-party source assets.",
     "materials": []
 }
 for index, name in enumerate(names):
     path = OUT / f"{name}.png"
-    build(name, SEED + index*101).save(path, format="PNG", optimize=True)
+    build(name, SEED+index*101).save(path, format="PNG", optimize=True)
     manifest["materials"].append({
         "name": name.upper(), "file": str(path),
         "size": f"{SIZE}x{SIZE}", "license": "Original project-generated asset"
     })
 (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")
-print(f"Generated {len(names)} original tileable base-color maps at {SIZE}x{SIZE}.")
+print(f"Generated {len(names)} original seamless material maps at {SIZE}x{SIZE}.")
