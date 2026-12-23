@@ -100,7 +100,7 @@ def height_field(name, seed):
         h += .22*np.sin(owner*12.9898)-.38*np.exp(-gap/1.6)
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,16)
-        h += .10*np.clip(gap/4.0,0,1)-.08*np.exp(-gap/1.0)
+        h += .14*np.clip((7.5-dist)/4.0,0,1)-.04*np.exp(-((dist-7.5)**2)/2.0)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,16)
         h += .08*np.clip(gap/4.0,0,1)-.05*np.exp(-gap/1.0)
@@ -149,6 +149,44 @@ def draw_grass_blades(image, seed):
                     draw.line(shifted[1:],fill=highlight,width=1)
     return canvas.resize((SIZE,SIZE),Image.Resampling.LANCZOS)
 
+def draw_gravel_pebbles(image, seed):
+    # Small irregular, wrapped stones rather than a cracked-earth Voronoi pattern.
+    scale=2
+    canvas=image.resize((SIZE*scale,SIZE*scale),Image.Resampling.BICUBIC)
+    draw=ImageDraw.Draw(canvas)
+    cell_size=16
+    cells=SIZE//cell_size
+    rng=np.random.default_rng(seed+19)
+    jitter_x=rng.uniform(.18,.82,(cells,cells))*cell_size
+    jitter_y=rng.uniform(.18,.82,(cells,cells))*cell_size
+    for iy in range(cells):
+        for ix in range(cells):
+            cx=ix*cell_size+jitter_x[iy,ix]
+            cy=iy*cell_size+jitter_y[iy,ix]
+            rx=float(rng.uniform(4.0,7.0))
+            ry=float(rng.uniform(3.0,5.8))
+            angle=float(rng.uniform(0,2*np.pi))
+            angles=np.linspace(0,2*np.pi,8,endpoint=False)+angle
+            radii=rng.uniform(.78,1.12,8)
+            points=[]
+            for a,radius in zip(angles,radii):
+                px=cx+np.cos(a)*rx*radius
+                py=cy+np.sin(a)*ry*radius
+                points.append((px*scale,py*scale))
+            delta=int(rng.integers(-17,18))
+            fill=(int(np.clip(119+delta,0,255)),
+                  int(np.clip(113+delta*.92,0,255)),
+                  int(np.clip(99+delta*.72,0,255)))
+            outline=tuple(max(0,c-14) for c in fill)
+            highlight=tuple(min(255,c+12) for c in fill)
+            for sx in (-SIZE,0,SIZE):
+                for sy in (-SIZE,0,SIZE):
+                    shifted=[(px+sx*scale,py+sy*scale) for px,py in points]
+                    draw.polygon(shifted,fill=fill,outline=outline)
+                    p1,p2=shifted[0],shifted[1]
+                    draw.line([p1,p2],fill=highlight,width=1)
+    return canvas.resize((SIZE,SIZE),Image.Resampling.LANCZOS)
+
 def color_texture(name, seed):
     broad,mid,fine,micro=fields(name,seed)
     y,x=np.mgrid[0:SIZE,0:SIZE]
@@ -170,13 +208,6 @@ def color_texture(name, seed):
         rgb-=edge[...,None]*np.array([5.0,4.0,2.8])
         rgb+=np.maximum(fine-.5,0)[...,None]*np.array([3.5,2.6,1.5])
         rgb-=np.maximum(-micro-.8,0)[...,None]*np.array([3.0,2.2,1.4])
-    elif name == "gravel":
-        dist,gap,owner=cellular_detail(seed+19,16)
-        stone_fill=np.clip(gap/4.0,0,1)
-        edge=np.exp(-gap/1.0)
-        shade=np.sin(owner*12.9898)*3.5
-        rgb+=stone_fill[...,None]*np.array([8.0,7.5,6.5])+shade[...,None]*np.array([.8,.75,.65])
-        rgb-=edge[...,None]*np.array([10.0,9.5,8.0])
     elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
         dist,gap,owner=cellular_detail(seed+17,64)
         shade=np.sin(owner*12.9898)*8.0
@@ -220,6 +251,8 @@ def color_texture(name, seed):
     image=Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")
     if name.startswith("grass"):
         image=draw_grass_blades(image,seed)
+    elif name=="gravel":
+        image=draw_gravel_pebbles(image,seed)
     return image
 
 def normal_height_field(name, seed):
