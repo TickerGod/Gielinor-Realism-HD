@@ -34,12 +34,12 @@ jobs:
           from pathlib import Path
           from PIL import Image
           files = sorted(Path("materials").glob("*.png"))
-          assert len(files) == 28, f"Expected 28 textures, found {len(files)}"
+          assert len(files) == 86, f"Expected 86 texture maps, found {len(files)}"
           for path in files:
               with Image.open(path) as im:
                   assert im.format == "PNG"
                   assert im.size == (512, 512), (path, im.size)
-                  assert im.mode == "RGB", (path, im.mode)
+                  assert im.mode in ("RGB", "L"), (path, im.mode)
               print(f"OK {path}")
           PY
       - name: Publish generated assets without branch races
