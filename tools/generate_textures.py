@@ -269,7 +269,7 @@ def normal_height_field(name, seed):
         h += .12*np.maximum(0,.22-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid)))
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,16)
-        h += .10*np.clip(gap/4.0,0,1)-.08*np.exp(-gap/1.0)
+        h += .14*np.clip((7.5-dist)/4.0,0,1)-.04*np.exp(-((dist-7.5)**2)/2.0)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,16)
         h += .08*np.clip(gap/4.0,0,1)-.05*np.exp(-gap/1.0)
