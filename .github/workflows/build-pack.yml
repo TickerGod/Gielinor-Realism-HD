@@ -42,17 +42,21 @@ jobs:
                   assert im.mode == "RGB", (path, im.mode)
               print(f"OK {path}")
           PY
-      - name: Commit generated assets
+      - name: Publish generated assets without branch races
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
+          mkdir -p /tmp/gielinor-generated
+          cp materials/*.png materials/manifest.json /tmp/gielinor-generated/
+          git fetch origin main
+          git reset --hard origin/main
+          cp /tmp/gielinor-generated/* materials/
           git add materials/*.png materials/manifest.json
           if git diff --cached --quiet; then
-            echo "No generated asset changes."
+            echo "Generated assets already match main."
           else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Build original 512px material textures [skip ci]"
-            git push
+            git push origin HEAD:main
           fi
       - name: Package resource pack
         run: |
