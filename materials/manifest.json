@@ -3,173 +3,607 @@
   "generator": "tools/generate_textures.py",
   "texture_size": "512x512",
   "color_space": "sRGB",
-  "method": "Original deterministic Fourier-noise procedural seamless base-color textures with material-specific detail; no third-party source assets.",
+  "method": "Original deterministic seamless procedural color, tangent-space normal, and height textures. No third-party source assets.",
   "materials": [
     {
       "name": "GRASS_1",
       "file": "materials/grass_1.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "GRASS_2",
       "file": "materials/grass_2.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "GRASS_3",
       "file": "materials/grass_3.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "DIRT_1",
       "file": "materials/dirt_1.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "DIRT_2",
       "file": "materials/dirt_2.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "GRAVEL",
       "file": "materials/gravel.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "ROCK_1",
       "file": "materials/rock_1.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "ROCK_2",
       "file": "materials/rock_2.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "ROCK_3",
       "file": "materials/rock_3.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "ROCK_4",
       "file": "materials/rock_4.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "ROCK_5",
       "file": "materials/rock_5.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "ROCK_6",
       "file": "materials/rock_6.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "ROCK_7",
       "file": "materials/rock_7.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "BARK",
       "file": "materials/bark.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "WOOD_GRAIN",
       "file": "materials/wood_grain.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "WOOD_GRAIN_2",
+      "file": "materials/wood_grain_2.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "WOOD_GRAIN_3",
+      "file": "materials/wood_grain_3.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "BRICK_PATH",
       "file": "materials/brick_path.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "FALADOR_PATH_BRICK",
+      "file": "materials/falador_path_brick.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "HD_BRICK",
       "file": "materials/hd_brick.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "JAGGED_STONE_TILE",
+      "file": "materials/jagged_stone_tile.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "LASSAR_UNDERCITY_TILES",
+      "file": "materials/lassar_undercity_tiles.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "SAND_1",
       "file": "materials/sand_1.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "SAND_2",
       "file": "materials/sand_2.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "SAND_3",
       "file": "materials/sand_3.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "MARBLE_1",
       "file": "materials/marble_1.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "MARBLE_2",
       "file": "materials/marble_2.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "MARBLE_3",
       "file": "materials/marble_3.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "MARBLE_4",
+      "file": "materials/marble_4.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "HD_ROOF_SHINGLES_RED",
       "file": "materials/hd_roof_shingles_red.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "HD_ROOF_SHINGLES_GRAY",
       "file": "materials/hd_roof_shingles_gray.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "HD_WOOD_PLANKS_1",
       "file": "materials/hd_wood_planks_1.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "HD_WOOD_PLANKS_2",
       "file": "materials/hd_wood_planks_2.png",
+      "map": "base_color",
       "size": "512x512",
       "license": "Original project-generated asset"
     },
     {
       "name": "HD_STONE_PATTERN",
       "file": "materials/hd_stone_pattern.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_SIMPLE_GRAIN_WOOD",
+      "file": "materials/hd_simple_grain_wood.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_CONCRETE",
+      "file": "materials/hd_concrete.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "STONE",
+      "file": "materials/stone.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "SMOOTH_STONE",
+      "file": "materials/smooth_stone.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "WALL_STONE",
+      "file": "materials/wall_stone.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_SAND_BRICK",
+      "file": "materials/hd_sand_brick.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_ROOF_BRICK_TILE",
+      "file": "materials/hd_roof_brick_tile.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "CAM_TORUM_TILES",
+      "file": "materials/cam_torum_tiles.png",
+      "map": "base_color",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "DIRT_1_N",
+      "file": "materials/dirt_1_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "DIRT_2_N",
+      "file": "materials/dirt_2_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "GRAVEL_N",
+      "file": "materials/gravel_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "SAND_1_N",
+      "file": "materials/sand_1_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "SAND_2_N",
+      "file": "materials/sand_2_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "SAND_3_N",
+      "file": "materials/sand_3_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_1_N",
+      "file": "materials/rock_1_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_2_N",
+      "file": "materials/rock_2_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_3_N",
+      "file": "materials/rock_3_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_4_N",
+      "file": "materials/rock_4_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_5_N",
+      "file": "materials/rock_5_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_6_N",
+      "file": "materials/rock_6_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "BRICK_PATH_N",
+      "file": "materials/brick_path_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "FALADOR_PATH_BRICK_N",
+      "file": "materials/falador_path_brick_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "JAGGED_STONE_TILE_N",
+      "file": "materials/jagged_stone_tile_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "MARBLE_4_N",
+      "file": "materials/marble_4_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "BARK_N",
+      "file": "materials/bark_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "WOOD_GRAIN_2_N",
+      "file": "materials/wood_grain_2_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "WOOD_GRAIN_3_N",
+      "file": "materials/wood_grain_3_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_BRICK_N",
+      "file": "materials/hd_brick_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_ROOF_SHINGLES_N",
+      "file": "materials/hd_roof_shingles_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_SIMPLE_GRAIN_WOOD_N",
+      "file": "materials/hd_simple_grain_wood_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_STONE_PATTERN_N",
+      "file": "materials/hd_stone_pattern_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "STONE_N",
+      "file": "materials/stone_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "WALL_STONE_N",
+      "file": "materials/wall_stone_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_WOOD_PLANKS_1_N",
+      "file": "materials/hd_wood_planks_1_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_WOOD_PLANKS_2_N",
+      "file": "materials/hd_wood_planks_2_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_ROOF_BRICK_TILE_N",
+      "file": "materials/hd_roof_brick_tile_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_SAND_BRICK_N",
+      "file": "materials/hd_sand_brick_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "LASSAR_UNDERCITY_TILE_N",
+      "file": "materials/lassar_undercity_tile_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_CONCRETE_N",
+      "file": "materials/hd_concrete_n.png",
+      "map": "normal",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_3_D",
+      "file": "materials/rock_3_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_4_D",
+      "file": "materials/rock_4_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "ROCK_5_D",
+      "file": "materials/rock_5_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "FALADOR_PATH_BRICK_D",
+      "file": "materials/falador_path_brick_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "JAGGED_STONE_TILE_D",
+      "file": "materials/jagged_stone_tile_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "LASSAR_UNDERCITY_TILE_D",
+      "file": "materials/lassar_undercity_tile_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "WOOD_GRAIN_3_D",
+      "file": "materials/wood_grain_3_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_BRICK_D",
+      "file": "materials/hd_brick_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_ROOF_SHINGLES_D",
+      "file": "materials/hd_roof_shingles_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_SIMPLE_GRAIN_WOOD_D",
+      "file": "materials/hd_simple_grain_wood_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_STONE_PATTERN_D",
+      "file": "materials/hd_stone_pattern_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "HD_CONCRETE_D",
+      "file": "materials/hd_concrete_d.png",
+      "map": "height_displacement",
+      "size": "512x512",
+      "license": "Original project-generated asset"
+    },
+    {
+      "name": "CAM_TORUM_TILE_AO",
+      "file": "materials/cam_torum_tile_ao.png",
+      "map": "ambient_occlusion",
       "size": "512x512",
       "license": "Original project-generated asset"
     }
