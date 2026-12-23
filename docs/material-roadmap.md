@@ -1,48 +1,47 @@
 # Visual development roadmap
 
-This document records the first-pass material targets checked against the current 117 HD `materials.json`. Names are identifiers from upstream, not promises that every surface in-game uses each material.
+Material identifiers below were checked against the current upstream 117 HD `materials.json`. Names are renderer identifiers; not every material is used in every region.
 
-## Pass 1: high-visibility overworld surfaces
+## Completed alpha asset pass
 
-| Visual family | 117 HD material identifiers | Art direction |
-|---|---|---|
-| Grass | `GRASS_1`, `GRASS_2`, `GRASS_3`, `COLORED_GRASS` | Natural green variation, fine organic detail, restrained saturation |
-| Soil | `DIRT_1`, `DIRT_2` | Earthy brown, subtle granular breakup, no noisy high-contrast speckling |
-| Gravel | `GRAVEL` | Small irregular stones, neutral warm-grey palette |
-| Rock | `ROCK_1` through `ROCK_7` | Layered mineral tones, believable roughness, distinct families |
-| Bark | `BARK`, `BARK_STONEPINE` | Vertical grain, varied brown values, low gloss |
-| Timber | `WOOD_GRAIN`, `WOOD_GRAIN_2`, `WOOD_GRAIN_3`, `HD_WOOD_PLANKS_1`, `HD_WOOD_PLANKS_2` | Weathered timber with readable grain and restrained highlights |
-| Masonry | `BRICK_PATH`, `FALADOR_PATH_BRICK`, `HD_BRICK`, `STONE`, `WALL_STONE` | Believable medieval stonework, mortar separation, controlled contrast |
-| Roofs | `HD_ROOF_SHINGLES_RED`, `HD_ROOF_SHINGLES_GRAY`, `HD_ROOF_BRICK_TILE` | Aged slate, clay tile, and weathered shingles |
+The generator now creates 86 original seamless 512×512 maps:
 
-## Pass 2: regional materials
+- **42 base-color maps:** grass variants, dirt, gravel, seven rock families, bark, wood grain and planks, brick and tile families, stone, marble, sand, roof shingles, concrete, and related masonry.
+- **31 normal maps:** for supported materials that already reference a normal-map material.
+- **12 displacement maps:** for supported materials that already reference displacement.
+- **1 ambient-occlusion map:** the existing Cam Torum tile AO slot.
 
-- Sand and sandstone: `SAND_1` through `SAND_5`, `SANDSTONE`, `HD_SAND_BRICK`.
-- Marble and polished stone: `MARBLE_1` through `MARBLE_4`, with existing gloss variants preserved where appropriate.
-- Foliage: preserve the separate leaf and seasonal material families; avoid replacing them with a single generic leaf texture.
-- Snow and ice: retain the existing normal-map relationships and seasonal variants.
-- Water: preserve 117 HD's water rendering and flow maps; tune only assets and material properties that the supported pack format actually exposes.
+No unsupported roughness slots or new material definitions are invented. Foliage alpha textures and specialized water/flow maps remain a later pass because they require separate transparency and shader-specific validation.
+
+## Art direction
+
+- Ground: natural green variation, earthy soil, fine granular breakup, subtle sand ripples.
+- Rock and stone: mineral variation, restrained strata, fissures, and readable masonry.
+- Timber: directional grain, weathered planks, bark grooves, and low-gloss natural color.
+- Roofs and bricks: staggered tile patterns, mortar separation, and restrained bevel detail.
+- Normal and height maps: modest relief intended to respond to 117 HD's existing lighting and displacement systems without glittering or exaggerated bumps.
 
 ## Asset rules
 
 - Use original artwork or assets with explicit redistribution permission.
-- Keep base-color and normal-map naming consistent with the 117 HD material identifiers.
+- Keep every filename matched to a real 117 HD material identifier.
 - Preserve transparency for foliage and other cutout materials.
-- Use seamless tileable textures and test them at in-game scale; avoid obvious repeating stamps.
+- Use seamless tileable textures and test them at in-game scale.
 - Do not replace normal maps with color textures or invent unsupported channels.
-- Record the author, source, and license for every imported asset.
+- Record the asset type and provenance in `materials/manifest.json`.
 
-## Validation checklist
+## Remaining validation
 
-- [ ] Pack metadata parses and is accepted by the 117 HD pack workflow.
-- [ ] Every texture filename maps to a real current material identifier.
-- [ ] Texture dimensions and formats load correctly.
-- [ ] No visible seams, stretching, excessive tiling, or alpha halos.
+- [x] Confirm the pack folder and metadata format against the 117 HD example pack.
+- [x] Check material identifiers against upstream definitions.
+- [x] Generate 512×512 PNG maps and validate dimensions and image modes in CI.
+- [x] Package a resource-pack ZIP artifact.
+- [ ] Inspect the refined normal maps and displacement maps for visible artifacts.
+- [ ] Test in RuneLite/117 HD in Lumbridge, Varrock, Falador, forest, desert, cave, and coastal scenes.
 - [ ] Compare day, dawn, dusk, night, and indoor lighting.
-- [ ] Check Lumbridge, Varrock, Falador, forest, desert, cave, and coastal scenes.
-- [ ] Check frame pacing at 1920×1080 / 60 Hz with the RTX 4070 reference system.
-- [ ] Confirm no crashes, missing textures, or persistent visual artifacts.
+- [ ] Check texture tiling, alpha behavior, shadows, and performance at 1920×1080 / 60 Hz.
+- [ ] Complete official resource-pack recognition and publish a versioned release.
 
 ## Current status
 
-The repository has its initial pack metadata and documentation. No texture overrides have been added yet, so this is not an installable visual release.
+The alpha asset pipeline is in place and automated. The project is not yet an in-game-tested release. The final visual quality can only be confirmed after loading the pack in the actual RuneLite client.
