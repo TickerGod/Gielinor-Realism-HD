@@ -7,88 +7,96 @@ OUT = Path("materials")
 SIZE = 512
 SEED = 1172026
 
-def periodic_noise(rng, size, max_freq, components):
-    y, x = np.mgrid[0:size, 0:size]
-    fx = rng.integers(1, max_freq + 1, size=components).astype(np.float32)
-    fy = rng.integers(1, max_freq + 1, size=components).astype(np.float32)
-    phase = rng.random(components).astype(np.float32) * (2 * np.pi)
-    amp = rng.uniform(0.35, 1.0, size=components).astype(np.float32) / ((fx*fx + fy*fy) ** 0.32)
-    field = np.zeros((size, size), dtype=np.float32)
-    for start in range(0, components, 8):
-        sl = slice(start, min(start + 8, components))
-        angles = (2*np.pi/size) * (fx[sl,None,None]*x[None,:,:] + fy[sl,None,None]*y[None,:,:]) + phase[sl,None,None]
-        field += np.sum(np.sin(angles) * amp[sl,None,None], axis=0)
+# Fourier-filtered noise is naturally periodic, so opposite texture edges tile.
+def periodic_noise(rng, size, max_freq):
+    white = rng.normal(0.0, 1.0, (size, size))
+    fy = np.fft.fftfreq(size) * size
+    fx = np.fft.fftfreq(size) * size
+    xx, yy = np.meshgrid(fx, fy)
+    radius = np.sqrt(xx*xx + yy*yy)
+    cutoff = np.exp(-0.5 * (radius / max(max_freq, 1))**2)
+    field = np.fft.ifft2(np.fft.fft2(white) * cutoff).real
     field -= field.mean()
     field /= field.std() + 1e-6
-    return field
+    return field.astype(np.float32)
 
-def build(kind, seed):
+BASE = {
+    "grass_1": (76,108,51), "grass_2": (87,112,58), "grass_3": (63,94,46),
+    "dirt_1": (112,82,56), "dirt_2": (96,71,51), "gravel": (119,113,99),
+    "rock_1": (119,116,106), "rock_2": (105,102,96), "rock_3": (126,121,111),
+    "rock_4": (97,98,94), "rock_5": (135,126,110), "rock_6": (112,119,119), "rock_7": (123,115,101),
+    "bark": (91,62,39), "wood_grain": (126,85,51),
+    "brick_path": (124,105,83), "hd_brick": (133,91,68),
+    "sand_1": (177,153,111), "sand_2": (190,164,118), "sand_3": (164,143,104),
+    "marble_1": (160,151,137), "marble_2": (137,145,149), "marble_3": (151,138,125),
+    "hd_roof_shingles_red": (100,63,52), "hd_roof_shingles_gray": (100,105,106),
+    "hd_wood_planks_1": (118,82,54), "hd_wood_planks_2": (102,73,49),
+    "hd_stone_pattern": (120,116,107),
+}
+
+def build(name, seed):
     rng = np.random.default_rng(seed)
-    broad = periodic_noise(rng, SIZE, 8, 48)
-    mid = periodic_noise(rng, SIZE, 28, 72)
-    fine = periodic_noise(rng, SIZE, 90, 96)
+    broad = periodic_noise(rng, SIZE, 7)
+    mid = periodic_noise(rng, SIZE, 25)
+    fine = periodic_noise(rng, SIZE, 78)
     y, x = np.mgrid[0:SIZE, 0:SIZE]
-    if kind == "grass_1":
-        base = np.array([76,108,51], np.float32)
-        blades = 1.7*np.sin(2*np.pi*(x*11+y*3)/SIZE+1.4*np.sin(2*np.pi*y*7/SIZE))
-        value = 6.5*broad + 3.2*mid + 1.7*fine + blades
-        rgb = base + value[...,None]*np.array([.95,1.08,.72])
-        rgb += np.maximum(fine-1.1,0)[...,None]*np.array([1.2,3.0,.3])
-    elif kind == "dirt_1":
-        base = np.array([112,82,56], np.float32)
-        value = 8*broad + 4*mid + 2.1*fine
-        rgb = base + value[...,None]*np.array([1.16,.98,.76])
-        rgb -= np.maximum(fine-1.15,0)[...,None]*np.array([4,3,2])
-    elif kind == "rock_1":
-        base = np.array([119,116,106], np.float32)
-        strata = 2*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad*.8)
-        value = 8*broad + 4.3*mid + 1.8*fine + strata
-        rgb = base + value[...,None]*np.array([1,1,.93])
-    elif kind == "bark":
-        base = np.array([91,62,39], np.float32)
-        grain = 4.8*np.sin(2*np.pi*x*13/SIZE+broad*1.2)+2.3*np.sin(2*np.pi*x*39/SIZE+mid)
-        rgb = base + (grain+3.8*broad+1.5*fine)[...,None]*np.array([1.2,.92,.68])
-    elif kind == "wood_grain":
-        base = np.array([126,85,51], np.float32)
-        grain = 5.5*np.sin(2*np.pi*y/46+broad*1.3)+2.2*np.sin(2*np.pi*y/15+mid)
-        knots = np.exp(-(((x-150+10*np.sin(y/31))**2)/450+((y-280)**2)/1600))*10
-        rgb = base + (grain+3.5*broad+1.3*fine-knots)[...,None]*np.array([1.15,.92,.67])
-    elif kind == "brick_path":
-        base = np.array([124,105,83], np.float32)
-        yy = np.mod(y+4*np.floor(x/128),64)
-        mortar = np.minimum(yy,64-yy)+np.minimum(np.mod(x,128),128-np.mod(x,128))
-        edge = np.clip((mortar-5)/7,0,1)
-        value = 6*broad+2.5*mid+1.2*fine
-        rgb = base+value[...,None]*np.array([1.05,1,.88])-(1-edge)[...,None]*np.array([24,22,18])
-    elif kind == "hd_brick":
-        base = np.array([133,91,68], np.float32)
+    base = np.array(BASE[name], dtype=np.float32)
+    value = 6.0*broad + 3.0*mid + 1.35*fine
+    rgb = base + value[...,None] * np.array([1.0, 0.97, 0.84])
+
+    if name.startswith("grass"):
+        blades = 1.7*np.sin(2*np.pi*(x*11+y*3)/SIZE + 1.2*np.sin(2*np.pi*y*7/SIZE))
+        rgb += blades[...,None]*np.array([0.9,1.05,0.7])
+        rgb += np.maximum(fine-1.1,0)[...,None]*np.array([1.0,2.8,0.25])
+    elif name.startswith("dirt"):
+        rgb -= np.maximum(fine-1.0,0)[...,None]*np.array([4.0,3.0,2.0])
+    elif name.startswith("rock") or name == "hd_stone_pattern":
+        strata = 2.1*np.sin(2*np.pi*(x*6+y*2)/SIZE + broad*0.8)
+        rgb += strata[...,None]*np.array([1.0,1.0,0.92])
+    elif name in ("bark","wood_grain","hd_wood_planks_1","hd_wood_planks_2"):
+        grain = 4.2*np.sin(2*np.pi*x*13/SIZE+broad*1.15) + 2.0*np.sin(2*np.pi*x*39/SIZE+mid)
+        rgb += grain[...,None]*np.array([1.15,0.92,0.66])
+        if name != "bark":
+            # Four repeated knots make the pattern periodic at all borders.
+            dx = np.minimum(np.mod(x-128,SIZE), np.mod(128-x,SIZE))
+            dy = np.minimum(np.mod(y-128,SIZE), np.mod(128-y,SIZE))
+            knots = np.exp(-((dx**2)/520+(dy**2)/1700))*4.5
+            rgb -= knots[...,None]*np.array([1.0,0.82,0.58])
+    elif name in ("brick_path","hd_brick"):
         row = np.floor(y/64)
-        offset = np.mod(x+np.mod(row,2)*64,128)
+        offset = np.mod(x + np.mod(row,2)*64, 128)
         d = np.minimum.reduce([offset,128-offset,np.mod(y,64),64-np.mod(y,64)])
-        edge = np.clip((d-3)/6,0,1)
-        value = 6*broad+2.5*mid+1.2*fine
-        rgb = base+value[...,None]*np.array([1.15,.92,.75])-(1-edge)[...,None]*np.array([27,24,20])
-    elif kind == "sand_1":
-        base = np.array([177,153,111], np.float32)
-        ripple = 2.2*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad)
-        value = 5.2*broad+2.6*mid+1.2*fine+ripple
-        rgb = base+value[...,None]*np.array([1.05,1,.82])
-    elif kind == "gravel":
-        base = np.array([119,113,99], np.float32)
-        value = 7*broad+3*mid+1.6*fine
-        rgb = base+value[...,None]*np.array([1,.98,.86])
-        rgb += np.maximum(fine-1.3,0)[...,None]*5*np.array([1,.9,.72])
-    else:
-        raise ValueError(kind)
+        edge = np.clip((d-3)/7,0,1)
+        rgb -= (1-edge)[...,None]*np.array([24,22,18])
+    elif name.startswith("sand"):
+        ripple = 2.0*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad)
+        rgb += ripple[...,None]*np.array([1.05,1.0,0.82])
+    elif name.startswith("marble"):
+        veins = np.sin(2*np.pi*(x*5+y*2)/SIZE + broad*1.8 + mid*0.3)
+        rgb += (veins*3.0)[...,None]*np.array([1.0,1.0,1.04])
+    elif name.startswith("hd_roof_shingles"):
+        row = np.floor(y/64)
+        offset = np.mod(x + np.mod(row,2)*64, 128)
+        d = np.minimum.reduce([offset,128-offset,np.mod(y,64),64-np.mod(y,64)])
+        rgb -= (1-np.clip((d-3)/8,0,1))[...,None]*np.array([25,23,21])
     return Image.fromarray(np.uint8(np.clip(rgb,0,255)), "RGB")
 
 OUT.mkdir(parents=True, exist_ok=True)
-names = ["grass_1","dirt_1","rock_1","bark","wood_grain","brick_path","hd_brick","sand_1","gravel"]
-manifest = {"project":"Gielinor Realism HD","generator":"tools/generate_textures.py","texture_size":f"{SIZE}x{SIZE}","color_space":"sRGB","method":"Original deterministic procedural tileable base-color textures; no third-party source assets.","materials":[]}
-for i,name in enumerate(names):
-    image = build(name, SEED+i*101)
-    path = OUT/f"{name}.png"
-    image.save(path, format="PNG", optimize=True)
-    manifest["materials"].append({"name":name.upper(),"file":str(path),"size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
-Path("materials/manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
+names = list(BASE)
+manifest = {
+    "project": "Gielinor Realism HD",
+    "generator": "tools/generate_textures.py",
+    "texture_size": f"{SIZE}x{SIZE}",
+    "color_space": "sRGB",
+    "method": "Original deterministic Fourier-noise procedural tileable base-color textures; no third-party source assets.",
+    "materials": []
+}
+for index, name in enumerate(names):
+    path = OUT / f"{name}.png"
+    build(name, SEED + index*101).save(path, format="PNG", optimize=True)
+    manifest["materials"].append({
+        "name": name.upper(), "file": str(path),
+        "size": f"{SIZE}x{SIZE}", "license": "Original project-generated asset"
+    })
+(OUT / "manifest.json").write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")
 print(f"Generated {len(names)} original tileable base-color maps at {SIZE}x{SIZE}.")
