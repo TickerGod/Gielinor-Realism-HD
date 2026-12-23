@@ -69,7 +69,7 @@ def fields(name, seed):
 def height_field(name, seed):
     broad,mid,fine,micro = fields(name,seed)
     y,x=np.mgrid[0:SIZE,0:SIZE]
-    h=.20*broad+.34*mid+.30*fine+.16*micro
+    h=.34*broad+.40*mid+.20*fine+.06*micro
     if name.startswith("grass"):
         h += .12*np.sin(2*np.pi*(x*13+y*3)/SIZE)
     elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile"):
@@ -95,7 +95,7 @@ def color_texture(name, seed):
     broad,mid,fine,micro=fields(name,seed)
     y,x=np.mgrid[0:SIZE,0:SIZE]
     base=np.array(BASE[name],dtype=np.float32)
-    value=3.4*broad+4.0*mid+3.2*fine+1.8*micro
+    value=2.8*broad+4.0*mid+4.0*fine+2.2*micro
     rgb=base+value[...,None]*np.array([1.0,.98,.86])
     if name.startswith("grass"):
         blades=sum(a*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
@@ -157,7 +157,7 @@ for i,name in enumerate(BASE):
     manifest["materials"].append({"name":name.upper(),"file":f"materials/{name}.png","map":"base_color","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
 for i,(map_name,base_name) in enumerate(NORMALS.items()):
     height=height_field(base_name,SEED+(list(BASE).index(base_name))*101)
-    normal_texture(height, strength=11.0).save(OUT/f"{map_name}.png",format="PNG",optimize=True)
+    normal_texture(height, strength=5.0).save(OUT/f"{map_name}.png",format="PNG",optimize=True)
     manifest["materials"].append({"name":map_name.upper(),"file":f"materials/{map_name}.png","map":"normal","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
 for i,(map_name,base_name) in enumerate(DISPLACEMENT.items()):
     height=height_field(base_name,SEED+(list(BASE).index(base_name))*101)
