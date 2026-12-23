@@ -100,7 +100,7 @@ def height_field(name, seed):
         h += .22*np.sin(owner*12.9898)-.38*np.exp(-gap/1.6)
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,32)
-        h += .16*np.clip((18.0-dist)/9.0,0,1)-.12*np.exp(-gap/1.2)
+        h += .14*np.clip(gap/7.0,0,1)-.12*np.exp(-gap/1.2)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
         h += .12*np.clip((16.0-dist)/7.0,0,1)
@@ -146,8 +146,9 @@ def color_texture(name, seed):
         rgb-=edge[...,None]*np.array([13.0,12.0,10.0])
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
-        clod=np.clip((18.0-dist)/8.0,0,1)
-        rgb+=clod[...,None]*np.array([9.0,7.0,4.5])
+        clod=np.clip(gap/7.0,0,1)
+        edge=np.exp(-gap/1.6)
+        rgb+=clod[...,None]*np.array([5.0,4.0,2.8])-edge[...,None]*np.array([4.0,3.0,2.0])
     if name.startswith("grass"):
         blades=sum(a*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
                    for fx,fy,phase,a in [(13,3,.4,1.7),(19,5,1.7,1.2),(29,2,2.4,.8),(37,7,.9,.6)])
