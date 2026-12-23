@@ -1,7 +1,7 @@
 from pathlib import Path
 import json
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 OUT = Path("materials")
 SIZE = 512
@@ -125,6 +125,30 @@ def height_field(name, seed):
         h += .10*np.exp(-np.abs(np.sin(2*np.pi*(x*5+y*2)/SIZE+broad*2))*12)
     return h.astype(np.float32)
 
+def draw_grass_blades(image, seed):
+    # Draw fine, curved blades on a supersampled canvas; wrap copies keep edges tileable.
+    scale=2
+    canvas=image.resize((SIZE*scale,SIZE*scale),Image.Resampling.BICUBIC)
+    draw=ImageDraw.Draw(canvas)
+    rng=np.random.default_rng(seed+991)
+    palette=[(43,78,31),(54,94,37),(70,112,43),(91,130,51),(111,143,62),(128,151,70)]
+    for _ in range(280):
+        x=float(rng.uniform(0,SIZE)); y=float(rng.uniform(0,SIZE))
+        height=float(rng.uniform(8,30)); curve=float(rng.uniform(-7,7))
+        width=int(rng.integers(1,3))*scale
+        color=palette[int(rng.integers(0,len(palette)))]
+        points=[(x*scale,y*scale),
+                ((x+curve*.45)*scale,(y-height*.55)*scale),
+                ((x+curve)*scale,(y-height)*scale)]
+        highlight=tuple(min(255,int(c*1.22+8)) for c in color)
+        for sx in (-SIZE,0,SIZE):
+            for sy in (-SIZE,0,SIZE):
+                shifted=[(px+sx*scale,py+sy*scale) for px,py in points]
+                draw.line(shifted,fill=color,width=width,joint="curve")
+                if width>=4:
+                    draw.line(shifted[1:],fill=highlight,width=1)
+    return canvas.resize((SIZE,SIZE),Image.Resampling.LANCZOS)
+
 def color_texture(name, seed):
     broad,mid,fine,micro=fields(name,seed)
     y,x=np.mgrid[0:SIZE,0:SIZE]
@@ -162,7 +186,7 @@ def color_texture(name, seed):
         fissures=np.maximum(0,.24-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid*.7)))
         rgb+=strata[...,None]*np.array([1,1,.93])-fissures[...,None]*np.array([8,7.5,6.5])
     elif name in ("bark","wood_grain","wood_grain_2","wood_grain_3","hd_wood_planks_1","hd_wood_planks_2","hd_simple_grain_wood"):
-        grain=4.8*np.sin(2*np.pi*x*13/SIZE+broad*1.15)+2.4*np.sin(2*np.pi*x*39/SIZE+mid)
+        grain=9.0*np.sin(2*np.pi*x*13/SIZE+broad*1.15)+4.5*np.sin(2*np.pi*x*39/SIZE+mid)
         rgb+=grain[...,None]*np.array([1.2,.92,.64])
         if name!="bark" and name!="wood_grain":
             seam=np.minimum(np.mod(x,128),128-np.mod(x,128))
@@ -183,7 +207,7 @@ def color_texture(name, seed):
         row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
         d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
         rgb-=(1-np.clip((d-2)/9,0,1))[...,None]*np.array([28,25,22])
-    return Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")
+    image=Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")\n    if name.startswith("grass"):\n        image=draw_grass_blades(image,seed)\n    return image
 
 def normal_height_field(name, seed):
     broad,mid,fine,micro=fields(name,seed)
