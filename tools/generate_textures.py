@@ -162,7 +162,7 @@ def color_texture(name, seed):
         rgb+=shade[...,None]*np.array([1.0,1.0,.92])
         rgb-=crack[...,None]*np.array([13.0,12.0,10.0])
     elif name == "gravel":
-        dist,gap,owner=cellular_detail(seed+19,32)
+        dist,gap,owner=cellular_detail(seed+19,16)
         stone_fill=np.clip(gap/4.0,0,1)
         edge=np.exp(-gap/1.0)
         shade=np.sin(owner*12.9898)*3.5
@@ -222,8 +222,8 @@ def normal_height_field(name, seed):
         h += .28*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad)
         h += .12*np.maximum(0,.22-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid)))
     elif name == "gravel":
-        dist,gap,owner=cellular_detail(seed+19,32)
-        h += .14*np.clip(gap/7.0,0,1)-.12*np.exp(-gap/1.2)
+        dist,gap,owner=cellular_detail(seed+19,16)
+        h += .10*np.clip(gap/4.0,0,1)-.08*np.exp(-gap/1.0)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
         h += .08*np.clip(gap/7.0,0,1)-.05*np.exp(-gap/1.5)
