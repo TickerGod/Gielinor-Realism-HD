@@ -202,7 +202,7 @@ def normal_height_field(name, seed):
         h += .14*np.clip(gap/7.0,0,1)-.12*np.exp(-gap/1.2)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
-        h += .12*np.clip((16.0-dist)/7.0,0,1)
+        h += .08*np.clip(gap/7.0,0,1)-.05*np.exp(-gap/1.5)
     elif "brick" in name or name in ("cam_torum_tiles","lassar_undercity_tiles"):
         row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
         d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
