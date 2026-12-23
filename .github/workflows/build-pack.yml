@@ -30,7 +30,7 @@ jobs:
           from pathlib import Path
           from PIL import Image
           files = sorted(Path("materials").glob("*.png"))
-          assert len(files) == 9, f"Expected 9 textures, found {len(files)}"
+          assert len(files) == 27, f"Expected 27 textures, found {len(files)}"
           for path in files:
               with Image.open(path) as im:
                   assert im.format == "PNG"
