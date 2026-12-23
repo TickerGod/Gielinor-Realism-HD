@@ -1,0 +1,7380 @@
+{
+  "schema_version": 1,
+  "upstream_repository": "https://github.com/117HD/RLHD",
+  "upstream_file": "src/main/resources/rs117/hd/scene/materials.json",
+  "upstream_blob_sha": "2854c66ed4026d8ded58d1aa6a9b19005e26a8db",
+  "material_definition_count": 665,
+  "texture_owner_count": 419,
+  "note": "Root material owners are the exact lower-case texture filenames used by TextureManager. This is an upstream material inventory, not proof that every material is assigned to a visible game model.",
+  "materials": [
+    {
+      "material": "UNLIT_125",
+      "filename": "unlit_125.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "UNLIT_125"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TRANSPARENT",
+      "filename": "transparent.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "TRANSPARENT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LAVA_FLOW_MAP",
+      "filename": "lava_flow_map.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "LAVA_FLOW_MAP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FLOW_MAP",
+      "filename": "water_flow_map.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FLOW_MAP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "UNDERWATER_FLOW_MAP",
+      "filename": "underwater_flow_map.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "UNDERWATER_FLOW_MAP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CAUSTICS_MAP",
+      "filename": "caustics_map.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "CAUSTICS_MAP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_NORMAL_MAP_1",
+      "filename": "water_normal_map_1.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_NORMAL_MAP_1"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_NORMAL_MAP_2",
+      "filename": "water_normal_map_2.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_NORMAL_MAP_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FOAM",
+      "filename": "water_foam.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FOAM"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAF_A",
+      "filename": "leaf_a.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAF_A"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAF_A_2",
+      "filename": "leaf_a_2.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAF_A_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOODEN_DOOR_HANDLE",
+      "filename": "wooden_door_handle.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOODEN_DOOR_HANDLE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FLAT",
+      "filename": "water_flat.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FLAT",
+        "WATER_FLAT_FORCE",
+        "MOTHERLODE_MINE_WATER",
+        "WATER_FLAT_FLOW",
+        "WATER_FLAT_FLOW_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BRICK",
+      "filename": "brick.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "BRICK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOOD_PLANKS_1",
+      "filename": "wood_planks_1.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOOD_PLANKS_1"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LARGE_DOOR",
+      "filename": "large_door.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "LARGE_DOOR"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "DARK_WOOD",
+      "filename": "dark_wood.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "DARK_WOOD"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROOF_SHINGLES_RED",
+      "filename": "roof_shingles_red.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROOF_SHINGLES_RED",
+        "VANILLA_ROOF_SHINGLES_RED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOODEN_SCREEN",
+      "filename": "wooden_screen.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOODEN_SCREEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAVES_SIDE",
+      "filename": "leaves_side.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAVES_SIDE",
+        "SEASONLESS_LEAVES_SIDE",
+        "SEASONLESS_LEAVES_SIDE_ALT",
+        "LEAVES_YELLOW_SIDE",
+        "LEAVES_RED_SIDE",
+        "LEAVES_ORANGE_SIDE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": "LEAF_A_2"
+      }
+    },
+    {
+      "material": "LEAVES_SIDE_ALT",
+      "filename": "leaves_side_alt.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAVES_SIDE_ALT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": "LEAF_A_2"
+      }
+    },
+    {
+      "material": "TREE_RINGS",
+      "filename": "tree_rings.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "TREE_RINGS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MOSS_BRANCH",
+      "filename": "moss_branch.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "MOSS_BRANCH"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CONCRETE",
+      "filename": "concrete.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "CONCRETE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "IRON_BARS",
+      "filename": "iron_bars.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "IRON_BARS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "PAINTING_LANDSCAPE",
+      "filename": "painting_landscape.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "PAINTING_LANDSCAPE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "PAINTING_KING",
+      "filename": "painting_king.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "PAINTING_KING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE_DARK",
+      "filename": "marble_dark.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SIMPLE_GRAIN_WOOD",
+      "filename": "simple_grain_wood.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "SIMPLE_GRAIN_WOOD"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_DROPLETS",
+      "filename": "water_droplets.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_DROPLETS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_DROPS",
+      "filename": "water_drops.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_DROPS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "UNDERWATER_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HAY",
+      "filename": "hay.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HAY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "NET",
+      "filename": "net.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "NET"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BOOKCASE",
+      "filename": "bookcase.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "BOOKCASE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROOF_WOODEN_SLATE",
+      "filename": "roof_wooden_slate.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "ROOF_WOODEN_SLATE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CRATE",
+      "filename": "crate.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CRATE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BRICK_BROWN",
+      "filename": "brick_brown.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "BRICK_BROWN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FLAT_2",
+      "filename": "water_flat_2.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FLAT_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SWAMP_WATER_FLAT",
+      "filename": "swamp_water_flat.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "SWAMP_WATER_FLAT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WEB",
+      "filename": "web.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "WEB"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROOF_SLATE",
+      "filename": "roof_slate.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROOF_SLATE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MOSS",
+      "filename": "moss.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "MOSS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TROPICAL_LEAF",
+      "filename": "tropical_leaf.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "TROPICAL_LEAF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WILLOW_LEAVES",
+      "filename": "willow_leaves.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WILLOW_LEAVES",
+        "SEASONLESS_WILLOW_LEAVES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LAVA",
+      "filename": "lava.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "LAVA"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TREE_DOOR_BROWN",
+      "filename": "tree_door_brown.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "TREE_DOOR_BROWN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MAPLE_LEAVES",
+      "filename": "maple_leaves.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "MAPLE_LEAVES",
+        "SEASONLESS_MAPLE_LEAVES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MAGIC_STARS",
+      "filename": "magic_stars.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "MAGIC_STARS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_BRICK",
+      "filename": "sand_brick.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_BRICK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "DOOR_TEXTURE",
+      "filename": "door_texture.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "DOOR_TEXTURE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BLADE",
+      "filename": "blade.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "BLADE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SANDSTONE",
+      "filename": "sandstone.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SANDSTONE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "PAINTING_ELF",
+      "filename": "painting_elf.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "PAINTING_ELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FIRE_CAPE",
+      "filename": "fire_cape.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "FIRE_CAPE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAVES_DISEASED",
+      "filename": "leaves_diseased.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAVES_DISEASED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE",
+      "filename": "marble.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLEAN_TILE",
+      "filename": "clean_tile.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "CLEAN_TILE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROOF_SHINGLES_GRAY",
+      "filename": "roof_shingles_gray.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROOF_SHINGLES_GRAY",
+        "VANILLA_ROOF_SHINGLES_GRAY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROOF_BRICK_TILE",
+      "filename": "roof_brick_tile.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROOF_BRICK_TILE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "STONE_PATTERN",
+      "filename": "stone_pattern.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "STONE_PATTERN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TEXTURE_47",
+      "filename": "texture_47.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "TEXTURE_47"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HIEROGLYPHICS",
+      "filename": "hieroglyphics.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "HIEROGLYPHICS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TEXTURE_49",
+      "filename": "texture_49.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "TEXTURE_49"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROOF_BRICK_TILE_GREEN",
+      "filename": "roof_brick_tile_green.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROOF_BRICK_TILE_GREEN",
+        "HD_ROOF_BRICK_TILE_GREEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLEAN_WOOD_FLOOR",
+      "filename": "clean_wood_floor.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "CLEAN_WOOD_FLOOR"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_FLAKES",
+      "filename": "snow_flakes.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_FLAKES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FROZEN_ABYSSAL_WHIP",
+      "filename": "frozen_abyssal_whip.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "FROZEN_ABYSSAL_WHIP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROOF_BRICK_TILE_DARK",
+      "filename": "roof_brick_tile_dark.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROOF_BRICK_TILE_DARK",
+        "HD_ROOF_BRICK_TILE_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "RED_LAVA",
+      "filename": "red_lava.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "RED_LAVA"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SMOKE_BATTLESTAFF",
+      "filename": "smoke_battlestaff.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "SMOKE_BATTLESTAFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "UNUSED_LEAVES",
+      "filename": "unused_leaves.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "UNUSED_LEAVES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "INFERNAL_CAPE",
+      "filename": "infernal_cape.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "INFERNAL_CAPE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAVES_TOP",
+      "filename": "leaves_top.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAVES_TOP",
+        "LEAVES_TOP_ALT",
+        "SEASONLESS_LEAVES_TOP",
+        "SEASONLESS_LEAVES_TOP_ALT",
+        "LEAVES_YELLOW_TOP",
+        "LEAVES_RED_TOP",
+        "LEAVES_ORANGE_TOP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": "LEAF_A_2"
+      }
+    },
+    {
+      "material": "CLAN_SKULL",
+      "filename": "clan_skull.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_SKULL"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_PARTYHAT",
+      "filename": "clan_partyhat.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_PARTYHAT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_MAGIC_ICON",
+      "filename": "clan_magic_icon.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_MAGIC_ICON"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_MIME_HAPPY",
+      "filename": "clan_mime_happy.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_MIME_HAPPY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_HELMET",
+      "filename": "clan_helmet.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_HELMET"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_SWORDS",
+      "filename": "clan_swords.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_SWORDS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_MIME_SAD",
+      "filename": "clan_mime_sad.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_MIME_SAD"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_SKILLING",
+      "filename": "clan_skilling.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_SKILLING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_FARMING",
+      "filename": "clan_farming.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_FARMING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_ARROWS",
+      "filename": "clan_arrows.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_ARROWS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_RUNE",
+      "filename": "clan_rune.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "CLAN_RUNE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_THIEVING",
+      "filename": "clan_thieving.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_THIEVING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_BONES",
+      "filename": "clan_bones.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_BONES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_CABBAGE",
+      "filename": "clan_cabbage.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_CABBAGE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_CAT",
+      "filename": "clan_cat.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_CAT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_COMPASS",
+      "filename": "clan_compass.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_COMPASS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_FISH",
+      "filename": "clan_fish.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_FISH"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_HITPOINTS",
+      "filename": "clan_hitpoints.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_HITPOINTS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_PRAYER",
+      "filename": "clan_prayer.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_PRAYER"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_HUNTER",
+      "filename": "clan_hunter.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_HUNTER"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_RING",
+      "filename": "clan_ring.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_RING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_ROBINHOOD",
+      "filename": "clan_robinhood.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_ROBINHOOD"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_FLOWER",
+      "filename": "clan_flower.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "CLAN_FLOWER"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_DEFENCE",
+      "filename": "clan_defence.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_DEFENCE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_ZAMORAK",
+      "filename": "clan_zamorak.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_ZAMORAK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_GROUP",
+      "filename": "clan_group.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_GROUP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_GROUP_HARDCORE",
+      "filename": "clan_group_hardcore.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "CLAN_GROUP_HARDCORE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CLAN_EMPTY",
+      "filename": "clan_empty.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "CLAN_EMPTY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SHAYZIEN_LEAVES_TOP",
+      "filename": "shayzien_leaves_top.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "SHAYZIEN_LEAVES_TOP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SHAYZIEN_LEAVES_SIDE",
+      "filename": "shayzien_leaves_side.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "SHAYZIEN_LEAVES_SIDE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ICE",
+      "filename": "water_ice.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ICE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_ROOF",
+      "filename": "snow_roof.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_ROOF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SMALL_SNOWFLAKES",
+      "filename": "small_snowflakes.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SMALL_SNOWFLAKES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "COLOR_MAP",
+      "filename": "color_map.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "COLOR_MAP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CONCRETE_DARK",
+      "filename": "concrete_dark.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "CONCRETE_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HIEROGLYPHICS_LARGE",
+      "filename": "hieroglyphics_large.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "HIEROGLYPHICS_LARGE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HIEROGLYPHICS_SMALL",
+      "filename": "hieroglyphics_small.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "HIEROGLYPHICS_SMALL"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FOG_STATIC",
+      "filename": "fog_static.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "FOG_STATIC",
+        "FOG_VERY_SLOW",
+        "FOG_SLOW",
+        "FOG_MEDIUM",
+        "FOG_FAST",
+        "FOG_VERY_FAST"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FOG_LIGHT_STATIC",
+      "filename": "fog_light_static.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "FOG_LIGHT_STATIC",
+        "FOG_LIGHT_VERY_SLOW",
+        "FOG_LIGHT_SLOW",
+        "FOG_LIGHT_MEDIUM",
+        "FOG_LIGHT_FAST",
+        "FOG_LIGHT_VERY_FAST"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FOG_HEAVY_STATIC",
+      "filename": "fog_heavy_static.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "FOG_HEAVY_STATIC",
+        "FOG_HEAVY_VERY_SLOW",
+        "FOG_HEAVY_SLOW",
+        "FOG_HEAVY_MEDIUM",
+        "FOG_HEAVY_FAST",
+        "FOG_HEAVY_VERY_FAST"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SKULLS",
+      "filename": "skulls.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "SKULLS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SKULLS_FOG",
+      "filename": "skulls_fog.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "SKULLS_FOG"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SKULLS_FOG_LIGHT",
+      "filename": "skulls_fog_light.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "SKULLS_FOG_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SKULLS_FOG_DARK",
+      "filename": "skulls_fog_dark.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "SKULLS_FOG_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BRICK_BROWN_HORIZONTAL",
+      "filename": "brick_brown_horizontal.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "BRICK_BROWN_HORIZONTAL"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FORTIS_ROADS",
+      "filename": "fortis_roads.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "FORTIS_ROADS",
+        "FORTIS_ROADS_MIRRORED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_ACACIA01",
+      "filename": "leafy_acacia01.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_ACACIA01"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": "LEAF_A_2"
+      }
+    },
+    {
+      "material": "LEAFY_STONEPINE01",
+      "filename": "leafy_stonepine01.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_STONEPINE01"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": "LEAF_A_2"
+      }
+    },
+    {
+      "material": "BRICK_CAM_TORUM",
+      "filename": "brick_cam_torum.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "BRICK_CAM_TORUM"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BRICK_CAM_TORUM_2",
+      "filename": "brick_cam_torum_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "BRICK_CAM_TORUM_2",
+        "BRICK_CAM_TORUM_2_STONE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_FROSTY",
+      "filename": "leafytree_frosty.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_FROSTY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_TILED_FROSTY",
+      "filename": "leafytree_tiled_frosty.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_TILED_FROSTY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TEXTURE_THATCHED02",
+      "filename": "texture_thatched02.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "TEXTURE_THATCHED02"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_OPEN",
+      "filename": "water_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SHELF",
+      "filename": "water_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_DROPOFF",
+      "filename": "water_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_DEEP",
+      "filename": "water_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_TRENCH",
+      "filename": "water_trench.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_TRENCH"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_STORMY",
+      "filename": "water_stormy.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_STORMY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_STORMY_OPEN",
+      "filename": "water_stormy_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_STORMY_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_STORMY_SHELF",
+      "filename": "water_stormy_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_STORMY_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_STORMY_DROPOFF",
+      "filename": "water_stormy_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_STORMY_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_STORMY_DEEP",
+      "filename": "water_stormy_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_STORMY_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SUNBAKED",
+      "filename": "water_sunbaked.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SUNBAKED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SUNBAKED_OPEN",
+      "filename": "water_sunbaked_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SUNBAKED_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SUNBAKED_SHELF",
+      "filename": "water_sunbaked_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SUNBAKED_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SUNBAKED_DROPOFF",
+      "filename": "water_sunbaked_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SUNBAKED_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SUNBAKED_DEEP",
+      "filename": "water_sunbaked_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SUNBAKED_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_PROFANE",
+      "filename": "water_profane.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_PROFANE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_PROFANE_OPEN",
+      "filename": "water_profane_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_PROFANE_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_PROFANE_SHELF",
+      "filename": "water_profane_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_PROFANE_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_PROFANE_DROPOFF",
+      "filename": "water_profane_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_PROFANE_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_PROFANE_DEEP",
+      "filename": "water_profane_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_PROFANE_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CURSED",
+      "filename": "water_cursed.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CURSED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CURSED_OPEN",
+      "filename": "water_cursed_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CURSED_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CURSED_SHELF",
+      "filename": "water_cursed_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CURSED_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CURSED_DROPOFF",
+      "filename": "water_cursed_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CURSED_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CURSED_DEEP",
+      "filename": "water_cursed_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CURSED_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SCALDING",
+      "filename": "water_scalding.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SCALDING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SCALDING_OPEN",
+      "filename": "water_scalding_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SCALDING_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SCALDING_SHELF",
+      "filename": "water_scalding_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SCALDING_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SCALDING_DROPOFF",
+      "filename": "water_scalding_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SCALDING_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_SCALDING_DEEP",
+      "filename": "water_scalding_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_SCALDING_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ICY",
+      "filename": "water_icy.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ICY"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ICY_OPEN",
+      "filename": "water_icy_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ICY_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ICY_SHELF",
+      "filename": "water_icy_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ICY_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ICY_DROPOFF",
+      "filename": "water_icy_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ICY_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ICY_DEEP",
+      "filename": "water_icy_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ICY_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ENDLESS",
+      "filename": "water_endless.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ENDLESS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ENDLESS_OPEN",
+      "filename": "water_endless_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ENDLESS_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ENDLESS_SHELF",
+      "filename": "water_endless_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ENDLESS_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ENDLESS_DROPOFF",
+      "filename": "water_endless_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ENDLESS_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_ENDLESS_DEEP",
+      "filename": "water_endless_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_ENDLESS_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CRYSTAL",
+      "filename": "water_crystal.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CRYSTAL"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CRYSTAL_OPEN",
+      "filename": "water_crystal_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CRYSTAL_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CRYSTAL_SHELF",
+      "filename": "water_crystal_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CRYSTAL_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CRYSTAL_DROPOFF",
+      "filename": "water_crystal_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CRYSTAL_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_CRYSTAL_DEEP",
+      "filename": "water_crystal_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_CRYSTAL_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FETID",
+      "filename": "water_fetid.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FETID"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FETID_OPEN",
+      "filename": "water_fetid_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FETID_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FETID_SHELF",
+      "filename": "water_fetid_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FETID_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FETID_DROPOFF",
+      "filename": "water_fetid_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FETID_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_FETID_DEEP",
+      "filename": "water_fetid_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_FETID_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_TANGLED",
+      "filename": "water_tangled.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_TANGLED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_TANGLED_OPEN",
+      "filename": "water_tangled_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_TANGLED_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_TANGLED_SHELF",
+      "filename": "water_tangled_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_TANGLED_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_TANGLED_DROPOFF",
+      "filename": "water_tangled_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_TANGLED_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_TANGLED_DEEP",
+      "filename": "water_tangled_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_TANGLED_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_JAGGED",
+      "filename": "water_jagged.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_JAGGED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_JAGGED_OPEN",
+      "filename": "water_jagged_open.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_JAGGED_OPEN"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_JAGGED_SHELF",
+      "filename": "water_jagged_shelf.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_JAGGED_SHELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_JAGGED_DROPOFF",
+      "filename": "water_jagged_dropoff.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_JAGGED_DROPOFF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_JAGGED_DEEP",
+      "filename": "water_jagged_deep.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_JAGGED_DEEP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_JATOBA",
+      "filename": "leafy_jatoba.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_JATOBA"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_JATOBA_TILED",
+      "filename": "leafy_jatoba_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_JATOBA_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_JATOBA_DISEASED",
+      "filename": "leafy_jatoba_diseased.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_JATOBA_DISEASED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_JATOBA_DISEASED_TILED",
+      "filename": "leafy_jatoba_diseased_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_JATOBA_DISEASED_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_CAMPHOR",
+      "filename": "leafy_camphor.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_CAMPHOR"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_CAMPHOR_TILED",
+      "filename": "leafy_camphor_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_CAMPHOR_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_CAMPHOR_DISEASED",
+      "filename": "leafy_camphor_diseased.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_CAMPHOR_DISEASED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_CAMPHOR_DISEASED_TILED",
+      "filename": "leafy_camphor_diseased_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_CAMPHOR_DISEASED_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_IRONWOOD",
+      "filename": "leafy_ironwood.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_IRONWOOD"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_IRONWOOD_TILED",
+      "filename": "leafy_ironwood_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_IRONWOOD_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_IRONWOOD_DISEASED",
+      "filename": "leafy_ironwood_diseased.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_IRONWOOD_DISEASED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_IRONWOOD_DISEASED_TILED",
+      "filename": "leafy_ironwood_diseased_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_IRONWOOD_DISEASED_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_ROSEWOOD",
+      "filename": "leafy_rosewood.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_ROSEWOOD"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_ROSEWOOD_TILED",
+      "filename": "leafy_rosewood_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_ROSEWOOD_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_ROSEWOOD_DISEASED",
+      "filename": "leafy_rosewood_diseased.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_ROSEWOOD_DISEASED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFY_ROSEWOOD_DISEASED_TILED",
+      "filename": "leafy_rosewood_diseased_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFY_ROSEWOOD_DISEASED_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_WATER_NORMAL",
+      "filename": "hd_water_normal.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "HD_WATER_NORMAL"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_WATER_CAUSTIC",
+      "filename": "hd_water_caustic.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "HD_WATER_CAUSTIC"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_OUT_OF_BOUNDS",
+      "filename": "water_out_of_bounds.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_OUT_OF_BOUNDS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_DARKWOOD",
+      "filename": "leafytree_darkwood.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_DARKWOOD"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_DARKWOOD_TILED",
+      "filename": "leafytree_darkwood_tiled.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_DARKWOOD_TILED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_AUTUMN01",
+      "filename": "leafytree_autumn01.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_AUTUMN01"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_TILED_AUTUMN01",
+      "filename": "leafytree_tiled_autumn01.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_TILED_AUTUMN01"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_AUTUMN02",
+      "filename": "leafytree_autumn02.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_AUTUMN02"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAFYTREE_TILED_AUTUMN02",
+      "filename": "leafytree_tiled_autumn02.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAFYTREE_TILED_AUTUMN02"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TFA_VOID",
+      "filename": "tfa_void.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "TFA_VOID",
+        "TFA_VOID_DENSE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GLASS_1",
+      "filename": "glass_1.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "GLASS_1"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WHITE",
+      "filename": "white.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "WHITE",
+        "BLANK_GLOSS",
+        "BLANK_SEMIGLOSS",
+        "BLANK_SUPERGLOSS",
+        "ICE_4"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_400",
+      "filename": "gray_400.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_400"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_300",
+      "filename": "gray_300.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_300"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_250",
+      "filename": "gray_250.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_250"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_200",
+      "filename": "gray_200.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_200"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_175",
+      "filename": "gray_175.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_175"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_150",
+      "filename": "gray_150.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_150"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_125",
+      "filename": "gray_125.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_125"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_115",
+      "filename": "gray_115.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_115"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_110",
+      "filename": "gray_110.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_110"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_90",
+      "filename": "gray_90.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_90"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_85",
+      "filename": "gray_85.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_85",
+        "BASE_SEMIGLOSS",
+        "BASE_GLOSS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_80",
+      "filename": "gray_80.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_80"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_75",
+      "filename": "gray_75.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_75",
+        "CRYSTAL"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_70",
+      "filename": "gray_70.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_70"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_65",
+      "filename": "gray_65.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_65",
+        "OOZE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_60",
+      "filename": "gray_60.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_60"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_55",
+      "filename": "gray_55.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_55"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_50",
+      "filename": "gray_50.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_50"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_45",
+      "filename": "gray_45.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_45"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_35",
+      "filename": "gray_35.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_35"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_25",
+      "filename": "gray_25.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_25"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAY_05",
+      "filename": "gray_05.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRAY_05"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BLACK",
+      "filename": "black.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "BLACK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "PURE_BLACK",
+      "filename": "pure_black.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "PURE_BLACK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SMOOTH_SNOW_N",
+      "filename": "smooth_snow_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SMOOTH_SNOW_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SMOOTH_SNOW",
+      "filename": "smooth_snow.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SMOOTH_SNOW",
+        "SMOOTH_SNOW_DIM",
+        "SMOOTH_SNOW_SEMI_DARK",
+        "SMOOTH_SNOW_DARK",
+        "ICE_1",
+        "ICE_1_HIGHGLOSS",
+        "ICE_2"
+      ],
+      "declared_maps": {
+        "normalMap": "SMOOTH_SNOW_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SMOOTH_SNOW_COLORED",
+      "filename": "smooth_snow_colored.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SMOOTH_SNOW_COLORED"
+      ],
+      "declared_maps": {
+        "normalMap": "SMOOTH_SNOW_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_1_N",
+      "filename": "snow_1_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_1",
+      "filename": "snow_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_1"
+      ],
+      "declared_maps": {
+        "normalMap": "SNOW_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_2_N",
+      "filename": "snow_2_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_2",
+      "filename": "snow_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_2"
+      ],
+      "declared_maps": {
+        "normalMap": "SNOW_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_3_N",
+      "filename": "snow_3_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_3_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SNOW_3",
+      "filename": "snow_3.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SNOW_3",
+        "SNOW_3_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": "SNOW_3_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRASS_1",
+      "filename": "grass_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "GRASS_1",
+        "GRASS_1_DARK",
+        "GRASS_SCROLLING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRASS_2",
+      "filename": "grass_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "GRASS_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRASS_3",
+      "filename": "grass_3.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "GRASS_3"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRASS_BLADE",
+      "filename": "grass_blade.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "GRASS_BLADE",
+        "GRASS_BLADE_90",
+        "GRASS_BLADE_85"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "COLORED_GRASS",
+      "filename": "colored_grass.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "COLORED_GRASS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "DIRT_1_N",
+      "filename": "dirt_1_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "DIRT_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "DIRT_1",
+      "filename": "dirt_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "DIRT_1",
+        "DIRT_1_LIGHT",
+        "DIRT_1_MEDIUM_LIGHT",
+        "DIRT_1_VERY_LIGHT",
+        "DIRT_1_SEMI_DARK",
+        "DIRT_1_DARK",
+        "DIRT_1_VERY_DARK",
+        "DIRT_1_VERT",
+        "DIRT_1_SHINY"
+      ],
+      "declared_maps": {
+        "normalMap": "DIRT_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "DIRT_2_N",
+      "filename": "dirt_2_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "DIRT_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "DIRT_2",
+      "filename": "dirt_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "DIRT_2",
+        "DIRT_2_VERT",
+        "DIRT_2_LIGHT",
+        "DIRT_2_VERY_LIGHT",
+        "DIRT_2_DARK",
+        "DIRT_2_SHINY"
+      ],
+      "declared_maps": {
+        "normalMap": "DIRT_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAVEL_N",
+      "filename": "gravel_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "GRAVEL_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRAVEL",
+      "filename": "gravel.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "GRAVEL",
+        "VERTICAL_GRAVEL",
+        "GRAVEL_SEMI_LIGHT",
+        "GRAVEL_LIGHT",
+        "GRAVEL_TOA",
+        "GRAVEL_SHINY",
+        "GRAVEL_SHINY_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "GRAVEL_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_1_N",
+      "filename": "sand_1_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_1",
+      "filename": "sand_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_1"
+      ],
+      "declared_maps": {
+        "normalMap": "SAND_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_2_N",
+      "filename": "sand_2_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_2",
+      "filename": "sand_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_2"
+      ],
+      "declared_maps": {
+        "normalMap": "SAND_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_3_N",
+      "filename": "sand_3_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_3_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_3",
+      "filename": "sand_3.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_3"
+      ],
+      "declared_maps": {
+        "normalMap": "SAND_3_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_4",
+      "filename": "sand_4.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_4",
+        "SAND_4_MIRRORED"
+      ],
+      "declared_maps": {
+        "normalMap": "DIRT_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SAND_5",
+      "filename": "sand_5.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "SAND_5"
+      ],
+      "declared_maps": {
+        "normalMap": "DIRT_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRUNGE_1_N",
+      "filename": "grunge_1_n.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRUNGE_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRUNGE_1",
+      "filename": "grunge_1.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRUNGE_1",
+        "GRUNGE_1_LIGHT",
+        "GRUNGE_1_DARK",
+        "GRUNGE_1_VERY_DARK",
+        "GRUNGE_1_VERY_LIGHT",
+        "GRUNGE_1_SHINY",
+        "GRUNGE_1_LIGHT_SHINY",
+        "SLIME_GRUNGE",
+        "SLIME_GRUNGE_LIGHT",
+        "PLANT_GRUNGE_1"
+      ],
+      "declared_maps": {
+        "normalMap": "GRUNGE_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRUNGE_2_N",
+      "filename": "grunge_2_n.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRUNGE_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRUNGE_2",
+      "filename": "grunge_2.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRUNGE_2",
+        "GRUNGE_2_MATTE",
+        "GRUNGE_2_SHINY",
+        "SUBMERGED_GRUNGE_2",
+        "ICE_3",
+        "PLANT_GRUNGE_2",
+        "PLANT_GRUNGE_2_DARK",
+        "BONE",
+        "BONE_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": "GRUNGE_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRUNGE_3_N",
+      "filename": "grunge_3_n.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRUNGE_3_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GRUNGE_3",
+      "filename": "grunge_3.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "GRUNGE_3",
+        "GRUNGE_3_MIRRORED",
+        "GRUNGE_3_SMOOTH",
+        "GRUNGE_3_SMOOTH_LIGHT",
+        "GRUNGE_3_GLOSS",
+        "GRUNGE_3_SHINY",
+        "GRUNGE_3_LIGHT",
+        "GRUNGE_3_LIGHT_MATTE",
+        "GRUNGE_3_LIGHT_SHINY",
+        "GRUNGE_3_LIGHT_VERY_SHINY",
+        "GRUNGE_3_LIGHT_SUPER_SHINY",
+        "GRUNGE_3_DARK",
+        "WATER_FOUNTAIN_FLAT",
+        "WATER_FOUNTAIN_FLAT_LIGHT",
+        "SWAMP_WATER_FLAT_FLOW",
+        "GRUNGE_3_DULL",
+        "WATER_SLUDGE"
+      ],
+      "declared_maps": {
+        "normalMap": "GRUNGE_3_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_1_N",
+      "filename": "rock_1_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_1",
+      "filename": "rock_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_1",
+        "ROCK_1_LIGHT",
+        "ROCK_1_LIGHT_SMOOTH"
+      ],
+      "declared_maps": {
+        "normalMap": "ROCK_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_2_N",
+      "filename": "rock_2_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_2",
+      "filename": "rock_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_2",
+        "ROCK_2_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "ROCK_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_3_D",
+      "filename": "rock_3_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_3_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_3_N",
+      "filename": "rock_3_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_3_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_3",
+      "filename": "rock_3.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_3",
+        "ROCK_3_MEDIUM_DARK",
+        "ROCK_3_DARK",
+        "ROCK_3_VERY_DARK",
+        "ROCK_3_LIGHT",
+        "ROCK_3_VERY_LIGHT_SMOOTH",
+        "ROCK_3_SMOOTH",
+        "ROCK_3_SEMI_SMOOTH",
+        "ROCK_3_SMOOTH_LIGHT",
+        "ROCK_3_SEMI_SMOOTH_LIGHT",
+        "ROCK_3_ORE",
+        "EADGARS_CAVE_FIX",
+        "TROLLHEIM_WALL_FIX_1",
+        "TROLLHEIM_WALL_FIX_2"
+      ],
+      "declared_maps": {
+        "normalMap": "ROCK_3_N",
+        "displacementMap": "ROCK_3_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_4_D",
+      "filename": "rock_4_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_4_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_4_N",
+      "filename": "rock_4_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_4_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_4",
+      "filename": "rock_4.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_4",
+        "ROCK_4_DARK",
+        "ROCK_4_ORE"
+      ],
+      "declared_maps": {
+        "normalMap": "ROCK_4_N",
+        "displacementMap": "ROCK_4_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_5_D",
+      "filename": "rock_5_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_5_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_5_N",
+      "filename": "rock_5_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_5_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_5",
+      "filename": "rock_5.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_5",
+        "ROCK_5_LIGHT",
+        "ROCK_5_ORE"
+      ],
+      "declared_maps": {
+        "normalMap": "ROCK_5_N",
+        "displacementMap": "ROCK_5_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_6_N",
+      "filename": "rock_6_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_6_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_6",
+      "filename": "rock_6.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_6",
+        "ROCK_6_DARK",
+        "ROCK_6_LIGHT",
+        "ROCK_6_VERY_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "ROCK_6_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROCK_7",
+      "filename": "rock_7.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "ROCK_7",
+        "ROCK_7_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "ROCK_3_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ROPE",
+      "filename": "rope.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "ROPE",
+        "ROPE_LIGHT",
+        "ROPE_SEMI_LIGHT",
+        "ROPE_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CARPET_N",
+      "filename": "carpet_n.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "CARPET_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CARPET",
+      "filename": "carpet.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "CARPET",
+        "CARPET_LIGHT",
+        "CARPET_VERY_LIGHT",
+        "CARPET_SUPER_LIGHT",
+        "CARPET_ULTRA_LIGHT",
+        "CARPET_LIGHT_SMOOTH",
+        "CARPET_VERY_LIGHT_SMOOTH",
+        "CARPET_SUPER_LIGHT_SMOOTH",
+        "CARPET_ULTRA_LIGHT_SMOOTH",
+        "CARPET_SEMI_DARK",
+        "CARPET_DARK",
+        "SAIL_CLOTH",
+        "SAIL_CLOTH_LIGHT",
+        "SAIL_CLOTH_LIGHT_SMOOTH"
+      ],
+      "declared_maps": {
+        "normalMap": "CARPET_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BURLAP",
+      "filename": "burlap.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "BURLAP",
+        "BURLAP_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FUR_N",
+      "filename": "fur_n.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "FUR_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FUR",
+      "filename": "fur.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "FUR"
+      ],
+      "declared_maps": {
+        "normalMap": "FUR_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FALADOR_PATH_BRICK_N",
+      "filename": "falador_path_brick_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "FALADOR_PATH_BRICK_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FALADOR_PATH_BRICK_D",
+      "filename": "falador_path_brick_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "FALADOR_PATH_BRICK_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "FALADOR_PATH_BRICK",
+      "filename": "falador_path_brick.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "FALADOR_PATH_BRICK"
+      ],
+      "declared_maps": {
+        "normalMap": "FALADOR_PATH_BRICK_N",
+        "displacementMap": "FALADOR_PATH_BRICK_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BRICK_PATH_N",
+      "filename": "brick_path_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "BRICK_PATH_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BRICK_PATH",
+      "filename": "brick_path.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "BRICK_PATH"
+      ],
+      "declared_maps": {
+        "normalMap": "BRICK_PATH_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "JAGGED_STONE_TILE_D",
+      "filename": "jagged_stone_tile_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "JAGGED_STONE_TILE_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "JAGGED_STONE_TILE_N",
+      "filename": "jagged_stone_tile_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "JAGGED_STONE_TILE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "JAGGED_STONE_TILE",
+      "filename": "jagged_stone_tile.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "JAGGED_STONE_TILE",
+        "POTTERY_OVEN_STONE"
+      ],
+      "declared_maps": {
+        "normalMap": "JAGGED_STONE_TILE_N",
+        "displacementMap": "JAGGED_STONE_TILE_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TILE_SMALL_1",
+      "filename": "tile_small_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "TILE_SMALL_1"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TILE_SMALL_2",
+      "filename": "tile_small_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "TILE_SMALL_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TILES_2X2_1_N",
+      "filename": "tiles_2x2_1_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "TILES_2X2_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TILES_2X2_1",
+      "filename": "tiles_2x2_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "TILES_2X2_1",
+        "TILES_2X2_1_GLOSS",
+        "TILES_2X2_1_SEMIGLOSS"
+      ],
+      "declared_maps": {
+        "normalMap": "TILES_2X2_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TILES_2X2_2_N",
+      "filename": "tiles_2x2_2_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "TILES_2X2_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "TILES_2X2_2",
+      "filename": "tiles_2x2_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "TILES_2X2_2",
+        "TILES_2X2_2_GLOSS",
+        "TILES_2X2_2_SEMIGLOSS"
+      ],
+      "declared_maps": {
+        "normalMap": "TILES_2X2_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE_1",
+      "filename": "marble_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE_1",
+        "MARBLE_1_GLOSS",
+        "MARBLE_1_LIGHT",
+        "MARBLE_1_DARK",
+        "MARBLE_1_SEMIGLOSS",
+        "CASTLE_DRAKEN_BRICK_FLOOR",
+        "DARKMEYER_BRICK_PATH",
+        "DARKMEYER_BRICK_PATH_BLEND"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE_2",
+      "filename": "marble_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE_2",
+        "MARBLE_2_GLOSS",
+        "MARBLE_2_SEMIGLOSS",
+        "MARBLE_2_DARK",
+        "LASSAR_UNDERCITY_TILES",
+        "LASSAR_UNDERCITY_TILES_SUBMERGED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE_3",
+      "filename": "marble_3.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE_3",
+        "MARBLE_3_GLOSS",
+        "MARBLE_3_SEMIGLOSS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE_4_N",
+      "filename": "marble_4_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE_4_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE_4",
+      "filename": "marble_4.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE_4",
+        "MARBLE_4_GLOSS",
+        "MARBLE_4_SEMI_LIGHT",
+        "MARBLE_4_LIGHT_GLOSS",
+        "MARBLE_4_SEMI_LIGHT_GLOSS"
+      ],
+      "declared_maps": {
+        "normalMap": "MARBLE_4_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "MARBLE_4_LOW_CONTRAST",
+      "filename": "marble_4_low_contrast.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "MARBLE_4_LOW_CONTRAST",
+        "MARBLE_4_LOW_CONTRAST_GLOSS",
+        "MARBLE_4_LOW_CONTRAST_SEMI_LIGHT_GLOSS",
+        "MARBLE_4_LOW_CONTRAST_LIGHT_GLOSS"
+      ],
+      "declared_maps": {
+        "normalMap": "MARBLE_4_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LASSAR_UNDERCITY_TILE_N",
+      "filename": "lassar_undercity_tile_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "LASSAR_UNDERCITY_TILE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LASSAR_UNDERCITY_TILE_D",
+      "filename": "lassar_undercity_tile_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "LASSAR_UNDERCITY_TILE_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "CAM_TORUM_TILE_AO",
+      "filename": "cam_torum_tile_ao.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "CAM_TORUM_TILE_AO"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_LAVA_1",
+      "filename": "hd_lava_1.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "HD_LAVA_1"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_LAVA_2",
+      "filename": "hd_lava_2.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "HD_LAVA_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_MAGMA_1",
+      "filename": "hd_magma_1.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "HD_MAGMA_1"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_MAGMA_2",
+      "filename": "hd_magma_2.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "HD_MAGMA_2"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BARK_N",
+      "filename": "bark_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "BARK_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BARK",
+      "filename": "bark.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "BARK",
+        "SEMI_LIGHT_BARK",
+        "LIGHT_BARK",
+        "LIGHT_BARK_SMOOTH",
+        "VERY_LIGHT_BARK"
+      ],
+      "declared_maps": {
+        "normalMap": "BARK_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BARK_STONEPINE_N",
+      "filename": "bark_stonepine_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "BARK_STONEPINE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BARK_STONEPINE",
+      "filename": "bark_stonepine.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "BARK_STONEPINE",
+        "LIGHT_BARK_STONEPINE"
+      ],
+      "declared_maps": {
+        "normalMap": "BARK_STONEPINE_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "BARK_STONEPINE_2",
+      "filename": "bark_stonepine_2.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "BARK_STONEPINE_2"
+      ],
+      "declared_maps": {
+        "normalMap": "BARK_STONEPINE_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAF_VEINS_N",
+      "filename": "leaf_veins_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAF_VEINS_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAF_VEINS",
+      "filename": "leaf_veins.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAF_VEINS",
+        "LEAF_VEINS_LIGHT",
+        "LEAF_VEINS_VERY_LIGHT",
+        "LEAF_VEINS_PALM",
+        "LEAF_VEINS_PALM_LIGHT",
+        "LEAF_VEINS_DARK",
+        "LEAF_VEINS_DARKER",
+        "LEAF_VEINS_DARKEST"
+      ],
+      "declared_maps": {
+        "normalMap": "LEAF_VEINS_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAVES_1_N",
+      "filename": "leaves_1_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAVES_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEAVES_1",
+      "filename": "leaves_1.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "LEAVES_1"
+      ],
+      "declared_maps": {
+        "normalMap": "LEAVES_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOOD_GRAIN",
+      "filename": "wood_grain.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOOD_GRAIN",
+        "WOOD_GRAIN_LIGHT",
+        "WOOD_GRAIN_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOOD_GRAIN_2_N",
+      "filename": "wood_grain_2_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOOD_GRAIN_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOOD_GRAIN_2",
+      "filename": "wood_grain_2.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOOD_GRAIN_2",
+        "WOOD_GRAIN_2_SMOOTH",
+        "WOOD_GRAIN_2_SMOOTH_SHINY",
+        "WOOD_GRAIN_2_LIGHT",
+        "WOOD_GRAIN_2_SMOOTH_LIGHT",
+        "WOOD_GRAIN_2_WIDE"
+      ],
+      "declared_maps": {
+        "normalMap": "WOOD_GRAIN_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOOD_GRAIN_3_D",
+      "filename": "wood_grain_3_d.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOOD_GRAIN_3_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOOD_GRAIN_3_N",
+      "filename": "wood_grain_3_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOOD_GRAIN_3_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WOOD_GRAIN_3",
+      "filename": "wood_grain_3.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WOOD_GRAIN_3",
+        "WOOD_GRAIN_3_LIGHT",
+        "WOOD_GRAIN_3_SEMILIGHT",
+        "WOOD_GRAIN_3_SEMILIGHT_DULL",
+        "WOOD_GRAIN_3_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": "WOOD_GRAIN_3_N",
+        "displacementMap": "WOOD_GRAIN_3_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_INFERNAL_CAPE",
+      "filename": "hd_infernal_cape.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "HD_INFERNAL_CAPE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "LEGACY_INFERNAL_CAPE",
+      "filename": "legacy_infernal_cape.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "LEGACY_INFERNAL_CAPE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_BRICK_N",
+      "filename": "hd_brick_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_BRICK_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_BRICK_D",
+      "filename": "hd_brick_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_BRICK_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_BRICK",
+      "filename": "hd_brick.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_BRICK",
+        "HD_BRICK_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_BRICK_N",
+        "displacementMap": "HD_BRICK_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_ROOF_SHINGLES_N",
+      "filename": "hd_roof_shingles_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_ROOF_SHINGLES_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_ROOF_SHINGLES_D",
+      "filename": "hd_roof_shingles_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_ROOF_SHINGLES_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_ROOF_SHINGLES_RED",
+      "filename": "hd_roof_shingles_red.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_ROOF_SHINGLES_RED"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_ROOF_SHINGLES_N",
+        "displacementMap": "HD_ROOF_SHINGLES_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_BRICK_BROWN",
+      "filename": "hd_brick_brown.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_BRICK_BROWN"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_BRICK_N",
+        "displacementMap": "HD_BRICK_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_LAVA_3",
+      "filename": "hd_lava_3.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "HD_LAVA_3"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": "LAVA_FLOW_MAP",
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_ROOF_SHINGLES_GRAY",
+      "filename": "hd_roof_shingles_gray.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_ROOF_SHINGLES_GRAY"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_ROOF_SHINGLES_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_SIMPLE_GRAIN_WOOD_D",
+      "filename": "hd_simple_grain_wood_d.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_SIMPLE_GRAIN_WOOD_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_SIMPLE_GRAIN_WOOD_N",
+      "filename": "hd_simple_grain_wood_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_SIMPLE_GRAIN_WOOD_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_SIMPLE_GRAIN_WOOD",
+      "filename": "hd_simple_grain_wood.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_SIMPLE_GRAIN_WOOD"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_SIMPLE_GRAIN_WOOD_N",
+        "displacementMap": "HD_SIMPLE_GRAIN_WOOD_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WORN_TILES_N",
+      "filename": "worn_tiles_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WORN_TILES_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WORN_TILES",
+      "filename": "worn_tiles.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WORN_TILES"
+      ],
+      "declared_maps": {
+        "normalMap": "WORN_TILES_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_STONE_PATTERN_N",
+      "filename": "hd_stone_pattern_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_STONE_PATTERN_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_STONE_PATTERN_D",
+      "filename": "hd_stone_pattern_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_STONE_PATTERN_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_STONE_PATTERN",
+      "filename": "hd_stone_pattern.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_STONE_PATTERN"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_STONE_PATTERN_N",
+        "displacementMap": "HD_STONE_PATTERN_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "STONE_N",
+      "filename": "stone_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "STONE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "STONE",
+      "filename": "stone.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "STONE",
+        "STONE_DARK",
+        "STONE_NORMALED",
+        "STONE_NORMALED_VERY_DARK",
+        "STONE_NORMALED_DARK",
+        "STONE_NORMALED_LIGHT",
+        "STONE_NORMALED_VERY_LIGHT",
+        "STONE_LOWGLOSS",
+        "STONE_SEMIGLOSS",
+        "STONE_SCROLLING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "SMOOTH_STONE",
+      "filename": "smooth_stone.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "CAM_TORUM_TILES",
+        "SMOOTH_STONE",
+        "SMOOTH_STONE_SLIGHTLY_LIGHT",
+        "SMOOTH_STONE_LIGHT",
+        "SMOOTH_STONE_SEMI_DARK",
+        "SMOOTH_STONE_DARK",
+        "SMOOTH_STONE_VERY_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "STONE_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GEM_STONE",
+      "filename": "gem_stone.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "GEM_STONE"
+      ],
+      "declared_maps": {
+        "normalMap": "METALLIC_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WALL_STONE_N",
+      "filename": "wall_stone_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WALL_STONE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WALL_STONE",
+      "filename": "wall_stone.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WALL_STONE",
+        "WALL_STONE_ALT",
+        "WALL_STONE_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "WALL_STONE_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "METALLIC_1_N",
+      "filename": "metallic_1_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "METALLIC_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "METALLIC_1",
+      "filename": "metallic_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "METALLIC_1",
+        "METALLIC_1_SEMIGLOSS",
+        "METALLIC_1_GLOSS",
+        "METALLIC_1_HIGHGLOSS",
+        "METALLIC_1_LIGHT",
+        "METALLIC_1_LIGHT_SMOOTH",
+        "METALLIC_1_LIGHT_SEMIGLOSS",
+        "METALLIC_1_LIGHT_GLOSS",
+        "METALLIC_1_LIGHT_HIGHGLOSS",
+        "METALLIC_1_LIGHT_SUPER_HIGHGLOSS",
+        "METALLIC_1_SEMI_LIGHT",
+        "METALLIC_1_LIGHTER",
+        "METALLIC_1_LIGHTER_SMOOTH",
+        "METALLIC_1_VERY_LIGHT",
+        "METALLIC_1_VERY_LIGHT_SMOOTH",
+        "METALLIC_1_LIGHT_LOW_GLOSS",
+        "METALLIC_1_SMOOTH",
+        "METALLIC_1_SMOOTH_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "METALLIC_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "METALLIC_2_N",
+      "filename": "metallic_2_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "METALLIC_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "METALLIC_2",
+      "filename": "metallic_2.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "TAR",
+        "METALLIC_2"
+      ],
+      "declared_maps": {
+        "normalMap": "METALLIC_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "METALLIC_NONE_GLOSS",
+      "filename": "metallic_none_gloss.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "METALLIC_NONE_GLOSS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATTLE_1",
+      "filename": "wattle_1.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WATTLE_1",
+        "WATTLE_1_VERY_LIGHT",
+        "WATTLE_1_SEMI_DARK",
+        "WATTLE_1_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WATER_PUDDLE",
+      "filename": "water_puddle.png",
+      "category": "water-liquid-ice",
+      "root_material": true,
+      "references": [
+        "WATER_PUDDLE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_WOOD_PLANKS_1_N",
+      "filename": "hd_wood_planks_1_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_WOOD_PLANKS_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_WOOD_PLANKS_1",
+      "filename": "hd_wood_planks_1.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_WOOD_PLANKS_1"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_WOOD_PLANKS_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_WOOD_PLANKS_2_N",
+      "filename": "hd_wood_planks_2_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_WOOD_PLANKS_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_WOOD_PLANKS_2",
+      "filename": "hd_wood_planks_2.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_WOOD_PLANKS_2"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_WOOD_PLANKS_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_CRATE_N",
+      "filename": "hd_crate_n.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "HD_CRATE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_CRATE",
+      "filename": "hd_crate.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "HD_CRATE"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_CRATE_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_ROOF_BRICK_TILE_N",
+      "filename": "hd_roof_brick_tile_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_ROOF_BRICK_TILE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_ROOF_BRICK_TILE",
+      "filename": "hd_roof_brick_tile.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_ROOF_BRICK_TILE"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_ROOF_BRICK_TILE_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_CONCRETE_D",
+      "filename": "hd_concrete_d.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_CONCRETE_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_CONCRETE_N",
+      "filename": "hd_concrete_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_CONCRETE_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_CONCRETE",
+      "filename": "hd_concrete.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_CONCRETE",
+        "HD_CONCRETE_FLAT"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_CONCRETE_N",
+        "displacementMap": "HD_CONCRETE_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_HAY_N",
+      "filename": "hd_hay_n.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_HAY_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_HAY",
+      "filename": "hd_hay.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "HD_HAY",
+        "HD_HAY_BRIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_HAY_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_IRON_BARS",
+      "filename": "hd_iron_bars.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "HD_IRON_BARS"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_SAND_BRICK_N",
+      "filename": "hd_sand_brick_n.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_SAND_BRICK_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "HD_SAND_BRICK",
+      "filename": "hd_sand_brick.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "HD_SAND_BRICK"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_SAND_BRICK_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ABYSSAL_D",
+      "filename": "abyssal_d.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "ABYSSAL_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ABYSSAL_N",
+      "filename": "abyssal_n.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "ABYSSAL_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ABYSSAL",
+      "filename": "abyssal.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "ABYSSAL",
+        "ABYSSAL_FLOW"
+      ],
+      "declared_maps": {
+        "normalMap": "ABYSSAL_N",
+        "displacementMap": "ABYSSAL_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ABYSSAL_2_D",
+      "filename": "abyssal_2_d.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "ABYSSAL_2_D"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ABYSSAL_2_N",
+      "filename": "abyssal_2_n.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "ABYSSAL_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "ABYSSAL_2",
+      "filename": "abyssal_2.png",
+      "category": "other-or-shared",
+      "root_material": true,
+      "references": [
+        "ABYSSAL_2",
+        "ABYSSAL_2_FLOW"
+      ],
+      "declared_maps": {
+        "normalMap": "ABYSSAL_2_N",
+        "displacementMap": "ABYSSAL_2_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GROUND_WEB_1_N",
+      "filename": "ground_web_1_n.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "GROUND_WEB_1_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GROUND_WEB_1",
+      "filename": "ground_web_1.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "GROUND_WEB_1",
+        "GROUND_WEB_1_DARK"
+      ],
+      "declared_maps": {
+        "normalMap": "GROUND_WEB_1_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GROUND_WEB_2_N",
+      "filename": "ground_web_2_n.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "GROUND_WEB_2_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GROUND_WEB_2",
+      "filename": "ground_web_2.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "GROUND_WEB_2",
+        "GROUND_WEB_2_LIGHT"
+      ],
+      "declared_maps": {
+        "normalMap": "GROUND_WEB_2_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GROUND_WEB_3_N",
+      "filename": "ground_web_3_n.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "GROUND_WEB_3_N"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "GROUND_WEB_3",
+      "filename": "ground_web_3.png",
+      "category": "cloth-fiber",
+      "root_material": true,
+      "references": [
+        "GROUND_WEB_3"
+      ],
+      "declared_maps": {
+        "normalMap": "GROUND_WEB_3_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_LEAVES_YELLOW_SIDE",
+      "filename": "autumn_leaves_yellow_side.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_LEAVES_YELLOW_SIDE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_LEAVES_YELLOW_TOP",
+      "filename": "autumn_leaves_yellow_top.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_LEAVES_YELLOW_TOP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_LEAVES_ORANGE_SIDE",
+      "filename": "autumn_leaves_orange_side.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_LEAVES_ORANGE_SIDE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_LEAVES_ORANGE_SIDE_ALT",
+      "filename": "autumn_leaves_orange_side_alt.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_LEAVES_ORANGE_SIDE_ALT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_LEAVES_ORANGE_TOP",
+      "filename": "autumn_leaves_orange_top.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_LEAVES_ORANGE_TOP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_LEAVES_RED_SIDE",
+      "filename": "autumn_leaves_red_side.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_LEAVES_RED_SIDE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_LEAVES_RED_TOP",
+      "filename": "autumn_leaves_red_top.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_LEAVES_RED_TOP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "AUTUMN_WILLOW_LEAVES",
+      "filename": "autumn_willow_leaves.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "AUTUMN_WILLOW_LEAVES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_WILLOW_LEAVES",
+      "filename": "winter_willow_leaves.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WINTER_WILLOW_LEAVES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_MAPLE_LEAVES",
+      "filename": "winter_maple_leaves.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WINTER_MAPLE_LEAVES"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_LEAVES_SIDE",
+      "filename": "winter_leaves_side.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WINTER_LEAVES_SIDE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": "LEAF_A_2"
+      }
+    },
+    {
+      "material": "WINTER_LEAVES_SIDE_ALT",
+      "filename": "winter_leaves_side_alt.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WINTER_LEAVES_SIDE_ALT"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": "LEAF_A_2"
+      }
+    },
+    {
+      "material": "WINTER_LEAVES_TOP",
+      "filename": "winter_leaves_top.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WINTER_LEAVES_TOP"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_LEAVES_DISEASED",
+      "filename": "winter_leaves_diseased.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WINTER_LEAVES_DISEASED"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_PAINTING_LANDSCAPE",
+      "filename": "winter_painting_landscape.png",
+      "category": "equipment-item-material",
+      "root_material": true,
+      "references": [
+        "WINTER_PAINTING_LANDSCAPE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_PAINTING_KING",
+      "filename": "winter_painting_king.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "WINTER_PAINTING_KING"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_PAINTING_ELF",
+      "filename": "winter_painting_elf.png",
+      "category": "objects-decor",
+      "root_material": true,
+      "references": [
+        "WINTER_PAINTING_ELF"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_HD_ROOF_SHINGLES_RED",
+      "filename": "winter_hd_roof_shingles_red.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WINTER_HD_ROOF_SHINGLES_RED"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_ROOF_SHINGLES_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_HD_ROOF_SHINGLES_GRAY",
+      "filename": "winter_hd_roof_shingles_gray.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WINTER_HD_ROOF_SHINGLES_GRAY"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_ROOF_SHINGLES_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_HD_ROOF_BRICK_TILES",
+      "filename": "winter_hd_roof_brick_tiles.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WINTER_HD_ROOF_BRICK_TILES"
+      ],
+      "declared_maps": {
+        "normalMap": "HD_ROOF_BRICK_TILE_N",
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_HD_ROOF_SLATE",
+      "filename": "winter_hd_roof_slate.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WINTER_HD_ROOF_SLATE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_HD_ROOF_WOODEN_SLATE",
+      "filename": "winter_hd_roof_wooden_slate.png",
+      "category": "vegetation-wood-fabric",
+      "root_material": true,
+      "references": [
+        "WINTER_HD_ROOF_WOODEN_SLATE"
+      ],
+      "declared_maps": {
+        "normalMap": null,
+        "displacementMap": null,
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    },
+    {
+      "material": "WINTER_JAGGED_STONE_TILE",
+      "filename": "winter_jagged_stone_tile.png",
+      "category": "terrain-geology-architecture",
+      "root_material": true,
+      "references": [
+        "WINTER_JAGGED_STONE_TILE"
+      ],
+      "declared_maps": {
+        "normalMap": "JAGGED_STONE_TILE_N",
+        "displacementMap": "JAGGED_STONE_TILE_D",
+        "roughnessMap": null,
+        "ambientOcclusionMap": null,
+        "flowMap": null,
+        "shadowAlphaMap": null
+      }
+    }
+  ]
+}
