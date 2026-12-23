@@ -132,7 +132,7 @@ def draw_grass_blades(image, seed):
     draw=ImageDraw.Draw(canvas)
     rng=np.random.default_rng(seed+991)
     palette=[(43,78,31),(54,94,37),(70,112,43),(91,130,51),(111,143,62),(128,151,70)]
-    for _ in range(280):
+    for _ in range(1400):
         x=float(rng.uniform(0,SIZE)); y=float(rng.uniform(0,SIZE))
         height=float(rng.uniform(8,30)); curve=float(rng.uniform(-7,7))
         width=int(rng.integers(1,3))*scale
@@ -155,12 +155,21 @@ def color_texture(name, seed):
     base=np.array(BASE[name],dtype=np.float32)
     value=2.8*broad+4.0*mid+4.0*fine+2.2*micro
     rgb=base+value[...,None]*np.array([1.0,.98,.86])
-    if name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
-        dist,gap,owner=cellular_detail(seed+17,64)
-        shade=np.sin(owner*12.9898)*4.0
-        crack=np.exp(-gap/1.5)
-        rgb+=shade[...,None]*np.array([1.0,1.0,.92])
-        rgb-=crack[...,None]*np.array([13.0,12.0,10.0])
+
+    if name.startswith("grass"):
+        blades=sum(a*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
+                   for fx,fy,phase,a in [(13,3,.4,2.2),(19,5,1.7,1.6),(29,2,2.4,1.1),(37,7,.9,.8)])
+        rgb+=blades[...,None]*np.array([.8,1.15,.55])
+        rgb+=np.maximum(fine-.55,0)[...,None]*np.array([1.5,3.8,.35])
+    elif name.startswith("dirt"):
+        dist,gap,owner=cellular_detail(seed+23,16)
+        clod=np.clip(gap/4.0,0,1)
+        edge=np.exp(-gap/1.0)
+        shade=np.sin(owner*12.9898)*2.5
+        rgb+=clod[...,None]*np.array([6.0,4.8,3.2])+shade[...,None]*np.array([.8,.65,.45])
+        rgb-=edge[...,None]*np.array([5.0,4.0,2.8])
+        rgb+=np.maximum(fine-.5,0)[...,None]*np.array([3.5,2.6,1.5])
+        rgb-=np.maximum(-micro-.8,0)[...,None]*np.array([3.0,2.2,1.4])
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,16)
         stone_fill=np.clip(gap/4.0,0,1)
@@ -168,45 +177,46 @@ def color_texture(name, seed):
         shade=np.sin(owner*12.9898)*3.5
         rgb+=stone_fill[...,None]*np.array([8.0,7.5,6.5])+shade[...,None]*np.array([.8,.75,.65])
         rgb-=edge[...,None]*np.array([10.0,9.5,8.0])
-    elif name.startswith("dirt"):
-        dist,gap,owner=cellular_detail(seed+23,32)
-        clod=np.clip(gap/7.0,0,1)
-        edge=np.exp(-gap/1.6)
-        rgb+=clod[...,None]*np.array([5.0,4.0,2.8])-edge[...,None]*np.array([4.0,3.0,2.0])
-    if name.startswith("grass"):
-        blades=sum(a*np.sin(2*np.pi*(x*fx+y*fy)/SIZE+phase+mid*.25)
-                   for fx,fy,phase,a in [(13,3,.4,1.7),(19,5,1.7,1.2),(29,2,2.4,.8),(37,7,.9,.6)])
-        rgb+=blades[...,None]*np.array([.8,1.15,.55])
-        rgb+=np.maximum(fine-.65,0)[...,None]*np.array([1.1,3.2,.25])
-    elif name.startswith("dirt"):
-        rgb+=np.maximum(fine-.55,0)[...,None]*np.array([2.5,1.9,1.1])
-        rgb-=np.maximum(-micro-.8,0)[...,None]*np.array([2.8,2.1,1.3])
     elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
-        strata=2.4*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad*.9+mid*.25)
-        fissures=np.maximum(0,.24-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid*.7)))
-        rgb+=strata[...,None]*np.array([1,1,.93])-fissures[...,None]*np.array([8,7.5,6.5])
+        dist,gap,owner=cellular_detail(seed+17,64)
+        shade=np.sin(owner*12.9898)*8.0
+        crack=np.exp(-gap/1.7)
+        strata=2.8*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad*.9+mid*.25)
+        rgb+=shade[...,None]*np.array([1.0,1.0,.92])+strata[...,None]*np.array([1.0,1.0,.93])
+        rgb-=crack[...,None]*np.array([24.0,22.0,19.0])
     elif name in ("bark","wood_grain","wood_grain_2","wood_grain_3","hd_wood_planks_1","hd_wood_planks_2","hd_simple_grain_wood"):
         grain=16.0*np.sin(2*np.pi*x*13/SIZE+broad*.7)+8.0*np.sin(2*np.pi*x*39/SIZE+mid*.5)
         rgb+=grain[...,None]*np.array([1.2,.92,.64])
-        if name!="bark" and name!="wood_grain":
-            seam=np.minimum(np.mod(x,128),128-np.mod(x,128))
-            rgb-=(1-np.clip((seam-2)/5,0,1))[...,None]*np.array([13,10,7])
+        if name=="bark":
+            grooves=np.sin(2*np.pi*x*29/SIZE+broad*1.2)
+            rgb+=grooves[...,None]*np.array([5.0,3.5,2.0])
+        else:
+            dx=np.minimum(np.mod(x-128,256),np.mod(128-x,256))
+            dy=np.minimum(np.mod(y-128,256),np.mod(128-y,256))
+            knots=np.exp(-((dx**2)/520+(dy**2)/1700))*7.0
+            rgb-=knots[...,None]*np.array([1.2,1.0,.7])
+            if name not in ("wood_grain",):
+                seam=np.minimum(np.mod(x,128),128-np.mod(x,128))
+                board_edge=np.clip((seam-2)/5,0,1)
+                rgb-=(1-board_edge)[...,None]*np.array([13.0,10.0,7.0])
+    elif name.startswith("hd_roof_shingles") or name=="hd_roof_brick_tile":
+        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
+        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
+        rgb-=(1-np.clip((d-2)/9,0,1))[...,None]*np.array([36.0,32.0,28.0])
+        rgb+=np.exp(-((d-5.0)**2)/12.0)[...,None]*np.array([4.0,3.0,2.0])
     elif "brick" in name or name in ("cam_torum_tiles","lassar_undercity_tiles"):
         row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
         d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
         edge=np.clip((d-2)/9,0,1)
-        rgb-=(1-edge)[...,None]*np.array([27,24,20])
-        rgb+=np.exp(-((d-5.0)**2)/12.0)[...,None]*np.array([3,2.3,1.5])
+        rgb-=(1-edge)[...,None]*np.array([40.0,36.0,31.0])
+        rgb+=np.exp(-((d-5.0)**2)/12.0)[...,None]*np.array([4.5,3.5,2.5])
     elif name.startswith("sand"):
-        ripple=2.8*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad*1.2+mid*.3)
-        rgb+=ripple[...,None]*np.array([1.05,1,.82])
+        ripple=3.2*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad*1.2+mid*.3)
+        rgb+=ripple[...,None]*np.array([1.05,1.0,.82])
     elif name.startswith("marble"):
         vein=np.exp(-np.abs(np.sin(2*np.pi*(x*5+y*2)/SIZE+broad*2.1+mid*.4))*13)
-        rgb+=(vein*5)[...,None]*np.array([1,1,1.05])
-    elif name.startswith("hd_roof_shingles") or name=="hd_roof_brick_tile":
-        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
-        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
-        rgb-=(1-np.clip((d-2)/9,0,1))[...,None]*np.array([28,25,22])
+        rgb+=(vein*8.0)[...,None]*np.array([1.0,1.0,1.05])
+
     image=Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")
     if name.startswith("grass"):
         image=draw_grass_blades(image,seed)
