@@ -79,8 +79,12 @@ def height_field(name, seed):
         row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
         d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
         h += .45*np.clip((d-2)/10,0,1)
-    elif "wood" in name or name in ("bark","wood_grain"):
+    elif "wood" in name or name == "bark":
         h += .24*np.sin(2*np.pi*x*13/SIZE+broad)
+    elif name.startswith("hd_roof_shingles") or name == "hd_roof_brick_tile":
+        row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
+        d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
+        h += .45*np.clip((d-2)/10,0,1)
     elif name.startswith("sand"):
         h += .18*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad)
     elif name.startswith("marble"):
@@ -130,9 +134,11 @@ def color_texture(name, seed):
     return Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")
 
 def normal_texture(height, strength=10.0):
-    dy,dx=np.gradient(height)
-    nx=-dx*strength
-    ny=dy*strength
+    dx=(np.roll(height,-1,axis=1)-np.roll(height,1,axis=1))*.5
+    dy=(np.roll(height,-1,axis=0)-np.roll(height,1,axis=0))*.5
+    # The pack texture loader mirrors color textures horizontally; invert that tangent axis here.
+    nx=dx*strength
+    ny=-dy*strength
     nz=np.ones_like(nx)
     length=np.sqrt(nx*nx+ny*ny+nz*nz)
     nx,ny,nz=nx/length,ny/length,nz/length
@@ -160,7 +166,6 @@ for i,(map_name,base_name) in enumerate(DISPLACEMENT.items()):
 # Existing 117 HD AO slot for Cam Torum tile materials.
 h=height_field("cam_torum_tiles",SEED+(list(BASE).index("cam_torum_tiles"))*101)
 ao=np.clip(0.78-(h-h.mean())*.16,0,1)
-(OUT/"cam_torum_tile_ao.png").write_bytes(b"")
 Image.fromarray(np.uint8(ao*255),"L").save(OUT/"cam_torum_tile_ao.png",format="PNG",optimize=True)
 manifest["materials"].append({"name":"CAM_TORUM_TILE_AO","file":"materials/cam_torum_tile_ao.png","map":"ambient_occlusion","size":f"{SIZE}x{SIZE}","license":"Original project-generated asset"})
 (OUT/"manifest.json").write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
