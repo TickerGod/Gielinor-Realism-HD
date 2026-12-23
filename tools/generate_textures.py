@@ -102,8 +102,8 @@ def height_field(name, seed):
         dist,gap,owner=cellular_detail(seed+19,16)
         h += .10*np.clip(gap/4.0,0,1)-.08*np.exp(-gap/1.0)
     elif name.startswith("dirt"):
-        dist,gap,owner=cellular_detail(seed+23,32)
-        h += .08*np.clip(gap/7.0,0,1)-.05*np.exp(-gap/1.5)
+        dist,gap,owner=cellular_detail(seed+23,16)
+        h += .08*np.clip(gap/4.0,0,1)-.05*np.exp(-gap/1.0)
     if name.startswith("grass"):
         h += .12*np.sin(2*np.pi*(x*13+y*3)/SIZE)
     elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile"):
@@ -238,8 +238,8 @@ def normal_height_field(name, seed):
         dist,gap,owner=cellular_detail(seed+19,16)
         h += .10*np.clip(gap/4.0,0,1)-.08*np.exp(-gap/1.0)
     elif name.startswith("dirt"):
-        dist,gap,owner=cellular_detail(seed+23,32)
-        h += .08*np.clip(gap/7.0,0,1)-.05*np.exp(-gap/1.5)
+        dist,gap,owner=cellular_detail(seed+23,16)
+        h += .08*np.clip(gap/4.0,0,1)-.05*np.exp(-gap/1.0)
     elif "brick" in name or name in ("cam_torum_tiles","lassar_undercity_tiles"):
         row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
         d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
