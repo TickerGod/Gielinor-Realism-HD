@@ -99,8 +99,8 @@ def height_field(name, seed):
         dist,gap,owner=cellular_detail(seed+17,64)
         h += .22*np.sin(owner*12.9898)-.38*np.exp(-gap/1.6)
     elif name == "gravel":
-        dist,gap,owner=cellular_detail(seed+19,32)
-        h += .14*np.clip(gap/7.0,0,1)-.12*np.exp(-gap/1.2)
+        dist,gap,owner=cellular_detail(seed+19,16)
+        h += .10*np.clip(gap/4.0,0,1)-.08*np.exp(-gap/1.0)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
         h += .08*np.clip(gap/7.0,0,1)-.05*np.exp(-gap/1.5)
@@ -163,11 +163,11 @@ def color_texture(name, seed):
         rgb-=crack[...,None]*np.array([13.0,12.0,10.0])
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,32)
-        stone_fill=np.clip(gap/7.0,0,1)
-        edge=np.exp(-gap/1.6)
-        shade=np.sin(owner*12.9898)*5.0
-        rgb+=stone_fill[...,None]*np.array([11.0,10.5,9.0])+shade[...,None]*np.array([1.0,.95,.8])
-        rgb-=edge[...,None]*np.array([14.0,13.0,11.0])
+        stone_fill=np.clip(gap/4.0,0,1)
+        edge=np.exp(-gap/1.0)
+        shade=np.sin(owner*12.9898)*3.5
+        rgb+=stone_fill[...,None]*np.array([8.0,7.5,6.5])+shade[...,None]*np.array([.8,.75,.65])
+        rgb-=edge[...,None]*np.array([10.0,9.5,8.0])
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
         clod=np.clip(gap/7.0,0,1)
@@ -186,7 +186,7 @@ def color_texture(name, seed):
         fissures=np.maximum(0,.24-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid*.7)))
         rgb+=strata[...,None]*np.array([1,1,.93])-fissures[...,None]*np.array([8,7.5,6.5])
     elif name in ("bark","wood_grain","wood_grain_2","wood_grain_3","hd_wood_planks_1","hd_wood_planks_2","hd_simple_grain_wood"):
-        grain=9.0*np.sin(2*np.pi*x*13/SIZE+broad*1.15)+4.5*np.sin(2*np.pi*x*39/SIZE+mid)
+        grain=16.0*np.sin(2*np.pi*x*13/SIZE+broad*.7)+8.0*np.sin(2*np.pi*x*39/SIZE+mid*.5)
         rgb+=grain[...,None]*np.array([1.2,.92,.64])
         if name!="bark" and name!="wood_grain":
             seam=np.minimum(np.mod(x,128),128-np.mod(x,128))
