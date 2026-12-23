@@ -30,7 +30,7 @@ def build(kind, seed):
     y, x = np.mgrid[0:SIZE, 0:SIZE]
     if kind == "grass_1":
         base = np.array([76,108,51], np.float32)
-        blades = 1.7*np.sin(2*np.pi*(x*.17+y*.045)+1.4*np.sin(2*np.pi*y/73))
+        blades = 1.7*np.sin(2*np.pi*(x*11+y*3)/SIZE+1.4*np.sin(2*np.pi*y*7/SIZE))
         value = 6.5*broad + 3.2*mid + 1.7*fine + blades
         rgb = base + value[...,None]*np.array([.95,1.08,.72])
         rgb += np.maximum(fine-1.1,0)[...,None]*np.array([1.2,3.0,.3])
@@ -41,12 +41,12 @@ def build(kind, seed):
         rgb -= np.maximum(fine-1.15,0)[...,None]*np.array([4,3,2])
     elif kind == "rock_1":
         base = np.array([119,116,106], np.float32)
-        strata = 2*np.sin(2*np.pi*(x*.012+y*.004)+broad*.8)
+        strata = 2*np.sin(2*np.pi*(x*6+y*2)/SIZE+broad*.8)
         value = 8*broad + 4.3*mid + 1.8*fine + strata
         rgb = base + value[...,None]*np.array([1,1,.93])
     elif kind == "bark":
         base = np.array([91,62,39], np.float32)
-        grain = 4.8*np.sin(2*np.pi*x/39+broad*1.2)+2.3*np.sin(2*np.pi*x/13+mid)
+        grain = 4.8*np.sin(2*np.pi*x*13/SIZE+broad*1.2)+2.3*np.sin(2*np.pi*x*39/SIZE+mid)
         rgb = base + (grain+3.8*broad+1.5*fine)[...,None]*np.array([1.2,.92,.68])
     elif kind == "wood_grain":
         base = np.array([126,85,51], np.float32)
@@ -70,7 +70,7 @@ def build(kind, seed):
         rgb = base+value[...,None]*np.array([1.15,.92,.75])-(1-edge)[...,None]*np.array([27,24,20])
     elif kind == "sand_1":
         base = np.array([177,153,111], np.float32)
-        ripple = 2.2*np.sin(2*np.pi*(x*.028+y*.009)+broad)
+        ripple = 2.2*np.sin(2*np.pi*(x*7+y*2)/SIZE+broad)
         value = 5.2*broad+2.6*mid+1.2*fine+ripple
         rgb = base+value[...,None]*np.array([1.05,1,.82])
     elif kind == "gravel":
