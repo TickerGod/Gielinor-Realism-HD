@@ -207,7 +207,10 @@ def color_texture(name, seed):
         row=np.floor(y/64); off=np.mod(x+np.mod(row,2)*64,128)
         d=np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
         rgb-=(1-np.clip((d-2)/9,0,1))[...,None]*np.array([28,25,22])
-    image=Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")\n    if name.startswith("grass"):\n        image=draw_grass_blades(image,seed)\n    return image
+    image=Image.fromarray(np.uint8(np.clip(rgb,0,255)),"RGB")
+    if name.startswith("grass"):
+        image=draw_grass_blades(image,seed)
+    return image
 
 def normal_height_field(name, seed):
     broad,mid,fine,micro=fields(name,seed)
