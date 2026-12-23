@@ -97,13 +97,13 @@ def height_field(name, seed):
     h=.34*broad+.40*mid+.20*fine+.06*micro
     if name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile","hd_concrete"):
         dist,gap,owner=cellular_detail(seed+17,64)
-        h += .10*np.sin(owner*12.9898)-.18*np.exp(-gap/1.6)
+        h += .22*np.sin(owner*12.9898)-.38*np.exp(-gap/1.6)
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,16)
-        h += .08*np.clip((8.0-dist)/4.0,0,1)-.06*np.exp(-gap/1.2)
+        h += .16*np.clip((10.0-dist)/5.0,0,1)-.12*np.exp(-gap/1.2)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
-        h += .05*np.clip((14.0-dist)/6.0,0,1)
+        h += .12*np.clip((16.0-dist)/7.0,0,1)
     if name.startswith("grass"):
         h += .12*np.sin(2*np.pi*(x*13+y*3)/SIZE)
     elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile"):
