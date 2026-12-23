@@ -1,37 +1,52 @@
 # Gielinor Realism HD
 
-A community resource-pack project exploring a more atmospheric, grounded medieval-fantasy presentation for Old School RuneScape through the approved RuneLite and 117 HD ecosystem.
+A community-made 117 HD external resource pack exploring a richer, more atmospheric medieval-fantasy presentation for Old School RuneScape.
 
-## Project status
+> **Status: foundation in progress.** This repository is not yet a finished or installable release. Do not install it as a completed pack until a tagged release and tested instructions are published.
 
-Early development. This repository is a project workspace, not a finished or installable resource pack.
+## Design goals
 
-## Goals
+- Grounded medieval-fantasy art direction: natural stone, timber, soil, foliage, water, and believable lighting.
+- Preserve OSRS's recognizable visual identity rather than turning Gielinor into a different game.
+- Use only documented 117 HD external resource-pack capabilities.
+- Aim for smooth 1920×1080 gameplay at 60 FPS on the project's reference PC (RTX 4070, Core i9-12900K, 32 GB RAM).
+- Keep visual changes modular and reversible; test each material group and region before expanding.
 
-- Build against the actual external resource-pack formats supported by 117 HD.
-- Focus on supported visual systems such as environments, lighting, sky, fog, water, materials, and applicable overrides.
-- Target a stable 1920×1080 experience at 60 FPS, with quality validated on real gameplay scenes.
-- Develop incrementally, validate configuration against the matching upstream version, and keep the user's existing RuneLite installation untouched during development.
+## Compatibility and safety
 
-## Safety and scope
+This is a **resource pack**, not a standalone RuneLite plugin or modified game client. It is intended to be loaded by the official 117 HD plugin in RuneLite.
 
-This project is intended for use with the approved RuneLite client and 117 HD plugin. It does not include botting, gameplay automation, input scripting, gameplay assistance, packet manipulation, or changes to game communications.
+It does not contain botting, macros, input automation, gameplay assistance, packet manipulation, credential handling, account access, or game-communication changes. It should never ask for a RuneScape password, Jagex login, session token, or authenticator code.
 
-## Development approach
+Use the official RuneLite client and official 117 HD plugin. Never install executable files or unknown third-party clients for this project.
 
-1. Confirm the current 117 HD external resource-pack format and compatibility requirements.
-2. Create a minimal, valid resource-pack foundation.
-3. Add visual changes in small, testable groups.
-4. Test performance, visual consistency, and compatibility before release.
-5. Prepare installation instructions and any recognition submission only after the pack is genuinely usable.
+## Current development scope
+
+The recognized 117 HD resource-pack workflow uses a Git repository containing pack metadata and supported resource overrides. The upstream example pack currently demonstrates a `materials/` directory and a `pack.properties` file. We will add only original or properly licensed assets, with provenance recorded.
+
+Planned work:
+1. Establish the resource-pack metadata and repository structure.
+2. Create original, license-cleared material textures.
+3. Add and validate material overrides against the current 117 HD material names.
+4. Test appearance and performance in representative areas (Lumbridge, Varrock, Falador, forests, caves, coastlines, and varied lighting).
+5. Publish a versioned release and simple installation guide only after testing.
+
+## Reference hardware and target
+
+- GPU: NVIDIA GeForce RTX 4070
+- CPU: Intel Core i9-12900K
+- RAM: 32 GB DDR4
+- Display target: 1920×1080 at 60 Hz
+
+The target is visual quality with stable frame pacing, not maximum benchmark numbers.
 
 ## Upstream references
 
-- [117 HD source](https://github.com/117HD/RLHD)
-- [117 HD recognized resource packs](https://github.com/117HD/resource-packs)
-- [117 HD custom resource-pack template](https://github.com/Mark7625/rlhd-custom-resource-packs)
-- [Jagex client and macro rules](https://legal.jagex.com/docs/rules/macro-and-client-features-not-permitted)
+- [117 HD source and schemas](https://github.com/117HD/RLHD)
+- [Officially recognized 117 HD resource packs](https://github.com/117HD/resource-packs)
+- [117 HD example resource-pack repository](https://github.com/Mark7625/rlhd-custom-resource-packs)
+- [Jagex rules for client features and macros](https://legal.jagex.com/docs/rules/macro-and-client-features-not-permitted)
 
 ## Licensing
 
-No project-wide license has been selected yet. Third-party assets and upstream materials will be reviewed before redistribution.
+No blanket license is granted for this repository yet. Each added asset must have a recorded author/source and license. Do not assume upstream 117 HD assets or third-party textures may be redistributed.
