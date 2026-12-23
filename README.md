@@ -49,7 +49,7 @@ The target is high visual quality with stable frame pacing, not maximum benchmar
 
 - [117 HD source and schemas](https://github.com/117HD/RLHD)
 - [Officially recognized 117 HD resource packs](https://github.com/117HD/resource-packs)
-- [117 HD example resource-pack repository](https://github.com/Mark7625/rlhd-custom-resource-packs)
+- [117 HD example resource-pack repository](https://github.com/Mark7625/resource-packs)
 - [Jagex rules for client features and macros](https://legal.jagex.com/docs/rules/macro-and-client-features-not-permitted)
 
 ## Licensing
