@@ -103,7 +103,7 @@ def height_field(name, seed):
         h += .14*np.clip(gap/7.0,0,1)-.12*np.exp(-gap/1.2)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
-        h += .12*np.clip((16.0-dist)/7.0,0,1)
+        h += .08*np.clip(gap/7.0,0,1)-.05*np.exp(-gap/1.5)
     if name.startswith("grass"):
         h += .12*np.sin(2*np.pi*(x*13+y*3)/SIZE)
     elif name.startswith("rock") or name in ("stone","smooth_stone","wall_stone","hd_stone_pattern","jagged_stone_tile"):
@@ -139,11 +139,11 @@ def color_texture(name, seed):
         rgb-=crack[...,None]*np.array([13.0,12.0,10.0])
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,32)
-        pebble=np.clip((18.0-dist)/9.0,0,1)
-        edge=np.exp(-((dist-17.0)**2)/6.0)
-        shade=np.sin(owner*12.9898)*8.0
-        rgb+=pebble[...,None]*np.array([13.0,12.0,10.0])+shade[...,None]*np.array([.7,.7,.6])
-        rgb-=edge[...,None]*np.array([13.0,12.0,10.0])
+        stone_fill=np.clip(gap/7.0,0,1)
+        edge=np.exp(-gap/1.6)
+        shade=np.sin(owner*12.9898)*5.0
+        rgb+=stone_fill[...,None]*np.array([11.0,10.5,9.0])+shade[...,None]*np.array([1.0,.95,.8])
+        rgb-=edge[...,None]*np.array([14.0,13.0,11.0])
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
         clod=np.clip(gap/7.0,0,1)
@@ -199,7 +199,7 @@ def normal_height_field(name, seed):
         h += .12*np.maximum(0,.22-np.abs(np.sin(2*np.pi*(x*17+y*5)/SIZE+mid)))
     elif name == "gravel":
         dist,gap,owner=cellular_detail(seed+19,32)
-        h += .16*np.clip((18.0-dist)/9.0,0,1)-.12*np.exp(-gap/1.2)
+        h += .14*np.clip(gap/7.0,0,1)-.12*np.exp(-gap/1.2)
     elif name.startswith("dirt"):
         dist,gap,owner=cellular_detail(seed+23,32)
         h += .12*np.clip((16.0-dist)/7.0,0,1)
