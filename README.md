@@ -2,7 +2,7 @@
 
 An original 117 HD external resource pack exploring a more grounded, atmospheric medieval-fantasy presentation for Old School RuneScape.
 
-> **Development status:** expanded texture maps are being generated and validated. This is an alpha development pack, not yet an in-game-tested public release. Wait for a versioned release and installation instructions before using it as your regular pack.
+ > **Development status:** the 86-map alpha build and a clean distribution branch are prepared. It is not yet in-game-tested or officially recognized. The [distribution-only branch](https://github.com/TickerGod/Gielinor-Realism-HD/tree/pack-release) contains only the pack files; registry submission and live gameplay testing remain.
 
 ## Visual direction
 
