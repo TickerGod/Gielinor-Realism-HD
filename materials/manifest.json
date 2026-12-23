@@ -3,7 +3,7 @@
   "generator": "tools/generate_textures.py",
   "texture_size": "512x512",
   "color_space": "sRGB",
-  "method": "Original deterministic Fourier-noise procedural tileable base-color textures; no third-party source assets.",
+  "method": "Original deterministic Fourier-noise procedural seamless base-color textures with material-specific detail; no third-party source assets.",
   "materials": [
     {
       "name": "GRASS_1",
