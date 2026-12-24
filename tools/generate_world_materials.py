@@ -261,7 +261,7 @@ def main():
                       "category":e["category"],"license":"Original project-generated asset"}
                      for e in entries]
     })
-    manifest_path.write_text(json.dumps(manifest,indent=2)+"\\n",encoding="utf-8")
+    manifest_path.write_text(json.dumps(manifest,indent=2)+"\n",encoding="utf-8")
     print(f"Inventory: {len(entries)} owners; refreshed/generated: {len(generated)}; preserved alpha maps: {len(protected)}; unchanged: {len(entries)-len(generated)-len(protected)}")
     print(f"Updated files: {', '.join(generated)}")
 
