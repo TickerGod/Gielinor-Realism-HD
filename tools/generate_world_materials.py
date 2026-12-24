@@ -58,6 +58,52 @@ def periodic_noise(rng, size, scale):
     a /= a.std() + 1e-6
     return a.astype(np.float32)
 
+def material_palette(name: str, fam: str) -> np.ndarray:
+    """Give named materials distinct, deterministic color identities within their family."""
+    n = name.lower()
+    profiles = [
+        (("sandstone", "desert_stone"), (177, 139, 91)),
+        (("marble_dark", "black_marble"), (77, 79, 82)),
+        (("marble", "polished_stone"), (166, 160, 147)),
+        (("granite", "grey_rock", "rock_grey"), (112, 113, 108)),
+        (("slate", "roof_slate"), (76, 86, 96)),
+        (("brick_red", "red_brick"), (151, 75, 57)),
+        (("brick_brown", "brown_brick"), (119, 79, 57)),
+        (("brick",), (145, 91, 69)),
+        (("roof_shingles_red",), (117, 52, 45)),
+        (("roof", "shingle"), (104, 91, 79)),
+        (("concrete",), (132, 132, 125)),
+        (("oak",), (132, 91, 52)),
+        (("willow",), (151, 135, 100)),
+        (("maple",), (157, 83, 48)),
+        (("tropical",), (49, 105, 48)),
+        (("dark_wood", "ebony"), (65, 45, 34)),
+        (("bark",), (91, 61, 39)),
+        (("wood", "plank", "tree_rings"), (128, 86, 48)),
+        (("gold",), (176, 133, 48)),
+        (("silver",), (164, 169, 174)),
+        (("bronze",), (143, 99, 57)),
+        (("iron", "steel", "blade"), (103, 113, 120)),
+        (("rune", "abyssal"), (82, 76, 133)),
+        (("leather", "hide", "burlap"), (113, 78, 53)),
+        (("carpet", "cloth", "cape", "fur"), (111, 76, 91)),
+        (("rope", "net", "sail"), (151, 128, 87)),
+        (("swamp", "murky"), (65, 91, 69)),
+        (("underwater", "deep_water"), (35, 76, 111)),
+        (("ice", "frost"), (169, 204, 219)),
+        (("lava", "magma", "infernal"), (158, 54, 24)),
+    ]
+    for tokens, color in profiles:
+        if any(token in n for token in tokens):
+            return np.array(color, dtype=np.float32)
+    # Stable small hue/value variation prevents unrelated names in one family
+    # from collapsing to identical-looking swatches.
+    seed = int.from_bytes(hashlib.sha256(name.encode()).digest()[4:8], "little")
+    rng = np.random.default_rng(seed)
+    base = material_palette(name, fam)
+    return np.clip(base + rng.integers(-13, 14, size=3), 24, 230).astype(np.float32)
+
+
 def generate(name: str, category: str, role: str = "color") -> Image.Image:
     seed = int.from_bytes(hashlib.sha256(name.encode()).digest()[:4], "little")
     rng = np.random.default_rng(seed)
