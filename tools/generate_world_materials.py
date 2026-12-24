@@ -188,6 +188,8 @@ def infer_role(name: str, declared: set[str]) -> str:
     if declared:
         return next(iter(declared))
     n = name.lower()
+    if "ambient_occlusion" in n or n.endswith("_ao") or "_ao_" in n:
+        return "ambient_occlusion"
     if "normal" in n or n.endswith("_n"):
         return "normal"
     if "flow_map" in n:
