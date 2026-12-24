@@ -1,0 +1,2 @@
+# CI-only security tooling; not included in the resource-pack artifact.
+pip-audit==2.10.1
