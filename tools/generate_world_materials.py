@@ -39,7 +39,7 @@ def family(name: str, category: str) -> str:
     if any(k in n for k in ("lava", "magma", "fire", "infernal")): return "lava"
     if any(k in n for k in ("snow", "ice", "frost", "winter")): return "snowice"
     if any(k in n for k in ("leaf", "leaves", "grass", "moss", "flower", "tree", "plant")): return "foliage"
-    if any(k in n for k in ("bark", "wood", "plank", "door", "crate", "bookcase", "tree_rings")): return "barkwood"
+    if any(k in n for k in ("bark", "wood", "plank", "door", "crate", "bookcase", "tree_rings", "log", "timber", "beam", "barrel", "furniture")): return "barkwood"
     if any(k in n for k in ("metal", "iron", "blade", "steel", "bronze", "gold", "silver", "rune", "gem")): return "metal"
     if any(k in n for k in ("cloth", "carpet", "burlap", "fur", "net", "rope", "cape", "sail")): return "fabric"
     if any(k in n for k in ("sand", "dune")): return "sand"
@@ -119,13 +119,37 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
     n = name.lower()
 
     if fam == "foliage":
-        canopy = 3.5*np.sin(2*np.pi*(x*17+y*11)/SIZE + broad)
-        rgb += canopy[...,None]*np.array([.55,1.0,.38])
+        # Several overlapping periodic leaf-cluster scales avoid a single repeated band.
+        cluster_a = np.sin(2*np.pi*(x*13+y*9)/SIZE + broad*1.7)
+        cluster_b = np.sin(2*np.pi*(x*7-y*15)/SIZE + medium*1.3)
+        leaf_lobes = np.maximum(0, 0.55*cluster_a + 0.45*cluster_b)
+        rgb += leaf_lobes[...,None]*np.array([5.5,9.0,3.0])
+        rgb -= np.maximum(-leaf_lobes-.45,0)[...,None]*np.array([3.0,5.0,2.0])
         rgb += np.maximum(fine-.65,0)[...,None]*np.array([4,7,2])
     elif fam == "barkwood":
-        lines = 12*np.sin(2*np.pi*x*(17 if "bark" in n else 9)/SIZE + broad*1.5)
+        is_bark = "bark" in n or "log" in n or "tree_rings" in n
+        # Longitudinal grain is strongly directional for timber; bark gets
+        # irregular fissures and raised ridges rather than polished wood grain.
+        warp = broad*2.2 + medium*.45
+        frequency = 23 if is_bark else 11
+        lines = (10 if is_bark else 8)*np.sin(2*np.pi*x*frequency/SIZE + warp)
         rgb += lines[...,None]*np.array([1.1,.82,.55])
-        if "plank" in n or "floor" in n or "wood" in n:
+        if is_bark:
+            fissures = np.maximum(0, np.sin(2*np.pi*x*37/SIZE + warp*1.8)-.82)
+            rgb -= fissures[...,None]*np.array([30,23,16])
+            ridges = np.maximum(0, np.sin(2*np.pi*x*19/SIZE + warp)-.55)
+            rgb += ridges[...,None]*np.array([5,4,2])
+        else:
+            # Wrapped knot rings stay seamless at every texture edge.
+            knot_mask = np.zeros((SIZE,SIZE),dtype=np.float32)
+            for cx, cy in ((128,128),(384,256),(192,416)):
+                dx = np.minimum(np.abs(x-cx), SIZE-np.abs(x-cx))
+                dy = np.minimum(np.abs(y-cy), SIZE-np.abs(y-cy))
+                radius = np.sqrt(dx*dx + dy*dy)
+                knot_mask += np.exp(-((radius-13.0)/2.7)**2)*7.0
+                knot_mask -= np.exp(-(radius/5.5)**2)*5.0
+            rgb += knot_mask[...,None]*np.array([1.0,.72,.43])
+        if any(k in n for k in ("plank","floor","wood","beam","timber")):
             seam = np.minimum(np.mod(x,128),128-np.mod(x,128))
             rgb -= (1-np.clip((seam-2)/6,0,1))[...,None]*np.array([18,14,10])
     elif fam in ("stone","brick"):
