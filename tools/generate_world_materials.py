@@ -58,7 +58,7 @@ def periodic_noise(rng, size, scale):
     a /= a.std() + 1e-6
     return a.astype(np.float32)
 
-def generate(name: str, category: str) -> Image.Image:
+def generate(name: str, category: str, role: str = "color") -> Image.Image:
     seed = int.from_bytes(hashlib.sha256(name.encode()).digest()[:4], "little")
     rng = np.random.default_rng(seed)
     fam = family(name, category)
@@ -114,13 +114,7 @@ def generate(name: str, category: str) -> Image.Image:
     else:
         rgb += (2.5*np.sin(2*np.pi*(x*11+y*7)/SIZE+medium))[...,None]
 
-    # Helper maps are separate upstream material owners and are generated in the
-    # convention expected by their declared map role, rather than suffix guessing.
-    role = "color"
-    if any(k in n for k in ("_n", "normal", "caustic", "flow_map")):
-        role = "normal"
-    elif any(k in n for k in ("_d", "displacement", "_ao", "ambient_occlusion")):
-        role = "gray"
+    # Map role comes from reverse references in the upstream material inventory.
     if role == "normal":
         h = .55*broad + .35*medium + .10*fine
         dx = (np.roll(h,-1,1)-np.roll(h,1,1))*.5*2.2
@@ -129,29 +123,50 @@ def generate(name: str, category: str) -> Image.Image:
         length = np.sqrt(dx*dx+dy*dy+dz*dz)
         arr = np.stack([dx/length*.5+.5,dy/length*.5+.5,dz/length*.5+.5],axis=-1)
         return Image.fromarray(np.uint8(np.clip(arr*255,0,255)), "RGB")
-    if role == "gray":
+    if role in ("displacement", "roughness", "ambient_occlusion", "shadow_alpha"):
         h = .55*broad + .3*medium + .15*fine
-        v = np.clip(.5+h*.12,0,1)
+        center, amplitude = {"displacement": (.50, .10), "roughness": (.68, .08), "ambient_occlusion": (.82, .06), "shadow_alpha": (.85, .06)}[role]
+        v = np.clip(center+h*amplitude,0,1)
         return Image.fromarray(np.uint8(v*255), "L")
+    if role == "flow":
+        u = .5 + .08*np.sin(2*np.pi*(x*2+y)/SIZE + broad)
+        v = .5 + .08*np.cos(2*np.pi*(x+y*2)/SIZE + medium)
+        z = np.full_like(u, .5)
+        return Image.fromarray(np.uint8(np.clip(np.stack([u,v,z],axis=-1)*255,0,255)), "RGB")
     return Image.fromarray(np.uint8(np.clip(rgb,0,255)), "RGB")
 
 def main():
     inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
     entries = inventory["materials"]
+    role_keys = {"normalMap": "normal", "displacementMap": "displacement", "roughnessMap": "roughness", "ambientOcclusionMap": "ambient_occlusion", "flowMap": "flow", "shadowAlphaMap": "shadow_alpha"}
+    roles = {}
+    for owner in entries:
+        for key, role in role_keys.items():
+            target = owner.get("declared_maps", {}).get(key)
+            if target:
+                roles.setdefault(target, set()).add(role)
     generated = []
+    expected = {entry["filename"] for entry in entries}
     for entry in entries:
         filename = entry["filename"]
         path = OUT / filename
         if path.exists():
             continue
-        image = generate(entry["material"], entry["category"])
+        name = entry["material"]
+        declared = roles.get(name, set())
+        if len(declared) > 1:
+            raise ValueError(f"Conflicting upstream map roles for {name}: {sorted(declared)}")
+        if declared:
+            role = next(iter(declared))
+        else:
+            n = name.lower()
+            role = ("normal" if "normal" in n or n.endswith("_n") else "flow" if "flow_map" in n else "shadow_alpha" if "shadow" in n or "alpha" in n else "displacement" if n.endswith("_d") else "color")
+        image = generate(name, entry["category"], role)
         image.save(path, format="PNG", optimize=True)
         generated.append(filename)
-    # Remove two known non-material legacy names from the original alpha.
-    for stale in ("lassar_undercity_tiles.png", "cam_torum_tiles.png"):
-        p = OUT / stale
-        if p.exists():
-            p.unlink()
+    for path in OUT.glob("*.png"):
+        if path.name not in expected:
+            path.unlink()
     manifest_path = OUT / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
     manifest.update({
@@ -162,7 +177,7 @@ def main():
         "method": "Original deterministic tileable procedural textures. Existing alpha maps preserved; missing upstream material-owner textures generated from the checked-in 117 HD inventory.",
         "upstream_material_inventory": "materials/117hd-material-inventory.json",
         "materials": [
-            {"name": e["material"], "file": f"materials/{e['filename']}", "map": "upstream_material_texture", "size": f"{SIZE}x{SIZE}", "category": e["category"], "license": "Original project-generated asset"}
+            {"name": e["material"], "file": f"materials/{e['filename']}", "map": sorted(roles.get(e["material"], {"color"})), "size": f"{SIZE}x{SIZE}", "category": e["category"], "license": "Original project-generated asset"}
             for e in entries
         ]
     })
