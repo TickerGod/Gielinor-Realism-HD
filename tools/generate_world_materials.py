@@ -153,14 +153,40 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
             seam = np.minimum(np.mod(x,128),128-np.mod(x,128))
             rgb -= (1-np.clip((seam-2)/6,0,1))[...,None]*np.array([18,14,10])
     elif fam in ("stone","brick"):
-        freq = 6 if fam == "stone" else 8
-        cell = np.sin(2*np.pi*(x*freq+y*(freq//2+1))/SIZE + broad*1.8)
-        rgb += cell[...,None]*np.array([5,5,4])
         if fam == "brick" or any(k in n for k in ("tile","roof","brick")):
-            row = np.floor(y/64)
-            off = np.mod(x+np.mod(row,2)*64,128)
-            d = np.minimum.reduce([off,128-off,np.mod(y,64),64-np.mod(y,64)])
-            rgb -= (1-np.clip((d-2)/10,0,1))[...,None]*np.array([33,30,26])
+            # Staggered masonry courses with gently irregular mortar joints.
+            # All coordinate fields repeat at the texture boundary.
+            course_y = y + 2.4*broad + 0.8*medium
+            row = np.floor(course_y/64)
+            local_y = np.mod(course_y,64)
+            stagger = np.mod(row,2)*64
+            course_x = x + stagger + 2.0*medium
+            local_x = np.mod(course_x,128)
+            joint_y = np.minimum(local_y,64-local_y)
+            joint_x = np.minimum(local_x,128-local_x)
+            horizontal_joint = np.clip((4.0-joint_y)/3.0,0,1)
+            vertical_joint = np.clip((4.0-joint_x)/3.0,0,1)
+            joints = np.maximum(horizontal_joint,vertical_joint)
+            # Slightly varied mortar and chipped brick edges keep the courses
+            # from reading as perfectly machined rectangles.
+            mortar = np.clip(0.78 + 0.10*broad + 0.05*fine,0.48,1.0)
+            rgb -= (joints*mortar)[...,None]*np.array([34,31,27])
+            edge_wear = np.maximum(0,0.68-np.abs(fine))*np.clip(1.0-joints,0,1)
+            rgb -= edge_wear[...,None]*np.array([4.5,3.8,3.0])
+            face_mottle = 2.4*medium + 1.2*fine
+            rgb += face_mottle[...,None]*np.array([1.0,0.94,0.82])
+        else:
+            # Natural stone uses broad mineral mottling, subtle strata and
+            # occasional mineral seams rather than a repeated brick grid.
+            strata = np.sin(2*np.pi*(y*3.0 + 3.0*broad + 0.7*medium)/SIZE)
+            mineral = np.maximum(0, broad - 1.05) + np.maximum(0, -broad - 1.25)
+            fissure = np.maximum(0, np.abs(np.sin(2*np.pi*(x*2.0+y*1.3)/SIZE + medium*1.4))-0.965)
+            rgb += strata[...,None]*np.array([2.8,2.7,2.4])
+            rgb += (2.8*medium + 1.5*fine)[...,None]*np.array([1.0,0.96,0.88])
+            rgb += mineral[...,None]*np.array([3.8,3.6,3.0])
+            rgb -= fissure[...,None]*np.array([11,10,8])
+            pits = np.maximum(0,fine-1.45)
+            rgb -= pits[...,None]*np.array([3.5,3.3,2.8])
     elif fam == "metal":
         brushed = 5*np.sin(2*np.pi*(x*53+y*2)/SIZE + broad)
         rgb += brushed[...,None]*np.array([.9,1.0,1.05])
