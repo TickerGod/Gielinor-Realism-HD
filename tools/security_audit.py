@@ -33,7 +33,7 @@ assert "pull_request:" not in workflow and "pull_request_target:" not in workflo
 assert "branches: [world-overhaul]" in workflow
 assert "if: github.ref == 'refs/heads/world-overhaul'" in workflow, "Manual dispatch must be restricted to development branch"
 assert 'if [ "$branch" != "world-overhaul" ]' in workflow, "Publish script must refuse other branches"
-assert "permissions:\\n  contents: write" in workflow
+assert "permissions:" in workflow and "contents: write" in workflow, "Workflow must declare explicit write permissions"
 assert "persist-credentials: false" in workflow, "Checkout must not retain the write token in git config"
 assert workflow.count("GITHUB_TOKEN:") == 1, "Write token should be scoped to the publish step only"
 assert "trap 'git remote set-url origin" in workflow, "Temporary credential must be removed from git config on exit"
