@@ -119,26 +119,49 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
     n = name.lower()
 
     if fam == "foliage":
-        # Several overlapping periodic leaf-cluster scales avoid a single repeated band.
-        cluster_a = np.sin(2*np.pi*(x*13+y*9)/SIZE + broad*1.7)
-        cluster_b = np.sin(2*np.pi*(x*7-y*15)/SIZE + medium*1.3)
-        leaf_lobes = np.maximum(0, 0.55*cluster_a + 0.45*cluster_b)
-        rgb += leaf_lobes[...,None]*np.array([5.5,9.0,3.0])
-        rgb -= np.maximum(-leaf_lobes-.45,0)[...,None]*np.array([3.0,5.0,2.0])
-        rgb += np.maximum(fine-.65,0)[...,None]*np.array([4,7,2])
+        # Layered, warped leaf masses use independent periodic fields rather than
+        # a dominant pair of sine bands. The low-frequency mask gives clustered
+        # canopy depth; finer veins and edge flecks add scale without hard tiling.
+        cluster_field = .62*broad + .31*medium + .07*fine
+        cluster_warp = .22*np.sin(2*np.pi*(x*5+y*3)/SIZE + medium*2.0)
+        leaf_mass = np.clip((cluster_field + cluster_warp - .10)*1.45, 0, 1)
+        leaf_shadow = np.clip((-.48-cluster_field + .10*medium)*1.5, 0, 1)
+        vein_phase = 2*np.pi*(x*27-y*19)/SIZE + broad*3.4 + medium*1.8
+        veins = np.maximum(0, np.sin(vein_phase)-.90)
+        edge_speckle = np.maximum(0, fine-.95)
+        rgb += leaf_mass[...,None]*np.array([5.0,8.0,2.6])
+        rgb -= leaf_shadow[...,None]*np.array([4.0,5.5,2.2])
+        rgb -= veins[...,None]*np.array([4.0,4.8,2.2])
+        rgb += edge_speckle[...,None]*np.array([2.0,3.5,1.0])
+        if any(k in n for k in ("autumn", "maple")):
+            rgb += leaf_mass[...,None]*np.array([2.8,-.8,-1.2])
+        elif any(k in n for k in ("winter", "frost")):
+            rgb += (leaf_shadow-leaf_mass)[...,None]*np.array([1.2,2.0,2.8])
+        elif any(k in n for k in ("moss", "swamp", "diseased")):
+            rgb += (broad-.2)[...,None]*np.array([-1.0,1.8,-1.0])
     elif fam == "barkwood":
         is_bark = "bark" in n or "log" in n or "tree_rings" in n
         # Longitudinal grain is strongly directional for timber; bark gets
         # irregular fissures and raised ridges rather than polished wood grain.
         warp = broad*2.2 + medium*.45
-        frequency = 23 if is_bark else 11
-        lines = (10 if is_bark else 8)*np.sin(2*np.pi*x*frequency/SIZE + warp)
+        # Vary the grain frequency deterministically between wood species while
+        # keeping every frequency an integer divisor of the texture width.
+        frequency = (20 + (seed % 5)) if is_bark else (8 + (seed % 5))
+        cross_warp = .16*np.sin(2*np.pi*y*3/SIZE + broad*1.6)
+        grain_phase = 2*np.pi*x*frequency/SIZE + warp + cross_warp
+        lines = (8.5 if is_bark else 7.0)*np.sin(grain_phase)
+        fine_grain = np.sin(2*np.pi*x*(frequency*2)/SIZE + medium*1.7 + broad)
         rgb += lines[...,None]*np.array([1.1,.82,.55])
+        rgb += fine_grain[...,None]*np.array([.8,.58,.36])
         if is_bark:
-            fissures = np.maximum(0, np.sin(2*np.pi*x*37/SIZE + warp*1.8)-.82)
-            rgb -= fissures[...,None]*np.array([30,23,16])
-            ridges = np.maximum(0, np.sin(2*np.pi*x*19/SIZE + warp)-.55)
-            rgb += ridges[...,None]*np.array([5,4,2])
+            # Irregular fissures are warped along the trunk and modulated by
+            # the material noise, avoiding evenly spaced engraved stripes.
+            fissure_phase = 2*np.pi*x*37/SIZE + warp*2.1 + .35*medium + cross_warp*2
+            fissures = np.clip((np.sin(fissure_phase)-.72)*3.0,0,1)
+            fissures *= np.clip(.58 + .24*broad + .18*fine,0,1)
+            rgb -= fissures[...,None]*np.array([27,21,15])
+            ridges = np.maximum(0, np.sin(grain_phase*.78 + medium)-.48)
+            rgb += ridges[...,None]*np.array([4.5,3.6,2.0])
         else:
             # Wrapped knot rings stay seamless at every texture edge.
             knot_mask = np.zeros((SIZE,SIZE),dtype=np.float32)
