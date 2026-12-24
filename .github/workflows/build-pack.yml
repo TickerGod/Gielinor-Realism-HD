@@ -10,6 +10,7 @@ on:
       - "tools/security_audit.py"
       - "tools/alpha-material-files.json"
       - "requirements.txt"
+      - "requirements-security.txt"
       - "materials/117hd-material-inventory.json"
       - "docs/private-test-install-windows.md"
       - ".github/workflows/build-pack.yml"
@@ -38,8 +39,12 @@ jobs:
           python-version: "3.12"
       - name: Install pinned image dependencies
         run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Install pinned vulnerability scanner
+        run: python -m pip install --disable-pip-version-check -r requirements-security.txt
       - name: Verify Python dependency consistency
         run: python -m pip check
+      - name: Scan installed Python dependencies for known vulnerabilities
+        run: pip-audit
       - name: Run static security audit
         run: python tools/security_audit.py
       - name: Generate original alpha material textures
