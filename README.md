@@ -12,7 +12,7 @@ Aim for a believable natural world while preserving OSRS's recognizable identity
 
 The original alpha set contains 86 generated maps, of which 84 are valid 117 HD root-owner textures included in the pack. Two intermediate helper maps are intentionally excluded. The 84 distributable alpha maps comprise:
 
-- **42 base-color maps:** grass, dirt, gravel, seven rock families, bark, timber, brickwork, stone, marble, sand, roofs, and other masonry.
+- **40 distributable base-color maps:** grass, dirt, gravel, seven rock families, bark, timber, brickwork, stone, marble, sand, roofs, and other masonry.
 - **31 tangent-space normal maps:** add surface relief and lighting response to supported materials.
 - **12 height/displacement maps:** provide height detail for materials whose built-in definitions already reference displacement.
 - **1 ambient-occlusion map:** for the existing Cam Torum tile AO slot.
