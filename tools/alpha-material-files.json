@@ -1,12 +1,11 @@
 {
-  "description": "The 86 original alpha maps emitted by tools/generate_textures.py; the world material refresh always preserves these files.",
+  "description": "The 84 original alpha maps that are valid 117 HD root texture owners. The alpha generator also creates two non-root helper names; those are intentionally excluded from the distributable pack.",
   "files": [
     "bark.png",
     "bark_n.png",
     "brick_path.png",
     "brick_path_n.png",
     "cam_torum_tile_ao.png",
-    "cam_torum_tiles.png",
     "dirt_1.png",
     "dirt_1_n.png",
     "dirt_2.png",
@@ -48,7 +47,6 @@
     "jagged_stone_tile_n.png",
     "lassar_undercity_tile_d.png",
     "lassar_undercity_tile_n.png",
-    "lassar_undercity_tiles.png",
     "marble_1.png",
     "marble_2.png",
     "marble_3.png",
