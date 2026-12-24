@@ -3,7 +3,7 @@
   "generator": "tools/generate_textures.py + tools/generate_world_materials.py",
   "texture_size": "512x512",
   "color_space": "sRGB",
-  "method": "Original deterministic tileable procedural textures. Existing alpha maps preserved; missing upstream material-owner textures generated from the checked-in 117 HD inventory.",
+  "method": "Original deterministic tileable procedural textures. The 86 original alpha maps are preserved; remaining upstream material-owner maps are generated or refreshed from the checked-in 117 HD inventory.",
   "materials": [
     {
       "name": "UNLIT_125",
@@ -39,7 +39,7 @@
       "name": "WATER_FLOW_MAP",
       "file": "materials/water_flow_map.png",
       "map": [
-        "color"
+        "flow"
       ],
       "size": "512x512",
       "category": "water-liquid-ice",
@@ -69,7 +69,7 @@
       "name": "WATER_NORMAL_MAP_1",
       "file": "materials/water_normal_map_1.png",
       "map": [
-        "color"
+        "normal"
       ],
       "size": "512x512",
       "category": "water-liquid-ice",
@@ -79,7 +79,7 @@
       "name": "WATER_NORMAL_MAP_2",
       "file": "materials/water_normal_map_2.png",
       "map": [
-        "color"
+        "normal"
       ],
       "size": "512x512",
       "category": "water-liquid-ice",
@@ -2029,7 +2029,7 @@
       "name": "HD_WATER_NORMAL",
       "file": "materials/hd_water_normal.png",
       "map": [
-        "color"
+        "normal"
       ],
       "size": "512x512",
       "category": "water-liquid-ice",
@@ -3149,7 +3149,7 @@
       "name": "LASSAR_UNDERCITY_TILE_N",
       "file": "materials/lassar_undercity_tile_n.png",
       "map": [
-        "color"
+        "normal"
       ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
@@ -3159,7 +3159,7 @@
       "name": "LASSAR_UNDERCITY_TILE_D",
       "file": "materials/lassar_undercity_tile_d.png",
       "map": [
-        "color"
+        "displacement"
       ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
@@ -3169,7 +3169,7 @@
       "name": "CAM_TORUM_TILE_AO",
       "file": "materials/cam_torum_tile_ao.png",
       "map": [
-        "color"
+        "ambient_occlusion"
       ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
