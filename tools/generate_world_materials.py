@@ -289,7 +289,7 @@ def infer_role(name: str, declared: set[str]) -> str:
 def main():
     parser = argparse.ArgumentParser(description="Generate missing or refreshed 117 HD material maps.")
     parser.add_argument("--refresh-generated", action="store_true",
-                        help="Regenerate all inventory maps except the 86 original alpha maps.")
+                        help="Regenerate all inventory maps except the 84 protected root-owner alpha maps.")
     args = parser.parse_args()
     inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
     alpha_data = json.loads(ALPHA_FILES.read_text(encoding="utf-8"))
@@ -341,7 +341,7 @@ def main():
         "generator":"tools/generate_textures.py + tools/generate_world_materials.py",
         "texture_size":f"{SIZE}x{SIZE}",
         "color_space":"sRGB",
-        "method":"Original deterministic tileable procedural textures. The 86 original alpha maps are preserved; remaining upstream material-owner maps are generated or refreshed from the checked-in 117 HD inventory.",
+        "method":"Original deterministic tileable procedural textures. The 84 protected root-owner alpha maps are preserved; remaining upstream material-owner maps are generated or refreshed from the checked-in 117 HD inventory.",
         "upstream_material_inventory":"materials/117hd-material-inventory.json",
         "materials":[{"name":e["material"],"file":f"materials/{e['filename']}",
                       "map":sorted(roles[e["material"]]),"size":f"{SIZE}x{SIZE}",
