@@ -11,6 +11,7 @@ on:
       - "tools/alpha-material-files.json"
       - "requirements.txt"
       - "materials/117hd-material-inventory.json"
+      - "docs/private-test-install-windows.md"
       - ".github/workflows/build-pack.yml"
       - "pack.properties"
   workflow_dispatch:
@@ -32,7 +33,7 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           persist-credentials: false
-      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: "3.12"
       - name: Install pinned image dependencies
@@ -107,12 +108,13 @@ jobs:
             echo "Could not publish generated assets after three attempts."
             exit 1
           fi
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: Gielinor-Realism-HD-whole-world-pack
           path: |
             pack.properties
             licenses.txt
+            docs/private-test-install-windows.md
             materials/*.png
             materials/manifest.json
             qa/material-contact-sheet.jpg
