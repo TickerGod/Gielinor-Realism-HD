@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Static security hygiene checks; not a substitute for a full vulnerability assessment."""
+from __future__ import annotations
+import ast, re
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+TOOLS=ROOT/"tools"
+WORKFLOW=ROOT/".github"/"workflows"/"build-pack.yml"
+BLOCKED_MODULES={"subprocess","socket","requests","urllib","http","ftplib","telnetlib","ctypes","pickle","paramiko","fabric","webbrowser"}
+BLOCKED_CALLS={"eval","exec","compile","system","popen","Popen"}
+SECRET_PATTERNS=[
+ re.compile(r"gh[pousr]_[A-Za-z0-9]{30,}"),re.compile(r"github_pat_[A-Za-z0-9_]{30,}"),
+ re.compile(r"AKIA[0-9A-Z]{16}"),re.compile(r"xox[baprs]-[A-Za-z0-9-]{20,}"),
+ re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
+]
+BAD_SUFFIXES={".exe",".dll",".so",".dylib",".jar",".class",".ps1",".bat",".cmd"}
+scripts=sorted(TOOLS.glob("*.py"))
+assert scripts,"No Python tools found"
+for path in scripts:
+ tree=ast.parse(path.read_text(encoding="utf-8"),filename=str(path))
+ for node in ast.walk(tree):
+  mods=[]
+  if isinstance(node,ast.Import): mods=[x.name.split(".")[0] for x in node.names]
+  elif isinstance(node,ast.ImportFrom): mods=[(node.module or "").split(".")[0]]
+  assert not (set(mods)&BLOCKED_MODULES),f"Blocked import in {path.name}: {set(mods)&BLOCKED_MODULES}"
+  if isinstance(node,ast.Call):
+   name=node.func.id if isinstance(node.func,ast.Name) else node.func.attr if isinstance(node.func,ast.Attribute) else ""
+   assert name not in BLOCKED_CALLS,f"Blocked call {name} in {path.name}"
+assert WORKFLOW.is_file()
+workflow=WORKFLOW.read_text(encoding="utf-8")
+assert "pull_request:" not in workflow and "pull_request_target:" not in workflow,"Untrusted PR trigger must not run with write permissions"
+assert "branches: [world-overhaul]" in workflow
+assert "permissions:\\n  contents: write" in workflow
+for line in workflow.splitlines():
+ if line.strip().startswith("uses:"):
+  ref=line.strip().split("@",1)[-1].split()[0]
+  assert re.fullmatch(r"[0-9a-f]{40}",ref),f"Action not pinned to full SHA: {line}"
+scanned=0
+for path in ROOT.rglob("*"):
+ if not path.is_file() or ".git" in path.parts: continue
+ assert path.suffix.lower() not in BAD_SUFFIXES,f"Unexpected executable: {path.relative_to(ROOT)}"
+ if path.suffix.lower() in {".py",".yml",".yaml",".json",".md",".txt",".properties",".toml",".cfg"}:
+  content=path.read_text(encoding="utf-8",errors="replace"); scanned+=1
+  for pattern in SECRET_PATTERNS: assert not pattern.search(content),f"Possible credential in {path.relative_to(ROOT)}"
+print(f"PASS: {len(scripts)} Python scripts parsed; no blocked imports or unsafe calls.")
+print("PASS: workflow avoids PR execution and pins all GitHub Actions by full SHA.")
+print(f"PASS: {scanned} text files scanned for common hard-coded credential patterns.")
+print("LIMIT: static checks only; not a full vulnerability scan or proof of zero vulnerabilities.")
