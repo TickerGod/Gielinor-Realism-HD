@@ -188,9 +188,44 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
             pits = np.maximum(0,fine-1.45)
             rgb -= pits[...,None]*np.array([3.5,3.3,2.8])
     elif fam == "metal":
-        brushed = 5*np.sin(2*np.pi*(x*53+y*2)/SIZE + broad)
-        rgb += brushed[...,None]*np.array([.9,1.0,1.05])
-        rgb += np.maximum(fine-.8,0)[...,None]*np.array([8,8,8])
+        # Metal families get different manufacturing and weathering signatures.
+        # All fields are periodic so oxidation, grain and pits wrap cleanly.
+        is_gold = "gold" in n
+        is_silver = "silver" in n
+        is_bronze = "bronze" in n or "copper" in n
+        is_rune = "rune" in n or "abyssal" in n
+        is_blade = any(k in n for k in ("blade", "sword", "steel", "iron"))
+        if is_gold:
+            # Soft hammered/cast variation with fine polishing marks.
+            polish = 2.1*np.sin(2*np.pi*(x*31+y*3)/SIZE + medium*.7)
+            rgb += polish[...,None]*np.array([1.0,.82,.48])
+            rgb += (np.maximum(broad-.85,0)*2.0)[...,None]*np.array([1.2,.9,.3])
+        elif is_silver or is_blade:
+            # Directional fine abrasion, faint long scratches and restrained edge wear.
+            polish = 3.0*np.sin(2*np.pi*(x*67+y*1.5)/SIZE + broad*.45)
+            scratch = np.maximum(0,np.sin(2*np.pi*(x*9+y*0.7)/SIZE + medium*1.8)-.985)
+            rgb += polish[...,None]*np.array([.88,.98,1.08])
+            rgb -= scratch[...,None]*np.array([8,8,7])
+            rgb += np.maximum(fine-1.0,0)[...,None]*np.array([2.2,2.4,2.6])
+        elif is_bronze:
+            # Aged copper alloy: soft dark oxide islands with restrained green-brown patina.
+            patina = np.clip((broad + .45*medium - .72)*1.8,0,1)
+            rgb = rgb*(1-.19*patina[...,None])
+            rgb += patina[...,None]*np.array([-1.0,3.0,-2.0])
+            cast = 2.0*np.sin(2*np.pi*(x*17+y*11)/SIZE + broad)
+            rgb += cast[...,None]*np.array([1.0,.72,.42])
+        elif is_rune:
+            # Enchanted alloy remains mineral and metallic rather than glowing neon.
+            bands = 2.3*np.sin(2*np.pi*(x*5-y*3)/SIZE + medium)
+            rgb += bands[...,None]*np.array([.55,.5,1.25])
+            rgb += np.maximum(fine-.9,0)[...,None]*np.array([2,2,4])
+        else:
+            # Forged iron: subtle hammer-scale mottling, fine abrasion and oxidation.
+            scale = 2.0*np.sin(2*np.pi*(x*19+y*13)/SIZE + broad*1.2)
+            oxide = np.clip((broad + .35*medium - 1.0)*1.7,0,1)
+            rgb += scale[...,None]*np.array([1.0,.88,.72])
+            rgb -= oxide[...,None]*np.array([5.0,3.2,1.8])
+            rgb += np.maximum(fine-1.05,0)[...,None]*np.array([2.0,2.0,1.8])
     elif fam == "water":
         waves = 5*np.sin(2*np.pi*(x*3+y*2)/SIZE + broad*1.4)
         rgb += waves[...,None]*np.array([.4,.9,1.15])
