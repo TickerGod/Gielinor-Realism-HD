@@ -6,7 +6,7 @@ tileable procedural textures based on their material family. All outputs use the
 lower-case filenames resolved by the upstream 117 HD material loader.
 """
 from __future__ import annotations
-import hashlib, json, math
+import argparse, hashlib, json, math
 from pathlib import Path
 import numpy as np
 from PIL import Image
@@ -14,6 +14,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "materials"
 INVENTORY = OUT / "117hd-material-inventory.json"
+ALPHA_FILES = ROOT / "tools" / "alpha-material-files.json"
 SIZE = 512
 
 PALETTES = {
@@ -181,55 +182,90 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
         return Image.fromarray(np.uint8(np.clip(np.stack([u,v,z],axis=-1)*255,0,255)), "RGB")
     return Image.fromarray(np.uint8(np.clip(rgb,0,255)), "RGB")
 
+def infer_role(name: str, declared: set[str]) -> str:
+    if len(declared) > 1:
+        raise ValueError(f"Conflicting upstream map roles for {name}: {sorted(declared)}")
+    if declared:
+        return next(iter(declared))
+    n = name.lower()
+    if "normal" in n or n.endswith("_n"):
+        return "normal"
+    if "flow_map" in n:
+        return "flow"
+    if "shadow" in n or "alpha" in n:
+        return "shadow_alpha"
+    if n.endswith("_d"):
+        return "displacement"
+    return "color"
+
+
 def main():
+    parser = argparse.ArgumentParser(description="Generate missing or refreshed 117 HD material maps.")
+    parser.add_argument("--refresh-generated", action="store_true",
+                        help="Regenerate all inventory maps except the 86 original alpha maps.")
+    args = parser.parse_args()
     inventory = json.loads(INVENTORY.read_text(encoding="utf-8"))
+    alpha_data = json.loads(ALPHA_FILES.read_text(encoding="utf-8"))
+    protected = set(alpha_data["files"])
     entries = inventory["materials"]
-    role_keys = {"normalMap": "normal", "displacementMap": "displacement", "roughnessMap": "roughness", "ambientOcclusionMap": "ambient_occlusion", "flowMap": "flow", "shadowAlphaMap": "shadow_alpha"}
-    roles = {}
+    filenames = [entry["filename"] for entry in entries]
+    if len(filenames) != len(set(filenames)):
+        raise ValueError("Duplicate filenames in material inventory")
+    for filename in filenames:
+        if Path(filename).name != filename or not filename.endswith(".png") or filename != filename.lower():
+            raise ValueError(f"Unsafe or non-canonical material filename: {filename}")
+    expected = set(filenames)
+    if not protected.issubset(expected):
+        raise ValueError(f"Protected alpha maps missing from inventory: {sorted(protected-expected)}")
+
+    role_keys = {"normalMap":"normal", "displacementMap":"displacement",
+                 "roughnessMap":"roughness", "ambientOcclusionMap":"ambient_occlusion",
+                 "flowMap":"flow", "shadowAlphaMap":"shadow_alpha"}
+    declared_roles = {}
     for owner in entries:
         for key, role in role_keys.items():
             target = owner.get("declared_maps", {}).get(key)
             if target:
-                roles.setdefault(target, set()).add(role)
+                declared_roles.setdefault(target, set()).add(role)
+    roles = {
+        entry["material"]: {infer_role(entry["material"], declared_roles.get(entry["material"], set()))}
+        for entry in entries
+    }
+
     generated = []
-    expected = {entry["filename"] for entry in entries}
     for entry in entries:
-        filename = entry["filename"]
+        filename, name = entry["filename"], entry["material"]
         path = OUT / filename
-        if path.exists():
+        if filename in protected and path.exists():
             continue
-        name = entry["material"]
-        declared = roles.get(name, set())
-        if len(declared) > 1:
-            raise ValueError(f"Conflicting upstream map roles for {name}: {sorted(declared)}")
-        if declared:
-            role = next(iter(declared))
-        else:
-            n = name.lower()
-            role = ("normal" if "normal" in n or n.endswith("_n") else "flow" if "flow_map" in n else "shadow_alpha" if "shadow" in n or "alpha" in n else "displacement" if n.endswith("_d") else "color")
-        image = generate(name, entry["category"], role)
+        if path.exists() and not args.refresh_generated:
+            continue
+        image = generate(name, entry["category"], next(iter(roles[name])))
         image.save(path, format="PNG", optimize=True)
         generated.append(filename)
+
     for path in OUT.glob("*.png"):
         if path.name not in expected:
             path.unlink()
     manifest_path = OUT / "manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
     manifest.update({
-        "project": "Gielinor Realism HD",
-        "generator": "tools/generate_textures.py + tools/generate_world_materials.py",
-        "texture_size": f"{SIZE}x{SIZE}",
-        "color_space": "sRGB",
-        "method": "Original deterministic tileable procedural textures. Existing alpha maps preserved; missing upstream material-owner textures generated from the checked-in 117 HD inventory.",
-        "upstream_material_inventory": "materials/117hd-material-inventory.json",
-        "materials": [
-            {"name": e["material"], "file": f"materials/{e['filename']}", "map": sorted(roles.get(e["material"], {"color"})), "size": f"{SIZE}x{SIZE}", "category": e["category"], "license": "Original project-generated asset"}
-            for e in entries
-        ]
+        "project":"Gielinor Realism HD",
+        "generator":"tools/generate_textures.py + tools/generate_world_materials.py",
+        "texture_size":f"{SIZE}x{SIZE}",
+        "color_space":"sRGB",
+        "method":"Original deterministic tileable procedural textures. The 86 original alpha maps are preserved; remaining upstream material-owner maps are generated or refreshed from the checked-in 117 HD inventory.",
+        "upstream_material_inventory":"materials/117hd-material-inventory.json",
+        "materials":[{"name":e["material"],"file":f"materials/{e['filename']}",
+                      "map":sorted(roles[e["material"]]),"size":f"{SIZE}x{SIZE}",
+                      "category":e["category"],"license":"Original project-generated asset"}
+                     for e in entries]
     })
-    manifest_path.write_text(json.dumps(manifest, indent=2)+"\n", encoding="utf-8")
-    print(f"Inventory: {len(entries)} root texture owners; newly generated: {len(generated)}; preserved existing: {len(entries)-len(generated)}")
-    print(f"New texture files: {', '.join(generated)}")
+    manifest_path.write_text(json.dumps(manifest,indent=2)+"\\n",encoding="utf-8")
+    print(f"Inventory: {len(entries)} owners; refreshed/generated: {len(generated)}; preserved alpha maps: {len(protected)}; unchanged: {len(entries)-len(generated)-len(protected)}")
+    print(f"Updated files: {', '.join(generated)}")
+
+
 
 if __name__ == "__main__":
     main()
