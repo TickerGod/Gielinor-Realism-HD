@@ -8,7 +8,9 @@
     {
       "name": "UNLIT_125",
       "file": "materials/unlit_125.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -16,7 +18,9 @@
     {
       "name": "TRANSPARENT",
       "file": "materials/transparent.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -24,7 +28,9 @@
     {
       "name": "LAVA_FLOW_MAP",
       "file": "materials/lava_flow_map.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "flow"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -32,7 +38,9 @@
     {
       "name": "WATER_FLOW_MAP",
       "file": "materials/water_flow_map.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -40,7 +48,9 @@
     {
       "name": "UNDERWATER_FLOW_MAP",
       "file": "materials/underwater_flow_map.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "flow"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -48,7 +58,9 @@
     {
       "name": "CAUSTICS_MAP",
       "file": "materials/caustics_map.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -56,7 +68,9 @@
     {
       "name": "WATER_NORMAL_MAP_1",
       "file": "materials/water_normal_map_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -64,7 +78,9 @@
     {
       "name": "WATER_NORMAL_MAP_2",
       "file": "materials/water_normal_map_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -72,7 +88,9 @@
     {
       "name": "WATER_FOAM",
       "file": "materials/water_foam.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -80,7 +98,9 @@
     {
       "name": "LEAF_A",
       "file": "materials/leaf_a.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -88,7 +108,9 @@
     {
       "name": "LEAF_A_2",
       "file": "materials/leaf_a_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "shadow_alpha"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -96,7 +118,9 @@
     {
       "name": "WOODEN_DOOR_HANDLE",
       "file": "materials/wooden_door_handle.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -104,7 +128,9 @@
     {
       "name": "WATER_FLAT",
       "file": "materials/water_flat.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -112,7 +138,9 @@
     {
       "name": "BRICK",
       "file": "materials/brick.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -120,7 +148,9 @@
     {
       "name": "WOOD_PLANKS_1",
       "file": "materials/wood_planks_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -128,7 +158,9 @@
     {
       "name": "LARGE_DOOR",
       "file": "materials/large_door.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -136,7 +168,9 @@
     {
       "name": "DARK_WOOD",
       "file": "materials/dark_wood.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -144,7 +178,9 @@
     {
       "name": "ROOF_SHINGLES_RED",
       "file": "materials/roof_shingles_red.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -152,7 +188,9 @@
     {
       "name": "WOODEN_SCREEN",
       "file": "materials/wooden_screen.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -160,7 +198,9 @@
     {
       "name": "LEAVES_SIDE",
       "file": "materials/leaves_side.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -168,7 +208,9 @@
     {
       "name": "LEAVES_SIDE_ALT",
       "file": "materials/leaves_side_alt.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -176,7 +218,9 @@
     {
       "name": "TREE_RINGS",
       "file": "materials/tree_rings.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -184,7 +228,9 @@
     {
       "name": "MOSS_BRANCH",
       "file": "materials/moss_branch.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -192,7 +238,9 @@
     {
       "name": "CONCRETE",
       "file": "materials/concrete.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -200,7 +248,9 @@
     {
       "name": "IRON_BARS",
       "file": "materials/iron_bars.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -208,7 +258,9 @@
     {
       "name": "PAINTING_LANDSCAPE",
       "file": "materials/painting_landscape.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -216,7 +268,9 @@
     {
       "name": "PAINTING_KING",
       "file": "materials/painting_king.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -224,7 +278,9 @@
     {
       "name": "MARBLE_DARK",
       "file": "materials/marble_dark.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -232,7 +288,9 @@
     {
       "name": "SIMPLE_GRAIN_WOOD",
       "file": "materials/simple_grain_wood.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -240,7 +298,9 @@
     {
       "name": "WATER_DROPLETS",
       "file": "materials/water_droplets.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -248,7 +308,9 @@
     {
       "name": "WATER_DROPS",
       "file": "materials/water_drops.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -256,7 +318,9 @@
     {
       "name": "HAY",
       "file": "materials/hay.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -264,7 +328,9 @@
     {
       "name": "NET",
       "file": "materials/net.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -272,7 +338,9 @@
     {
       "name": "BOOKCASE",
       "file": "materials/bookcase.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -280,7 +348,9 @@
     {
       "name": "ROOF_WOODEN_SLATE",
       "file": "materials/roof_wooden_slate.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -288,7 +358,9 @@
     {
       "name": "CRATE",
       "file": "materials/crate.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -296,7 +368,9 @@
     {
       "name": "BRICK_BROWN",
       "file": "materials/brick_brown.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -304,7 +378,9 @@
     {
       "name": "WATER_FLAT_2",
       "file": "materials/water_flat_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -312,7 +388,9 @@
     {
       "name": "SWAMP_WATER_FLAT",
       "file": "materials/swamp_water_flat.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -320,7 +398,9 @@
     {
       "name": "WEB",
       "file": "materials/web.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -328,7 +408,9 @@
     {
       "name": "ROOF_SLATE",
       "file": "materials/roof_slate.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -336,7 +418,9 @@
     {
       "name": "MOSS",
       "file": "materials/moss.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -344,7 +428,9 @@
     {
       "name": "TROPICAL_LEAF",
       "file": "materials/tropical_leaf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -352,7 +438,9 @@
     {
       "name": "WILLOW_LEAVES",
       "file": "materials/willow_leaves.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -360,7 +448,9 @@
     {
       "name": "LAVA",
       "file": "materials/lava.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -368,7 +458,9 @@
     {
       "name": "TREE_DOOR_BROWN",
       "file": "materials/tree_door_brown.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -376,7 +468,9 @@
     {
       "name": "MAPLE_LEAVES",
       "file": "materials/maple_leaves.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -384,7 +478,9 @@
     {
       "name": "MAGIC_STARS",
       "file": "materials/magic_stars.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -392,7 +488,9 @@
     {
       "name": "SAND_BRICK",
       "file": "materials/sand_brick.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -400,7 +498,9 @@
     {
       "name": "DOOR_TEXTURE",
       "file": "materials/door_texture.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -408,7 +508,9 @@
     {
       "name": "BLADE",
       "file": "materials/blade.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -416,7 +518,9 @@
     {
       "name": "SANDSTONE",
       "file": "materials/sandstone.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -424,7 +528,9 @@
     {
       "name": "PAINTING_ELF",
       "file": "materials/painting_elf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -432,7 +538,9 @@
     {
       "name": "FIRE_CAPE",
       "file": "materials/fire_cape.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -440,7 +548,9 @@
     {
       "name": "LEAVES_DISEASED",
       "file": "materials/leaves_diseased.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -448,7 +558,9 @@
     {
       "name": "MARBLE",
       "file": "materials/marble.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -456,7 +568,9 @@
     {
       "name": "CLEAN_TILE",
       "file": "materials/clean_tile.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -464,7 +578,9 @@
     {
       "name": "ROOF_SHINGLES_GRAY",
       "file": "materials/roof_shingles_gray.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -472,7 +588,9 @@
     {
       "name": "ROOF_BRICK_TILE",
       "file": "materials/roof_brick_tile.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -480,7 +598,9 @@
     {
       "name": "STONE_PATTERN",
       "file": "materials/stone_pattern.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -488,7 +608,9 @@
     {
       "name": "TEXTURE_47",
       "file": "materials/texture_47.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -496,7 +618,9 @@
     {
       "name": "HIEROGLYPHICS",
       "file": "materials/hieroglyphics.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -504,7 +628,9 @@
     {
       "name": "TEXTURE_49",
       "file": "materials/texture_49.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -512,7 +638,9 @@
     {
       "name": "ROOF_BRICK_TILE_GREEN",
       "file": "materials/roof_brick_tile_green.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -520,7 +648,9 @@
     {
       "name": "CLEAN_WOOD_FLOOR",
       "file": "materials/clean_wood_floor.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -528,7 +658,9 @@
     {
       "name": "SNOW_FLAKES",
       "file": "materials/snow_flakes.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -536,7 +668,9 @@
     {
       "name": "FROZEN_ABYSSAL_WHIP",
       "file": "materials/frozen_abyssal_whip.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -544,7 +678,9 @@
     {
       "name": "ROOF_BRICK_TILE_DARK",
       "file": "materials/roof_brick_tile_dark.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -552,7 +688,9 @@
     {
       "name": "RED_LAVA",
       "file": "materials/red_lava.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -560,7 +698,9 @@
     {
       "name": "SMOKE_BATTLESTAFF",
       "file": "materials/smoke_battlestaff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -568,7 +708,9 @@
     {
       "name": "UNUSED_LEAVES",
       "file": "materials/unused_leaves.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -576,7 +718,9 @@
     {
       "name": "INFERNAL_CAPE",
       "file": "materials/infernal_cape.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -584,7 +728,9 @@
     {
       "name": "LEAVES_TOP",
       "file": "materials/leaves_top.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -592,7 +738,9 @@
     {
       "name": "CLAN_SKULL",
       "file": "materials/clan_skull.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -600,7 +748,9 @@
     {
       "name": "CLAN_PARTYHAT",
       "file": "materials/clan_partyhat.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -608,7 +758,9 @@
     {
       "name": "CLAN_MAGIC_ICON",
       "file": "materials/clan_magic_icon.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -616,7 +768,9 @@
     {
       "name": "CLAN_MIME_HAPPY",
       "file": "materials/clan_mime_happy.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -624,7 +778,9 @@
     {
       "name": "CLAN_HELMET",
       "file": "materials/clan_helmet.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -632,7 +788,9 @@
     {
       "name": "CLAN_SWORDS",
       "file": "materials/clan_swords.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -640,7 +798,9 @@
     {
       "name": "CLAN_MIME_SAD",
       "file": "materials/clan_mime_sad.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -648,7 +808,9 @@
     {
       "name": "CLAN_SKILLING",
       "file": "materials/clan_skilling.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -656,7 +818,9 @@
     {
       "name": "CLAN_FARMING",
       "file": "materials/clan_farming.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -664,7 +828,9 @@
     {
       "name": "CLAN_ARROWS",
       "file": "materials/clan_arrows.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -672,7 +838,9 @@
     {
       "name": "CLAN_RUNE",
       "file": "materials/clan_rune.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -680,7 +848,9 @@
     {
       "name": "CLAN_THIEVING",
       "file": "materials/clan_thieving.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -688,7 +858,9 @@
     {
       "name": "CLAN_BONES",
       "file": "materials/clan_bones.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -696,7 +868,9 @@
     {
       "name": "CLAN_CABBAGE",
       "file": "materials/clan_cabbage.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -704,7 +878,9 @@
     {
       "name": "CLAN_CAT",
       "file": "materials/clan_cat.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -712,7 +888,9 @@
     {
       "name": "CLAN_COMPASS",
       "file": "materials/clan_compass.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -720,7 +898,9 @@
     {
       "name": "CLAN_FISH",
       "file": "materials/clan_fish.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -728,7 +908,9 @@
     {
       "name": "CLAN_HITPOINTS",
       "file": "materials/clan_hitpoints.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -736,7 +918,9 @@
     {
       "name": "CLAN_PRAYER",
       "file": "materials/clan_prayer.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -744,7 +928,9 @@
     {
       "name": "CLAN_HUNTER",
       "file": "materials/clan_hunter.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -752,7 +938,9 @@
     {
       "name": "CLAN_RING",
       "file": "materials/clan_ring.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -760,7 +948,9 @@
     {
       "name": "CLAN_ROBINHOOD",
       "file": "materials/clan_robinhood.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -768,7 +958,9 @@
     {
       "name": "CLAN_FLOWER",
       "file": "materials/clan_flower.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -776,7 +968,9 @@
     {
       "name": "CLAN_DEFENCE",
       "file": "materials/clan_defence.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -784,7 +978,9 @@
     {
       "name": "CLAN_ZAMORAK",
       "file": "materials/clan_zamorak.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -792,7 +988,9 @@
     {
       "name": "CLAN_GROUP",
       "file": "materials/clan_group.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -800,7 +998,9 @@
     {
       "name": "CLAN_GROUP_HARDCORE",
       "file": "materials/clan_group_hardcore.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -808,7 +1008,9 @@
     {
       "name": "CLAN_EMPTY",
       "file": "materials/clan_empty.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -816,7 +1018,9 @@
     {
       "name": "SHAYZIEN_LEAVES_TOP",
       "file": "materials/shayzien_leaves_top.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -824,7 +1028,9 @@
     {
       "name": "SHAYZIEN_LEAVES_SIDE",
       "file": "materials/shayzien_leaves_side.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -832,7 +1038,9 @@
     {
       "name": "WATER_ICE",
       "file": "materials/water_ice.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -840,7 +1048,9 @@
     {
       "name": "SNOW_ROOF",
       "file": "materials/snow_roof.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -848,7 +1058,9 @@
     {
       "name": "SMALL_SNOWFLAKES",
       "file": "materials/small_snowflakes.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -856,7 +1068,9 @@
     {
       "name": "COLOR_MAP",
       "file": "materials/color_map.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -864,7 +1078,9 @@
     {
       "name": "CONCRETE_DARK",
       "file": "materials/concrete_dark.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -872,7 +1088,9 @@
     {
       "name": "HIEROGLYPHICS_LARGE",
       "file": "materials/hieroglyphics_large.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -880,7 +1098,9 @@
     {
       "name": "HIEROGLYPHICS_SMALL",
       "file": "materials/hieroglyphics_small.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -888,7 +1108,9 @@
     {
       "name": "FOG_STATIC",
       "file": "materials/fog_static.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -896,7 +1118,9 @@
     {
       "name": "FOG_LIGHT_STATIC",
       "file": "materials/fog_light_static.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -904,7 +1128,9 @@
     {
       "name": "FOG_HEAVY_STATIC",
       "file": "materials/fog_heavy_static.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -912,7 +1138,9 @@
     {
       "name": "SKULLS",
       "file": "materials/skulls.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -920,7 +1148,9 @@
     {
       "name": "SKULLS_FOG",
       "file": "materials/skulls_fog.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -928,7 +1158,9 @@
     {
       "name": "SKULLS_FOG_LIGHT",
       "file": "materials/skulls_fog_light.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -936,7 +1168,9 @@
     {
       "name": "SKULLS_FOG_DARK",
       "file": "materials/skulls_fog_dark.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -944,7 +1178,9 @@
     {
       "name": "BRICK_BROWN_HORIZONTAL",
       "file": "materials/brick_brown_horizontal.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -952,7 +1188,9 @@
     {
       "name": "FORTIS_ROADS",
       "file": "materials/fortis_roads.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -960,7 +1198,9 @@
     {
       "name": "LEAFY_ACACIA01",
       "file": "materials/leafy_acacia01.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -968,7 +1208,9 @@
     {
       "name": "LEAFY_STONEPINE01",
       "file": "materials/leafy_stonepine01.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -976,7 +1218,9 @@
     {
       "name": "BRICK_CAM_TORUM",
       "file": "materials/brick_cam_torum.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -984,7 +1228,9 @@
     {
       "name": "BRICK_CAM_TORUM_2",
       "file": "materials/brick_cam_torum_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -992,7 +1238,9 @@
     {
       "name": "LEAFYTREE_FROSTY",
       "file": "materials/leafytree_frosty.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1000,7 +1248,9 @@
     {
       "name": "LEAFYTREE_TILED_FROSTY",
       "file": "materials/leafytree_tiled_frosty.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1008,7 +1258,9 @@
     {
       "name": "TEXTURE_THATCHED02",
       "file": "materials/texture_thatched02.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1016,7 +1268,9 @@
     {
       "name": "WATER_OPEN",
       "file": "materials/water_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1024,7 +1278,9 @@
     {
       "name": "WATER_SHELF",
       "file": "materials/water_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1032,7 +1288,9 @@
     {
       "name": "WATER_DROPOFF",
       "file": "materials/water_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1040,7 +1298,9 @@
     {
       "name": "WATER_DEEP",
       "file": "materials/water_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1048,7 +1308,9 @@
     {
       "name": "WATER_TRENCH",
       "file": "materials/water_trench.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1056,7 +1318,9 @@
     {
       "name": "WATER_STORMY",
       "file": "materials/water_stormy.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1064,7 +1328,9 @@
     {
       "name": "WATER_STORMY_OPEN",
       "file": "materials/water_stormy_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1072,7 +1338,9 @@
     {
       "name": "WATER_STORMY_SHELF",
       "file": "materials/water_stormy_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1080,7 +1348,9 @@
     {
       "name": "WATER_STORMY_DROPOFF",
       "file": "materials/water_stormy_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1088,7 +1358,9 @@
     {
       "name": "WATER_STORMY_DEEP",
       "file": "materials/water_stormy_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1096,7 +1368,9 @@
     {
       "name": "WATER_SUNBAKED",
       "file": "materials/water_sunbaked.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1104,7 +1378,9 @@
     {
       "name": "WATER_SUNBAKED_OPEN",
       "file": "materials/water_sunbaked_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1112,7 +1388,9 @@
     {
       "name": "WATER_SUNBAKED_SHELF",
       "file": "materials/water_sunbaked_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1120,7 +1398,9 @@
     {
       "name": "WATER_SUNBAKED_DROPOFF",
       "file": "materials/water_sunbaked_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1128,7 +1408,9 @@
     {
       "name": "WATER_SUNBAKED_DEEP",
       "file": "materials/water_sunbaked_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1136,7 +1418,9 @@
     {
       "name": "WATER_PROFANE",
       "file": "materials/water_profane.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1144,7 +1428,9 @@
     {
       "name": "WATER_PROFANE_OPEN",
       "file": "materials/water_profane_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1152,7 +1438,9 @@
     {
       "name": "WATER_PROFANE_SHELF",
       "file": "materials/water_profane_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1160,7 +1448,9 @@
     {
       "name": "WATER_PROFANE_DROPOFF",
       "file": "materials/water_profane_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1168,7 +1458,9 @@
     {
       "name": "WATER_PROFANE_DEEP",
       "file": "materials/water_profane_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1176,7 +1468,9 @@
     {
       "name": "WATER_CURSED",
       "file": "materials/water_cursed.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1184,7 +1478,9 @@
     {
       "name": "WATER_CURSED_OPEN",
       "file": "materials/water_cursed_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1192,7 +1488,9 @@
     {
       "name": "WATER_CURSED_SHELF",
       "file": "materials/water_cursed_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1200,7 +1498,9 @@
     {
       "name": "WATER_CURSED_DROPOFF",
       "file": "materials/water_cursed_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1208,7 +1508,9 @@
     {
       "name": "WATER_CURSED_DEEP",
       "file": "materials/water_cursed_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1216,7 +1518,9 @@
     {
       "name": "WATER_SCALDING",
       "file": "materials/water_scalding.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1224,7 +1528,9 @@
     {
       "name": "WATER_SCALDING_OPEN",
       "file": "materials/water_scalding_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1232,7 +1538,9 @@
     {
       "name": "WATER_SCALDING_SHELF",
       "file": "materials/water_scalding_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1240,7 +1548,9 @@
     {
       "name": "WATER_SCALDING_DROPOFF",
       "file": "materials/water_scalding_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1248,7 +1558,9 @@
     {
       "name": "WATER_SCALDING_DEEP",
       "file": "materials/water_scalding_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1256,7 +1568,9 @@
     {
       "name": "WATER_ICY",
       "file": "materials/water_icy.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1264,7 +1578,9 @@
     {
       "name": "WATER_ICY_OPEN",
       "file": "materials/water_icy_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1272,7 +1588,9 @@
     {
       "name": "WATER_ICY_SHELF",
       "file": "materials/water_icy_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1280,7 +1598,9 @@
     {
       "name": "WATER_ICY_DROPOFF",
       "file": "materials/water_icy_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1288,7 +1608,9 @@
     {
       "name": "WATER_ICY_DEEP",
       "file": "materials/water_icy_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1296,7 +1618,9 @@
     {
       "name": "WATER_ENDLESS",
       "file": "materials/water_endless.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1304,7 +1628,9 @@
     {
       "name": "WATER_ENDLESS_OPEN",
       "file": "materials/water_endless_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1312,7 +1638,9 @@
     {
       "name": "WATER_ENDLESS_SHELF",
       "file": "materials/water_endless_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1320,7 +1648,9 @@
     {
       "name": "WATER_ENDLESS_DROPOFF",
       "file": "materials/water_endless_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1328,7 +1658,9 @@
     {
       "name": "WATER_ENDLESS_DEEP",
       "file": "materials/water_endless_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1336,7 +1668,9 @@
     {
       "name": "WATER_CRYSTAL",
       "file": "materials/water_crystal.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1344,7 +1678,9 @@
     {
       "name": "WATER_CRYSTAL_OPEN",
       "file": "materials/water_crystal_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1352,7 +1688,9 @@
     {
       "name": "WATER_CRYSTAL_SHELF",
       "file": "materials/water_crystal_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1360,7 +1698,9 @@
     {
       "name": "WATER_CRYSTAL_DROPOFF",
       "file": "materials/water_crystal_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1368,7 +1708,9 @@
     {
       "name": "WATER_CRYSTAL_DEEP",
       "file": "materials/water_crystal_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1376,7 +1718,9 @@
     {
       "name": "WATER_FETID",
       "file": "materials/water_fetid.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1384,7 +1728,9 @@
     {
       "name": "WATER_FETID_OPEN",
       "file": "materials/water_fetid_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1392,7 +1738,9 @@
     {
       "name": "WATER_FETID_SHELF",
       "file": "materials/water_fetid_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1400,7 +1748,9 @@
     {
       "name": "WATER_FETID_DROPOFF",
       "file": "materials/water_fetid_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1408,7 +1758,9 @@
     {
       "name": "WATER_FETID_DEEP",
       "file": "materials/water_fetid_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1416,7 +1768,9 @@
     {
       "name": "WATER_TANGLED",
       "file": "materials/water_tangled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1424,7 +1778,9 @@
     {
       "name": "WATER_TANGLED_OPEN",
       "file": "materials/water_tangled_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1432,7 +1788,9 @@
     {
       "name": "WATER_TANGLED_SHELF",
       "file": "materials/water_tangled_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1440,7 +1798,9 @@
     {
       "name": "WATER_TANGLED_DROPOFF",
       "file": "materials/water_tangled_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1448,7 +1808,9 @@
     {
       "name": "WATER_TANGLED_DEEP",
       "file": "materials/water_tangled_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1456,7 +1818,9 @@
     {
       "name": "WATER_JAGGED",
       "file": "materials/water_jagged.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1464,7 +1828,9 @@
     {
       "name": "WATER_JAGGED_OPEN",
       "file": "materials/water_jagged_open.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1472,7 +1838,9 @@
     {
       "name": "WATER_JAGGED_SHELF",
       "file": "materials/water_jagged_shelf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1480,7 +1848,9 @@
     {
       "name": "WATER_JAGGED_DROPOFF",
       "file": "materials/water_jagged_dropoff.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1488,7 +1858,9 @@
     {
       "name": "WATER_JAGGED_DEEP",
       "file": "materials/water_jagged_deep.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1496,7 +1868,9 @@
     {
       "name": "LEAFY_JATOBA",
       "file": "materials/leafy_jatoba.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1504,7 +1878,9 @@
     {
       "name": "LEAFY_JATOBA_TILED",
       "file": "materials/leafy_jatoba_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1512,7 +1888,9 @@
     {
       "name": "LEAFY_JATOBA_DISEASED",
       "file": "materials/leafy_jatoba_diseased.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1520,7 +1898,9 @@
     {
       "name": "LEAFY_JATOBA_DISEASED_TILED",
       "file": "materials/leafy_jatoba_diseased_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1528,7 +1908,9 @@
     {
       "name": "LEAFY_CAMPHOR",
       "file": "materials/leafy_camphor.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1536,7 +1918,9 @@
     {
       "name": "LEAFY_CAMPHOR_TILED",
       "file": "materials/leafy_camphor_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1544,7 +1928,9 @@
     {
       "name": "LEAFY_CAMPHOR_DISEASED",
       "file": "materials/leafy_camphor_diseased.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1552,7 +1938,9 @@
     {
       "name": "LEAFY_CAMPHOR_DISEASED_TILED",
       "file": "materials/leafy_camphor_diseased_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1560,7 +1948,9 @@
     {
       "name": "LEAFY_IRONWOOD",
       "file": "materials/leafy_ironwood.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1568,7 +1958,9 @@
     {
       "name": "LEAFY_IRONWOOD_TILED",
       "file": "materials/leafy_ironwood_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1576,7 +1968,9 @@
     {
       "name": "LEAFY_IRONWOOD_DISEASED",
       "file": "materials/leafy_ironwood_diseased.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1584,7 +1978,9 @@
     {
       "name": "LEAFY_IRONWOOD_DISEASED_TILED",
       "file": "materials/leafy_ironwood_diseased_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1592,7 +1988,9 @@
     {
       "name": "LEAFY_ROSEWOOD",
       "file": "materials/leafy_rosewood.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1600,7 +1998,9 @@
     {
       "name": "LEAFY_ROSEWOOD_TILED",
       "file": "materials/leafy_rosewood_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1608,7 +2008,9 @@
     {
       "name": "LEAFY_ROSEWOOD_DISEASED",
       "file": "materials/leafy_rosewood_diseased.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1616,7 +2018,9 @@
     {
       "name": "LEAFY_ROSEWOOD_DISEASED_TILED",
       "file": "materials/leafy_rosewood_diseased_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1624,7 +2028,9 @@
     {
       "name": "HD_WATER_NORMAL",
       "file": "materials/hd_water_normal.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1632,7 +2038,9 @@
     {
       "name": "HD_WATER_CAUSTIC",
       "file": "materials/hd_water_caustic.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1640,7 +2048,9 @@
     {
       "name": "WATER_OUT_OF_BOUNDS",
       "file": "materials/water_out_of_bounds.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -1648,7 +2058,9 @@
     {
       "name": "LEAFYTREE_DARKWOOD",
       "file": "materials/leafytree_darkwood.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1656,7 +2068,9 @@
     {
       "name": "LEAFYTREE_DARKWOOD_TILED",
       "file": "materials/leafytree_darkwood_tiled.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1664,7 +2078,9 @@
     {
       "name": "LEAFYTREE_AUTUMN01",
       "file": "materials/leafytree_autumn01.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1672,7 +2088,9 @@
     {
       "name": "LEAFYTREE_TILED_AUTUMN01",
       "file": "materials/leafytree_tiled_autumn01.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1680,7 +2098,9 @@
     {
       "name": "LEAFYTREE_AUTUMN02",
       "file": "materials/leafytree_autumn02.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1688,7 +2108,9 @@
     {
       "name": "LEAFYTREE_TILED_AUTUMN02",
       "file": "materials/leafytree_tiled_autumn02.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -1696,7 +2118,9 @@
     {
       "name": "TFA_VOID",
       "file": "materials/tfa_void.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1704,7 +2128,9 @@
     {
       "name": "GLASS_1",
       "file": "materials/glass_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -1712,7 +2138,9 @@
     {
       "name": "WHITE",
       "file": "materials/white.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1720,7 +2148,9 @@
     {
       "name": "GRAY_400",
       "file": "materials/gray_400.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1728,7 +2158,9 @@
     {
       "name": "GRAY_300",
       "file": "materials/gray_300.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1736,7 +2168,9 @@
     {
       "name": "GRAY_250",
       "file": "materials/gray_250.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1744,7 +2178,9 @@
     {
       "name": "GRAY_200",
       "file": "materials/gray_200.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1752,7 +2188,9 @@
     {
       "name": "GRAY_175",
       "file": "materials/gray_175.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1760,7 +2198,9 @@
     {
       "name": "GRAY_150",
       "file": "materials/gray_150.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1768,7 +2208,9 @@
     {
       "name": "GRAY_125",
       "file": "materials/gray_125.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1776,7 +2218,9 @@
     {
       "name": "GRAY_115",
       "file": "materials/gray_115.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1784,7 +2228,9 @@
     {
       "name": "GRAY_110",
       "file": "materials/gray_110.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1792,7 +2238,9 @@
     {
       "name": "GRAY_90",
       "file": "materials/gray_90.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1800,7 +2248,9 @@
     {
       "name": "GRAY_85",
       "file": "materials/gray_85.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1808,7 +2258,9 @@
     {
       "name": "GRAY_80",
       "file": "materials/gray_80.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1816,7 +2268,9 @@
     {
       "name": "GRAY_75",
       "file": "materials/gray_75.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1824,7 +2278,9 @@
     {
       "name": "GRAY_70",
       "file": "materials/gray_70.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1832,7 +2288,9 @@
     {
       "name": "GRAY_65",
       "file": "materials/gray_65.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1840,7 +2298,9 @@
     {
       "name": "GRAY_60",
       "file": "materials/gray_60.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1848,7 +2308,9 @@
     {
       "name": "GRAY_55",
       "file": "materials/gray_55.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1856,7 +2318,9 @@
     {
       "name": "GRAY_50",
       "file": "materials/gray_50.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1864,7 +2328,9 @@
     {
       "name": "GRAY_45",
       "file": "materials/gray_45.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1872,7 +2338,9 @@
     {
       "name": "GRAY_35",
       "file": "materials/gray_35.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1880,7 +2348,9 @@
     {
       "name": "GRAY_25",
       "file": "materials/gray_25.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1888,7 +2358,9 @@
     {
       "name": "GRAY_05",
       "file": "materials/gray_05.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1896,7 +2368,9 @@
     {
       "name": "BLACK",
       "file": "materials/black.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1904,7 +2378,9 @@
     {
       "name": "PURE_BLACK",
       "file": "materials/pure_black.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -1912,7 +2388,9 @@
     {
       "name": "SMOOTH_SNOW_N",
       "file": "materials/smooth_snow_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1920,7 +2398,9 @@
     {
       "name": "SMOOTH_SNOW",
       "file": "materials/smooth_snow.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1928,7 +2408,9 @@
     {
       "name": "SMOOTH_SNOW_COLORED",
       "file": "materials/smooth_snow_colored.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1936,7 +2418,9 @@
     {
       "name": "SNOW_1_N",
       "file": "materials/snow_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1944,7 +2428,9 @@
     {
       "name": "SNOW_1",
       "file": "materials/snow_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1952,7 +2438,9 @@
     {
       "name": "SNOW_2_N",
       "file": "materials/snow_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1960,7 +2448,9 @@
     {
       "name": "SNOW_2",
       "file": "materials/snow_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1968,7 +2458,9 @@
     {
       "name": "SNOW_3_N",
       "file": "materials/snow_3_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1976,7 +2468,9 @@
     {
       "name": "SNOW_3",
       "file": "materials/snow_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1984,7 +2478,9 @@
     {
       "name": "GRASS_1",
       "file": "materials/grass_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -1992,7 +2488,9 @@
     {
       "name": "GRASS_2",
       "file": "materials/grass_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2000,7 +2498,9 @@
     {
       "name": "GRASS_3",
       "file": "materials/grass_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2008,7 +2508,9 @@
     {
       "name": "GRASS_BLADE",
       "file": "materials/grass_blade.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2016,7 +2518,9 @@
     {
       "name": "COLORED_GRASS",
       "file": "materials/colored_grass.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2024,7 +2528,9 @@
     {
       "name": "DIRT_1_N",
       "file": "materials/dirt_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2032,7 +2538,9 @@
     {
       "name": "DIRT_1",
       "file": "materials/dirt_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2040,7 +2548,9 @@
     {
       "name": "DIRT_2_N",
       "file": "materials/dirt_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2048,7 +2558,9 @@
     {
       "name": "DIRT_2",
       "file": "materials/dirt_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2056,7 +2568,9 @@
     {
       "name": "GRAVEL_N",
       "file": "materials/gravel_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2064,7 +2578,9 @@
     {
       "name": "GRAVEL",
       "file": "materials/gravel.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2072,7 +2588,9 @@
     {
       "name": "SAND_1_N",
       "file": "materials/sand_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2080,7 +2598,9 @@
     {
       "name": "SAND_1",
       "file": "materials/sand_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2088,7 +2608,9 @@
     {
       "name": "SAND_2_N",
       "file": "materials/sand_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2096,7 +2618,9 @@
     {
       "name": "SAND_2",
       "file": "materials/sand_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2104,7 +2628,9 @@
     {
       "name": "SAND_3_N",
       "file": "materials/sand_3_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2112,7 +2638,9 @@
     {
       "name": "SAND_3",
       "file": "materials/sand_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2120,7 +2648,9 @@
     {
       "name": "SAND_4",
       "file": "materials/sand_4.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2128,7 +2658,9 @@
     {
       "name": "SAND_5",
       "file": "materials/sand_5.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2136,7 +2668,9 @@
     {
       "name": "GRUNGE_1_N",
       "file": "materials/grunge_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -2144,7 +2678,9 @@
     {
       "name": "GRUNGE_1",
       "file": "materials/grunge_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -2152,7 +2688,9 @@
     {
       "name": "GRUNGE_2_N",
       "file": "materials/grunge_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -2160,7 +2698,9 @@
     {
       "name": "GRUNGE_2",
       "file": "materials/grunge_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -2168,7 +2708,9 @@
     {
       "name": "GRUNGE_3_N",
       "file": "materials/grunge_3_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -2176,7 +2718,9 @@
     {
       "name": "GRUNGE_3",
       "file": "materials/grunge_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -2184,7 +2728,9 @@
     {
       "name": "ROCK_1_N",
       "file": "materials/rock_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2192,7 +2738,9 @@
     {
       "name": "ROCK_1",
       "file": "materials/rock_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2200,7 +2748,9 @@
     {
       "name": "ROCK_2_N",
       "file": "materials/rock_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2208,7 +2758,9 @@
     {
       "name": "ROCK_2",
       "file": "materials/rock_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2216,7 +2768,9 @@
     {
       "name": "ROCK_3_D",
       "file": "materials/rock_3_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2224,7 +2778,9 @@
     {
       "name": "ROCK_3_N",
       "file": "materials/rock_3_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2232,7 +2788,9 @@
     {
       "name": "ROCK_3",
       "file": "materials/rock_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2240,7 +2798,9 @@
     {
       "name": "ROCK_4_D",
       "file": "materials/rock_4_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2248,7 +2808,9 @@
     {
       "name": "ROCK_4_N",
       "file": "materials/rock_4_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2256,7 +2818,9 @@
     {
       "name": "ROCK_4",
       "file": "materials/rock_4.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2264,7 +2828,9 @@
     {
       "name": "ROCK_5_D",
       "file": "materials/rock_5_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2272,7 +2838,9 @@
     {
       "name": "ROCK_5_N",
       "file": "materials/rock_5_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2280,7 +2848,9 @@
     {
       "name": "ROCK_5",
       "file": "materials/rock_5.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2288,7 +2858,9 @@
     {
       "name": "ROCK_6_N",
       "file": "materials/rock_6_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2296,7 +2868,9 @@
     {
       "name": "ROCK_6",
       "file": "materials/rock_6.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2304,7 +2878,9 @@
     {
       "name": "ROCK_7",
       "file": "materials/rock_7.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2312,7 +2888,9 @@
     {
       "name": "ROPE",
       "file": "materials/rope.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2320,7 +2898,9 @@
     {
       "name": "CARPET_N",
       "file": "materials/carpet_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -2328,7 +2908,9 @@
     {
       "name": "CARPET",
       "file": "materials/carpet.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -2336,7 +2918,9 @@
     {
       "name": "BURLAP",
       "file": "materials/burlap.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -2344,7 +2928,9 @@
     {
       "name": "FUR_N",
       "file": "materials/fur_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -2352,7 +2938,9 @@
     {
       "name": "FUR",
       "file": "materials/fur.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -2360,7 +2948,9 @@
     {
       "name": "FALADOR_PATH_BRICK_N",
       "file": "materials/falador_path_brick_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2368,7 +2958,9 @@
     {
       "name": "FALADOR_PATH_BRICK_D",
       "file": "materials/falador_path_brick_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2376,7 +2968,9 @@
     {
       "name": "FALADOR_PATH_BRICK",
       "file": "materials/falador_path_brick.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2384,7 +2978,9 @@
     {
       "name": "BRICK_PATH_N",
       "file": "materials/brick_path_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2392,7 +2988,9 @@
     {
       "name": "BRICK_PATH",
       "file": "materials/brick_path.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2400,7 +2998,9 @@
     {
       "name": "JAGGED_STONE_TILE_D",
       "file": "materials/jagged_stone_tile_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2408,7 +3008,9 @@
     {
       "name": "JAGGED_STONE_TILE_N",
       "file": "materials/jagged_stone_tile_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2416,7 +3018,9 @@
     {
       "name": "JAGGED_STONE_TILE",
       "file": "materials/jagged_stone_tile.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2424,7 +3028,9 @@
     {
       "name": "TILE_SMALL_1",
       "file": "materials/tile_small_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2432,7 +3038,9 @@
     {
       "name": "TILE_SMALL_2",
       "file": "materials/tile_small_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2440,7 +3048,9 @@
     {
       "name": "TILES_2X2_1_N",
       "file": "materials/tiles_2x2_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2448,7 +3058,9 @@
     {
       "name": "TILES_2X2_1",
       "file": "materials/tiles_2x2_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2456,7 +3068,9 @@
     {
       "name": "TILES_2X2_2_N",
       "file": "materials/tiles_2x2_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2464,7 +3078,9 @@
     {
       "name": "TILES_2X2_2",
       "file": "materials/tiles_2x2_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2472,7 +3088,9 @@
     {
       "name": "MARBLE_1",
       "file": "materials/marble_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2480,7 +3098,9 @@
     {
       "name": "MARBLE_2",
       "file": "materials/marble_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2488,7 +3108,9 @@
     {
       "name": "MARBLE_3",
       "file": "materials/marble_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2496,7 +3118,9 @@
     {
       "name": "MARBLE_4_N",
       "file": "materials/marble_4_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2504,7 +3128,9 @@
     {
       "name": "MARBLE_4",
       "file": "materials/marble_4.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2512,7 +3138,9 @@
     {
       "name": "MARBLE_4_LOW_CONTRAST",
       "file": "materials/marble_4_low_contrast.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2520,7 +3148,9 @@
     {
       "name": "LASSAR_UNDERCITY_TILE_N",
       "file": "materials/lassar_undercity_tile_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2528,7 +3158,9 @@
     {
       "name": "LASSAR_UNDERCITY_TILE_D",
       "file": "materials/lassar_undercity_tile_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2536,7 +3168,9 @@
     {
       "name": "CAM_TORUM_TILE_AO",
       "file": "materials/cam_torum_tile_ao.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2544,7 +3178,9 @@
     {
       "name": "HD_LAVA_1",
       "file": "materials/hd_lava_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -2552,7 +3188,9 @@
     {
       "name": "HD_LAVA_2",
       "file": "materials/hd_lava_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -2560,7 +3198,9 @@
     {
       "name": "HD_MAGMA_1",
       "file": "materials/hd_magma_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -2568,7 +3208,9 @@
     {
       "name": "HD_MAGMA_2",
       "file": "materials/hd_magma_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -2576,7 +3218,9 @@
     {
       "name": "BARK_N",
       "file": "materials/bark_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2584,7 +3228,9 @@
     {
       "name": "BARK",
       "file": "materials/bark.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2592,7 +3238,9 @@
     {
       "name": "BARK_STONEPINE_N",
       "file": "materials/bark_stonepine_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2600,7 +3248,9 @@
     {
       "name": "BARK_STONEPINE",
       "file": "materials/bark_stonepine.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2608,7 +3258,9 @@
     {
       "name": "BARK_STONEPINE_2",
       "file": "materials/bark_stonepine_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2616,7 +3268,9 @@
     {
       "name": "LEAF_VEINS_N",
       "file": "materials/leaf_veins_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2624,7 +3278,9 @@
     {
       "name": "LEAF_VEINS",
       "file": "materials/leaf_veins.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2632,7 +3288,9 @@
     {
       "name": "LEAVES_1_N",
       "file": "materials/leaves_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2640,7 +3298,9 @@
     {
       "name": "LEAVES_1",
       "file": "materials/leaves_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2648,7 +3308,9 @@
     {
       "name": "WOOD_GRAIN",
       "file": "materials/wood_grain.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2656,7 +3318,9 @@
     {
       "name": "WOOD_GRAIN_2_N",
       "file": "materials/wood_grain_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2664,7 +3328,9 @@
     {
       "name": "WOOD_GRAIN_2",
       "file": "materials/wood_grain_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2672,7 +3338,9 @@
     {
       "name": "WOOD_GRAIN_3_D",
       "file": "materials/wood_grain_3_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2680,7 +3348,9 @@
     {
       "name": "WOOD_GRAIN_3_N",
       "file": "materials/wood_grain_3_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2688,7 +3358,9 @@
     {
       "name": "WOOD_GRAIN_3",
       "file": "materials/wood_grain_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2696,7 +3368,9 @@
     {
       "name": "HD_INFERNAL_CAPE",
       "file": "materials/hd_infernal_cape.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -2704,7 +3378,9 @@
     {
       "name": "LEGACY_INFERNAL_CAPE",
       "file": "materials/legacy_infernal_cape.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -2712,7 +3388,9 @@
     {
       "name": "HD_BRICK_N",
       "file": "materials/hd_brick_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2720,7 +3398,9 @@
     {
       "name": "HD_BRICK_D",
       "file": "materials/hd_brick_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2728,7 +3408,9 @@
     {
       "name": "HD_BRICK",
       "file": "materials/hd_brick.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2736,7 +3418,9 @@
     {
       "name": "HD_ROOF_SHINGLES_N",
       "file": "materials/hd_roof_shingles_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2744,7 +3428,9 @@
     {
       "name": "HD_ROOF_SHINGLES_D",
       "file": "materials/hd_roof_shingles_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2752,7 +3438,9 @@
     {
       "name": "HD_ROOF_SHINGLES_RED",
       "file": "materials/hd_roof_shingles_red.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2760,7 +3448,9 @@
     {
       "name": "HD_BRICK_BROWN",
       "file": "materials/hd_brick_brown.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2768,7 +3458,9 @@
     {
       "name": "HD_LAVA_3",
       "file": "materials/hd_lava_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -2776,7 +3468,9 @@
     {
       "name": "HD_ROOF_SHINGLES_GRAY",
       "file": "materials/hd_roof_shingles_gray.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2784,7 +3478,9 @@
     {
       "name": "HD_SIMPLE_GRAIN_WOOD_D",
       "file": "materials/hd_simple_grain_wood_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2792,7 +3488,9 @@
     {
       "name": "HD_SIMPLE_GRAIN_WOOD_N",
       "file": "materials/hd_simple_grain_wood_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2800,7 +3498,9 @@
     {
       "name": "HD_SIMPLE_GRAIN_WOOD",
       "file": "materials/hd_simple_grain_wood.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2808,7 +3508,9 @@
     {
       "name": "WORN_TILES_N",
       "file": "materials/worn_tiles_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2816,7 +3518,9 @@
     {
       "name": "WORN_TILES",
       "file": "materials/worn_tiles.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2824,7 +3528,9 @@
     {
       "name": "HD_STONE_PATTERN_N",
       "file": "materials/hd_stone_pattern_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2832,7 +3538,9 @@
     {
       "name": "HD_STONE_PATTERN_D",
       "file": "materials/hd_stone_pattern_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2840,7 +3548,9 @@
     {
       "name": "HD_STONE_PATTERN",
       "file": "materials/hd_stone_pattern.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2848,7 +3558,9 @@
     {
       "name": "STONE_N",
       "file": "materials/stone_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2856,7 +3568,9 @@
     {
       "name": "STONE",
       "file": "materials/stone.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2864,7 +3578,9 @@
     {
       "name": "SMOOTH_STONE",
       "file": "materials/smooth_stone.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2872,7 +3588,9 @@
     {
       "name": "GEM_STONE",
       "file": "materials/gem_stone.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2880,7 +3598,9 @@
     {
       "name": "WALL_STONE_N",
       "file": "materials/wall_stone_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2888,7 +3608,9 @@
     {
       "name": "WALL_STONE",
       "file": "materials/wall_stone.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2896,7 +3618,9 @@
     {
       "name": "METALLIC_1_N",
       "file": "materials/metallic_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2904,7 +3628,9 @@
     {
       "name": "METALLIC_1",
       "file": "materials/metallic_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2912,7 +3638,9 @@
     {
       "name": "METALLIC_2_N",
       "file": "materials/metallic_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2920,7 +3648,9 @@
     {
       "name": "METALLIC_2",
       "file": "materials/metallic_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2928,7 +3658,9 @@
     {
       "name": "METALLIC_NONE_GLOSS",
       "file": "materials/metallic_none_gloss.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2936,7 +3668,9 @@
     {
       "name": "WATTLE_1",
       "file": "materials/wattle_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -2944,7 +3678,9 @@
     {
       "name": "WATER_PUDDLE",
       "file": "materials/water_puddle.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "water-liquid-ice",
       "license": "Original project-generated asset"
@@ -2952,7 +3688,9 @@
     {
       "name": "HD_WOOD_PLANKS_1_N",
       "file": "materials/hd_wood_planks_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2960,7 +3698,9 @@
     {
       "name": "HD_WOOD_PLANKS_1",
       "file": "materials/hd_wood_planks_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2968,7 +3708,9 @@
     {
       "name": "HD_WOOD_PLANKS_2_N",
       "file": "materials/hd_wood_planks_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2976,7 +3718,9 @@
     {
       "name": "HD_WOOD_PLANKS_2",
       "file": "materials/hd_wood_planks_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -2984,7 +3728,9 @@
     {
       "name": "HD_CRATE_N",
       "file": "materials/hd_crate_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -2992,7 +3738,9 @@
     {
       "name": "HD_CRATE",
       "file": "materials/hd_crate.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -3000,7 +3748,9 @@
     {
       "name": "HD_ROOF_BRICK_TILE_N",
       "file": "materials/hd_roof_brick_tile_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3008,7 +3758,9 @@
     {
       "name": "HD_ROOF_BRICK_TILE",
       "file": "materials/hd_roof_brick_tile.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3016,7 +3768,9 @@
     {
       "name": "HD_CONCRETE_D",
       "file": "materials/hd_concrete_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3024,7 +3778,9 @@
     {
       "name": "HD_CONCRETE_N",
       "file": "materials/hd_concrete_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3032,7 +3788,9 @@
     {
       "name": "HD_CONCRETE",
       "file": "materials/hd_concrete.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3040,7 +3798,9 @@
     {
       "name": "HD_HAY_N",
       "file": "materials/hd_hay_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3048,7 +3808,9 @@
     {
       "name": "HD_HAY",
       "file": "materials/hd_hay.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3056,7 +3818,9 @@
     {
       "name": "HD_IRON_BARS",
       "file": "materials/hd_iron_bars.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -3064,7 +3828,9 @@
     {
       "name": "HD_SAND_BRICK_N",
       "file": "materials/hd_sand_brick_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3072,7 +3838,9 @@
     {
       "name": "HD_SAND_BRICK",
       "file": "materials/hd_sand_brick.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3080,7 +3848,9 @@
     {
       "name": "ABYSSAL_D",
       "file": "materials/abyssal_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -3088,7 +3858,9 @@
     {
       "name": "ABYSSAL_N",
       "file": "materials/abyssal_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -3096,7 +3868,9 @@
     {
       "name": "ABYSSAL",
       "file": "materials/abyssal.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -3104,7 +3878,9 @@
     {
       "name": "ABYSSAL_2_D",
       "file": "materials/abyssal_2_d.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "displacement"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -3112,7 +3888,9 @@
     {
       "name": "ABYSSAL_2_N",
       "file": "materials/abyssal_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -3120,7 +3898,9 @@
     {
       "name": "ABYSSAL_2",
       "file": "materials/abyssal_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "other-or-shared",
       "license": "Original project-generated asset"
@@ -3128,7 +3908,9 @@
     {
       "name": "GROUND_WEB_1_N",
       "file": "materials/ground_web_1_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -3136,7 +3918,9 @@
     {
       "name": "GROUND_WEB_1",
       "file": "materials/ground_web_1.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -3144,7 +3928,9 @@
     {
       "name": "GROUND_WEB_2_N",
       "file": "materials/ground_web_2_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -3152,7 +3938,9 @@
     {
       "name": "GROUND_WEB_2",
       "file": "materials/ground_web_2.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -3160,7 +3948,9 @@
     {
       "name": "GROUND_WEB_3_N",
       "file": "materials/ground_web_3_n.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "normal"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -3168,7 +3958,9 @@
     {
       "name": "GROUND_WEB_3",
       "file": "materials/ground_web_3.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "cloth-fiber",
       "license": "Original project-generated asset"
@@ -3176,7 +3968,9 @@
     {
       "name": "AUTUMN_LEAVES_YELLOW_SIDE",
       "file": "materials/autumn_leaves_yellow_side.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3184,7 +3978,9 @@
     {
       "name": "AUTUMN_LEAVES_YELLOW_TOP",
       "file": "materials/autumn_leaves_yellow_top.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3192,7 +3988,9 @@
     {
       "name": "AUTUMN_LEAVES_ORANGE_SIDE",
       "file": "materials/autumn_leaves_orange_side.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3200,7 +3998,9 @@
     {
       "name": "AUTUMN_LEAVES_ORANGE_SIDE_ALT",
       "file": "materials/autumn_leaves_orange_side_alt.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3208,7 +4008,9 @@
     {
       "name": "AUTUMN_LEAVES_ORANGE_TOP",
       "file": "materials/autumn_leaves_orange_top.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3216,7 +4018,9 @@
     {
       "name": "AUTUMN_LEAVES_RED_SIDE",
       "file": "materials/autumn_leaves_red_side.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3224,7 +4028,9 @@
     {
       "name": "AUTUMN_LEAVES_RED_TOP",
       "file": "materials/autumn_leaves_red_top.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3232,7 +4038,9 @@
     {
       "name": "AUTUMN_WILLOW_LEAVES",
       "file": "materials/autumn_willow_leaves.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3240,7 +4048,9 @@
     {
       "name": "WINTER_WILLOW_LEAVES",
       "file": "materials/winter_willow_leaves.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3248,7 +4058,9 @@
     {
       "name": "WINTER_MAPLE_LEAVES",
       "file": "materials/winter_maple_leaves.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3256,7 +4068,9 @@
     {
       "name": "WINTER_LEAVES_SIDE",
       "file": "materials/winter_leaves_side.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3264,7 +4078,9 @@
     {
       "name": "WINTER_LEAVES_SIDE_ALT",
       "file": "materials/winter_leaves_side_alt.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3272,7 +4088,9 @@
     {
       "name": "WINTER_LEAVES_TOP",
       "file": "materials/winter_leaves_top.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3280,7 +4098,9 @@
     {
       "name": "WINTER_LEAVES_DISEASED",
       "file": "materials/winter_leaves_diseased.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3288,7 +4108,9 @@
     {
       "name": "WINTER_PAINTING_LANDSCAPE",
       "file": "materials/winter_painting_landscape.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "equipment-item-material",
       "license": "Original project-generated asset"
@@ -3296,7 +4118,9 @@
     {
       "name": "WINTER_PAINTING_KING",
       "file": "materials/winter_painting_king.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -3304,7 +4128,9 @@
     {
       "name": "WINTER_PAINTING_ELF",
       "file": "materials/winter_painting_elf.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "objects-decor",
       "license": "Original project-generated asset"
@@ -3312,7 +4138,9 @@
     {
       "name": "WINTER_HD_ROOF_SHINGLES_RED",
       "file": "materials/winter_hd_roof_shingles_red.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3320,7 +4148,9 @@
     {
       "name": "WINTER_HD_ROOF_SHINGLES_GRAY",
       "file": "materials/winter_hd_roof_shingles_gray.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3328,7 +4158,9 @@
     {
       "name": "WINTER_HD_ROOF_BRICK_TILES",
       "file": "materials/winter_hd_roof_brick_tiles.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3336,7 +4168,9 @@
     {
       "name": "WINTER_HD_ROOF_SLATE",
       "file": "materials/winter_hd_roof_slate.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
@@ -3344,7 +4178,9 @@
     {
       "name": "WINTER_HD_ROOF_WOODEN_SLATE",
       "file": "materials/winter_hd_roof_wooden_slate.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "vegetation-wood-fabric",
       "license": "Original project-generated asset"
@@ -3352,7 +4188,9 @@
     {
       "name": "WINTER_JAGGED_STONE_TILE",
       "file": "materials/winter_jagged_stone_tile.png",
-      "map": "upstream_material_texture",
+      "map": [
+        "color"
+      ],
       "size": "512x512",
       "category": "terrain-geology-architecture",
       "license": "Original project-generated asset"
