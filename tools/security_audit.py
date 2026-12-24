@@ -32,6 +32,8 @@ assert WORKFLOW.is_file()
 workflow=WORKFLOW.read_text(encoding="utf-8")
 assert "pull_request:" not in workflow and "pull_request_target:" not in workflow,"Untrusted PR trigger must not run with write permissions"
 assert "branches: [world-overhaul]" in workflow
+assert "if: github.ref == 'refs/heads/world-overhaul'" in workflow, "Manual dispatch must be restricted to development branch"
+assert 'if [ "$branch" != "world-overhaul" ]' in workflow, "Publish script must refuse other branches"
 assert "permissions:\n  contents: write" in workflow
 for line in workflow.splitlines():
  if line.strip().startswith("uses:"):
