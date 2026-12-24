@@ -24,6 +24,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/world-overhaul'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -74,6 +75,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           branch="${GITHUB_REF_NAME}"
+          if [ "$branch" != "world-overhaul" ]; then
+            echo "Refusing to publish outside world-overhaul."
+            exit 1
+          fi
           pushed=false
           for attempt in 1 2 3; do
             git fetch origin "$branch"
