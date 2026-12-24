@@ -100,7 +100,7 @@ def material_palette(name: str, fam: str) -> np.ndarray:
     # from collapsing to identical-looking swatches.
     seed = int.from_bytes(hashlib.sha256(name.encode()).digest()[4:8], "little")
     rng = np.random.default_rng(seed)
-    base = material_palette(name, fam)
+    base = np.array(PALETTES[fam], dtype=np.float32)
     return np.clip(base + rng.integers(-13, 14, size=3), 24, 230).astype(np.float32)
 
 
@@ -108,7 +108,7 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
     seed = int.from_bytes(hashlib.sha256(name.encode()).digest()[:4], "little")
     rng = np.random.default_rng(seed)
     fam = family(name, category)
-    base = np.array(PALETTES[fam], dtype=np.float32)
+    base = material_palette(name, fam)
     y, x = np.mgrid[0:SIZE, 0:SIZE]
     broad = periodic_noise(rng, SIZE, .018)
     medium = periodic_noise(rng, SIZE, .075)
