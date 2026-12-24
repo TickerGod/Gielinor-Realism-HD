@@ -30,7 +30,7 @@ assert WORKFLOW.is_file()
 workflow=WORKFLOW.read_text(encoding="utf-8")
 assert "pull_request:" not in workflow and "pull_request_target:" not in workflow,"Untrusted PR trigger must not run with write permissions"
 assert "branches: [world-overhaul]" in workflow
-assert "permissions:\\n  contents: write" in workflow
+assert "permissions:\n  contents: write" in workflow
 for line in workflow.splitlines():
  if line.strip().startswith("uses:"):
   ref=line.strip().split("@",1)[-1].split()[0]
