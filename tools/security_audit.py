@@ -37,6 +37,11 @@ assert "permissions:" in workflow and "contents: write" in workflow, "Workflow m
 assert "persist-credentials: false" in workflow, "Checkout must not retain the write token in git config"
 assert "requirements-security.txt" in workflow, "Security scanner requirements must be tracked by CI"
 assert "pip-audit" in workflow, "CI must scan installed dependencies for known vulnerabilities"
+ignored_vulns = re.findall(r"--ignore-vuln\\s+([A-Z0-9-]+)", workflow)
+assert ignored_vulns == ["CVE-2026-137940"], f"Unexpected vulnerability exceptions: {ignored_vulns}"
+scan_step = workflow.split("run: pip-audit", 1)[0].splitlines()[-4:]
+scan_context = "\\n".join(scan_step)
+assert "ImageMath" in scan_context and "no published PyPI fix" in scan_context, "Ignored advisory needs a nearby, explicit risk rationale"
 assert workflow.count("GITHUB_TOKEN:") == 1, "Write token should be scoped to the publish step only"
 assert "trap 'git remote set-url origin" in workflow, "Temporary credential must be removed from git config on exit"
 for line in workflow.splitlines():
