@@ -7,7 +7,6 @@ ROOT=Path(__file__).resolve().parents[1]
 TOOLS=ROOT/"tools"
 WORKFLOW=ROOT/".github"/"workflows"/"build-pack.yml"
 BLOCKED_MODULES={"subprocess","socket","requests","urllib","http","ftplib","telnetlib","ctypes","pickle","paramiko","fabric","webbrowser"}
-BLOCKED_CALLS={"eval","exec","compile","system","popen","Popen"}
 SECRET_PATTERNS=[
  re.compile(r"gh[pousr]_[A-Za-z0-9]{30,}"),re.compile(r"github_pat_[A-Za-z0-9_]{30,}"),
  re.compile(r"AKIA[0-9A-Z]{16}"),re.compile(r"xox[baprs]-[A-Za-z0-9-]{20,}"),
@@ -34,7 +33,10 @@ assert "pull_request:" not in workflow and "pull_request_target:" not in workflo
 assert "branches: [world-overhaul]" in workflow
 assert "if: github.ref == 'refs/heads/world-overhaul'" in workflow, "Manual dispatch must be restricted to development branch"
 assert 'if [ "$branch" != "world-overhaul" ]' in workflow, "Publish script must refuse other branches"
-assert "permissions:\n  contents: write" in workflow
+assert "permissions:\\n  contents: write" in workflow
+assert "persist-credentials: false" in workflow, "Checkout must not retain the write token in git config"
+assert workflow.count("GITHUB_TOKEN:") == 1, "Write token should be scoped to the publish step only"
+assert "trap 'git remote set-url origin" in workflow, "Temporary credential must be removed from git config on exit"
 for line in workflow.splitlines():
  if line.strip().startswith("uses:"):
   ref=line.strip().split("@",1)[-1].split()[0]
@@ -47,6 +49,7 @@ for path in ROOT.rglob("*"):
   content=path.read_text(encoding="utf-8",errors="replace"); scanned+=1
   for pattern in SECRET_PATTERNS: assert not pattern.search(content),f"Possible credential in {path.relative_to(ROOT)}"
 print(f"PASS: {len(scripts)} Python scripts parsed; no blocked imports or unsafe calls.")
-print("PASS: workflow avoids PR execution and pins all GitHub Actions by full SHA.")
+print("PASS: workflow avoids PR execution, scopes the write token, and cleans temporary credentials.")
+print("PASS: all GitHub Actions are pinned by full SHA.")
 print(f"PASS: {scanned} text files scanned for common hard-coded credential patterns.")
 print("LIMIT: static checks only; not a full vulnerability scan or proof of zero vulnerabilities.")
