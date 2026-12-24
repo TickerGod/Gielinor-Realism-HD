@@ -3,7 +3,7 @@
   "generator": "tools/generate_textures.py + tools/generate_world_materials.py",
   "texture_size": "512x512",
   "color_space": "sRGB",
-  "method": "Original deterministic tileable procedural textures. The 86 original alpha maps are preserved; remaining upstream material-owner maps are generated or refreshed from the checked-in 117 HD inventory.",
+  "method": "Original deterministic tileable procedural textures. The 84 protected root-owner alpha maps are preserved; remaining upstream material-owner maps are generated or refreshed from the checked-in 117 HD inventory.",
   "materials": [
     {
       "name": "UNLIT_125",
