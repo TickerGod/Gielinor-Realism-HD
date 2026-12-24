@@ -13,12 +13,12 @@ For this pack, use **only** `rlhd.texture-path`. Keep 117 HD's bundled material 
 ## Setup when a private test archive is provided
 
 1. Close RuneLite.
-2. Extract the test archive to a simple folder such as `C:\\Gielinor-Realism-HD`.
+2. Extract the test archive to a simple folder such as `C:\Gielinor-Realism-HD`.
 3. Confirm the extracted folder contains a `materials` folder with the pack's PNG files.
 4. Open the Windows Start menu and launch **RuneLite (configure)**.
 5. Find **JVM arguments**. Add this as one separate line (adjust the path only if you extracted elsewhere):
 
-   `-Drlhd.texture-path=C:\\Gielinor-Realism-HD\\materials`
+   `-Drlhd.texture-path=C:\Gielinor-Realism-HD\materials`
 
 6. Save the launcher configuration and start RuneLite normally.
 7. Confirm 117 HD is enabled. If the client logs show missing material files or fails to start, close RuneLite and remove the JVM argument to return to the normal setup.
