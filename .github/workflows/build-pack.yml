@@ -98,6 +98,20 @@ jobs:
             git fetch origin "$branch"
             git reset --hard "origin/$branch"
             cp /tmp/gielinor-generated/* materials/
+            # The alpha generator has two helper names that are not 117 HD root texture owners.
+            # Keep the distributable folder exactly aligned with the manifest after restoring branch files.
+            python - <<'PY'
+            import json
+            from pathlib import Path
+            root = Path("materials")
+            allowed = {Path(entry["file"]).name for entry in json.loads((root / "manifest.json").read_text())["materials"]}
+            extras = [path for path in root.glob("*.png") if path.name not in allowed]
+            for path in extras:
+                path.unlink()
+            remaining = {path.name for path in root.glob("*.png")}
+            assert remaining == allowed, f"Pack PNG/manifest mismatch: extra={sorted(remaining-allowed)}, missing={sorted(allowed-remaining)}"
+            print(f"PASS: removed {len(extras)} non-owner helper PNGs from the distributable pack.")
+            PY
             git add -A materials/
             if git diff --cached --quiet; then
               echo "Generated assets already match $branch."
