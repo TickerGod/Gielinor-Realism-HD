@@ -44,6 +44,7 @@ scan_context = "\n".join(scan_step)
 assert "ImageMath" in scan_context and "no published PyPI fix" in scan_context, "Ignored advisory needs a nearby, explicit risk rationale"
 assert workflow.count("GITHUB_TOKEN:") == 1, "Write token should be scoped to the publish step only"
 assert "trap 'git remote set-url origin" in workflow, "Temporary credential must be removed from git config on exit"
+assert "Pack PNG/manifest mismatch" in workflow and "non-owner helper PNGs" in workflow, "Distributable PNGs must be pruned to the manifest"
 for line in workflow.splitlines():
  if line.strip().startswith("uses:"):
   ref=line.strip().split("@",1)[-1].split()[0]
