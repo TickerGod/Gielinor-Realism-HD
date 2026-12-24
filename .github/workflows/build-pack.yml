@@ -6,6 +6,7 @@ on:
     paths:
       - "tools/generate_textures.py"
       - "tools/generate_world_materials.py"
+      - "tools/validate_material_quality.py"
       - "materials/117hd-material-inventory.json"
       - ".github/workflows/build-pack.yml"
       - "pack.properties"
@@ -56,6 +57,8 @@ jobs:
                   assert im.mode in ("RGB","L"), (filename,im.mode)
           print("PASS: all 419 upstream texture owners have one 512x512 PNG.")
           PY
+      - name: Run material quality checks and create preview sheet
+        run: python tools/validate_material_quality.py
       - name: Publish generated textures to this development branch
         run: |
           mkdir -p /tmp/gielinor-generated
@@ -93,5 +96,6 @@ jobs:
             licenses.txt
             materials/*.png
             materials/manifest.json
+            qa/material-contact-sheet.jpg
           if-no-files-found: error
           retention-days: 30
