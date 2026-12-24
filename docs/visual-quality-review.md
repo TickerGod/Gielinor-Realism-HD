@@ -25,7 +25,7 @@ Preview: `qa/material-contact-sheet.jpg` (419 material-owner textures).
 3. Improve masonry with varied stone block sizes, mortar depth, chipped edges, and separate sandstone, granite, slate, marble, and brick treatments.
 4. Improve foliage with layered leaf clusters and species-specific variation while avoiding obvious repeating bands.
 5. Improve metal, fabric, rope, sand, and water maps with physically plausible detail appropriate to their map roles.
-6. Keep every pattern deterministic and tileable, preserve the 86 protected alpha maps, and rerun all format, role, integrity, seam, and security checks after changes.
+6. Keep every pattern deterministic and tileable, preserve the 84 protected root-owner alpha maps, and rerun all format, role, integrity, seam, and security checks after changes.
 7. Require in-game visual review by the user before describing the pack as visually complete.
 
 ## Release gate
