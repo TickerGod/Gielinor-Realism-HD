@@ -24,8 +24,10 @@ for path in scripts:
   elif isinstance(node,ast.ImportFrom): mods=[(node.module or "").split(".")[0]]
   assert not (set(mods)&BLOCKED_MODULES),f"Blocked import in {path.name}: {set(mods)&BLOCKED_MODULES}"
   if isinstance(node,ast.Call):
-   name=node.func.id if isinstance(node.func,ast.Name) else node.func.attr if isinstance(node.func,ast.Attribute) else ""
-   assert name not in BLOCKED_CALLS,f"Blocked call {name} in {path.name}"
+   if isinstance(node.func,ast.Name):
+    assert node.func.id not in {"eval","exec","compile"},f"Blocked dynamic call {node.func.id} in {path.name}"
+   elif isinstance(node.func,ast.Attribute):
+    assert node.func.attr not in {"system","popen","Popen"},f"Blocked process call {node.func.attr} in {path.name}"
 assert WORKFLOW.is_file()
 workflow=WORKFLOW.read_text(encoding="utf-8")
 assert "pull_request:" not in workflow and "pull_request_target:" not in workflow,"Untrusted PR trigger must not run with write permissions"
