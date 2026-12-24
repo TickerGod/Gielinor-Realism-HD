@@ -122,17 +122,19 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
         # Layered, warped leaf masses use independent periodic fields rather than
         # a dominant pair of sine bands. The low-frequency mask gives clustered
         # canopy depth; finer veins and edge flecks add scale without hard tiling.
-        cluster_field = .62*broad + .31*medium + .07*fine
-        cluster_warp = .22*np.sin(2*np.pi*(x*5+y*3)/SIZE + medium*2.0)
-        leaf_mass = np.clip((cluster_field + cluster_warp - .10)*1.45, 0, 1)
-        leaf_shadow = np.clip((-.48-cluster_field + .10*medium)*1.5, 0, 1)
-        vein_phase = 2*np.pi*(x*27-y*19)/SIZE + broad*3.4 + medium*1.8
-        veins = np.maximum(0, np.sin(vein_phase)-.90)
-        edge_speckle = np.maximum(0, fine-.95)
-        rgb += leaf_mass[...,None]*np.array([5.0,8.0,2.6])
-        rgb -= leaf_shadow[...,None]*np.array([4.0,5.5,2.2])
-        rgb -= veins[...,None]*np.array([4.0,4.8,2.2])
-        rgb += edge_speckle[...,None]*np.array([2.0,3.5,1.0])
+        cluster_field = .36*broad + .43*medium + .21*fine
+        cluster_warp = .14*np.sin(2*np.pi*(x*5+y*3)/SIZE + medium*1.4)
+        leaf_mass = np.clip((cluster_field + cluster_warp - .04)*1.30, 0, 1)
+        leaf_shadow = np.clip((-.58-cluster_field + .12*medium)*1.25, 0, 1)
+        # Fine, broken vein traces and edge flecks keep the canopy from reading
+        # as a smooth cloud of green noise at normal game-camera distance.
+        vein_phase = 2*np.pi*(x*27-y*19)/SIZE + broad*2.1 + medium*1.2
+        veins = np.maximum(0, np.sin(vein_phase)-.94)
+        edge_speckle = np.maximum(0, fine-.72)
+        rgb += leaf_mass[...,None]*np.array([4.0,6.5,2.0])
+        rgb -= leaf_shadow[...,None]*np.array([3.5,4.5,1.8])
+        rgb -= veins[...,None]*np.array([3.0,3.8,1.8])
+        rgb += edge_speckle[...,None]*np.array([1.5,2.6,.8])
         if any(k in n for k in ("autumn", "maple")):
             rgb += leaf_mass[...,None]*np.array([2.8,-.8,-1.2])
         elif any(k in n for k in ("winter", "frost")):
@@ -143,25 +145,30 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
         is_bark = "bark" in n or "log" in n or "tree_rings" in n
         # Longitudinal grain is strongly directional for timber; bark gets
         # irregular fissures and raised ridges rather than polished wood grain.
-        warp = broad*2.2 + medium*.45
-        # Vary the grain frequency deterministically between wood species while
-        # keeping every frequency an integer divisor of the texture width.
+        # Keep trunk grain directional and understated: strong two-dimensional
+        # warping creates a synthetic marbled/water-ripple appearance.
+        warp = broad*.62 + medium*.18
+        # Vary grain frequency deterministically by species while keeping the
+        # texture periodic and the fibers predominantly longitudinal.
         frequency = (20 + (seed % 5)) if is_bark else (8 + (seed % 5))
-        cross_warp = .16*np.sin(2*np.pi*y*3/SIZE + broad*1.6)
+        cross_warp = .065*np.sin(2*np.pi*y*3/SIZE + broad*.7)
         grain_phase = 2*np.pi*x*frequency/SIZE + warp + cross_warp
-        lines = (8.5 if is_bark else 7.0)*np.sin(grain_phase)
-        fine_grain = np.sin(2*np.pi*x*(frequency*2)/SIZE + medium*1.7 + broad)
-        rgb += lines[...,None]*np.array([1.1,.82,.55])
-        rgb += fine_grain[...,None]*np.array([.8,.58,.36])
+        lines = (4.8 if is_bark else 4.0)*np.sin(grain_phase)
+        fine_grain = np.sin(2*np.pi*x*(frequency*2)/SIZE + medium*.75 + broad*.35)
+        rgb += lines[...,None]*np.array([.95,.72,.48])
+        rgb += fine_grain[...,None]*np.array([.45,.34,.22])
+        # Broad low-contrast fibers break up mechanically even stripes.
+        fiber = .9*broad + .35*medium
+        rgb += fiber[...,None]*np.array([1.4,1.05,.72])
         if is_bark:
             # Irregular fissures are warped along the trunk and modulated by
             # the material noise, avoiding evenly spaced engraved stripes.
-            fissure_phase = 2*np.pi*x*37/SIZE + warp*2.1 + .35*medium + cross_warp*2
-            fissures = np.clip((np.sin(fissure_phase)-.72)*3.0,0,1)
-            fissures *= np.clip(.58 + .24*broad + .18*fine,0,1)
-            rgb -= fissures[...,None]*np.array([27,21,15])
-            ridges = np.maximum(0, np.sin(grain_phase*.78 + medium)-.48)
-            rgb += ridges[...,None]*np.array([4.5,3.6,2.0])
+            fissure_phase = 2*np.pi*x*31/SIZE + warp*1.35 + .22*medium + cross_warp
+            fissures = np.clip((np.sin(fissure_phase)-.79)*2.5,0,1)
+            fissures *= np.clip(.52 + .22*broad + .16*fine,0,1)
+            rgb -= fissures[...,None]*np.array([23,18,13])
+            ridges = np.maximum(0, np.sin(grain_phase*.62 + medium*.5)-.58)
+            rgb += ridges[...,None]*np.array([3.2,2.6,1.5])
         else:
             # Wrapped knot rings stay seamless at every texture edge.
             knot_mask = np.zeros((SIZE,SIZE),dtype=np.float32)
