@@ -35,6 +35,8 @@ assert "if: github.ref == 'refs/heads/world-overhaul'" in workflow, "Manual disp
 assert 'if [ "$branch" != "world-overhaul" ]' in workflow, "Publish script must refuse other branches"
 assert "permissions:" in workflow and "contents: write" in workflow, "Workflow must declare explicit write permissions"
 assert "persist-credentials: false" in workflow, "Checkout must not retain the write token in git config"
+assert "requirements-security.txt" in workflow, "Security scanner requirements must be tracked by CI"
+assert "pip-audit" in workflow, "CI must scan installed dependencies for known vulnerabilities"
 assert workflow.count("GITHUB_TOKEN:") == 1, "Write token should be scoped to the publish step only"
 assert "trap 'git remote set-url origin" in workflow, "Temporary credential must be removed from git config on exit"
 for line in workflow.splitlines():
@@ -51,5 +53,6 @@ for path in ROOT.rglob("*"):
 print(f"PASS: {len(scripts)} Python scripts parsed; no blocked imports or unsafe calls.")
 print("PASS: workflow avoids PR execution, scopes the write token, and cleans temporary credentials.")
 print("PASS: all GitHub Actions are pinned by full SHA.")
+print("PASS: CI includes a pinned pip-audit known-vulnerability scan.")
 print(f"PASS: {scanned} text files scanned for common hard-coded credential patterns.")
 print("LIMIT: static checks only; not a full vulnerability scan or proof of zero vulnerabilities.")
