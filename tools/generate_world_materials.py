@@ -212,7 +212,28 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
             seam = np.minimum(np.mod(x,128),128-np.mod(x,128))
             rgb -= (1-np.clip((seam-2)/6,0,1))[...,None]*np.array([18,14,10])
     elif fam in ("stone","brick"):
-        if fam == "brick" or any(k in n for k in ("tile","roof","brick")):
+        if any(k in n for k in ("slate","shingle")):
+            # Overlapping roof slates: staggered courses, softened lower lips,
+            # dark overlap shadows and small edge chips. The course dimensions
+            # divide the 512px canvas so the pattern wraps without a hard seam.
+            course_y = y + 1.8*broad + .7*medium
+            row = np.floor(course_y/64)
+            local_y = np.mod(course_y,64)
+            stagger = np.mod(row,2)*64
+            course_x = x + stagger + 1.6*medium
+            local_x = np.mod(course_x,128)
+            edge_x = np.minimum(local_x,128-local_x)
+            lower_lip = np.clip((local_y-54.0)/5.0,0,1)
+            side_edge = np.clip((3.0-edge_x)/2.5,0,1)
+            top_edge = np.clip((4.0-local_y)/3.0,0,1)
+            slate_shadow = np.maximum(lower_lip,side_edge*.55)
+            slate_face = np.clip(1.0-slate_shadow,0,1)
+            chips = np.clip((np.sin(2*np.pi*(x*7+y*3)/SIZE + fine)-.985)*18,0,1)
+            rgb -= slate_shadow[...,None]*np.array([19.0,18.0,16.0])
+            rgb += top_edge[...,None]*np.array([5.0,5.2,5.0])
+            rgb -= chips[...,None]*slate_face[...,None]*np.array([8.0,7.0,6.0])
+            rgb += (2.0*broad + 1.1*medium)[...,None]*np.array([.9,.94,1.0])
+        elif fam == "brick" or any(k in n for k in ("tile","roof","brick")):
             # Staggered masonry courses with gently irregular mortar joints.
             # All coordinate fields repeat at the texture boundary.
             course_y = y + 2.4*broad + 0.8*medium
@@ -335,7 +356,20 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
                 grain_phase = 2*np.pi*x*frequency/SIZE + warp + .065*np.sin(2*np.pi*y*3/SIZE + broad*.7)
                 h += .045*np.sin(grain_phase) + .018*np.sin(2*np.pi*x*(frequency*2)/SIZE + medium*.75 + broad*.35)
         elif fam in ("stone", "brick"):
-            if fam == "brick" or any(k in n for k in ("tile","roof","brick")):
+            if any(k in n for k in ("slate","shingle")):
+                course_y = y + 1.8*broad + .7*medium
+                row = np.floor(course_y/64)
+                local_y = np.mod(course_y,64)
+                stagger = np.mod(row,2)*64
+                course_x = x + stagger + 1.6*medium
+                local_x = np.mod(course_x,128)
+                edge_x = np.minimum(local_x,128-local_x)
+                lower_lip = np.clip((local_y-54.0)/5.0,0,1)
+                side_edge = np.clip((3.0-edge_x)/2.5,0,1)
+                top_edge = np.clip((4.0-local_y)/3.0,0,1)
+                overlap = np.maximum(lower_lip,side_edge*.55)
+                h += .085*(1.0-overlap) - .11*overlap + .035*top_edge
+            elif fam == "brick" or any(k in n for k in ("tile","roof","brick")):
                 course_y = y + 2.4*broad + .8*medium
                 row = np.floor(course_y/64)
                 local_y = np.mod(course_y,64)
