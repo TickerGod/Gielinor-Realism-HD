@@ -293,7 +293,50 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
 
     # Map role comes from reverse references in the upstream material inventory.
     if role == "normal":
+        # Derive relief from the same named surface features used by the color
+        # map. This keeps lighting response attached to visible seams, plates,
+        # grain and mineral fractures instead of unrelated generic noise.
         h = .55*broad + .35*medium + .10*fine
+        if fam == "barkwood":
+            is_bark = "bark" in n or "log" in n or "tree_rings" in n
+            warp = broad*.62 + medium*.18
+            if is_bark:
+                frequency = 20 + (seed % 5)
+                cross_warp = .065*np.sin(2*np.pi*y*3/SIZE + broad*.7)
+                grain_phase = 2*np.pi*x*frequency/SIZE + warp + cross_warp
+                fissure_phase = 2*np.pi*x*31/SIZE + warp*1.35 + .22*medium + cross_warp
+                fissures = np.clip((np.sin(fissure_phase)-.79)*2.5,0,1)
+                fissures *= np.clip(.52 + .22*broad + .16*fine,0,1)
+                ridges = np.maximum(0,np.sin(grain_phase*.62 + medium*.5)-.58)
+                h += .055*ridges - .12*fissures
+                if "stonepine" in n:
+                    plate_phase = 2*np.pi*x*8/SIZE + .62*np.sin(2*np.pi*y*3/SIZE + medium*1.05) + .28*broad
+                    plate_wave = np.sin(plate_phase)
+                    plate_fissures = np.clip((.17-np.abs(plate_wave))*4.2,0,1)
+                    plate_fissures *= np.clip(.58 + .22*medium + .12*fine,0,1)
+                    plate_lift = np.maximum(0,np.sin(plate_phase + .72 + .18*fine)-.70)
+                    h += .075*plate_lift - .16*plate_fissures
+            else:
+                frequency = 8 + (seed % 5)
+                grain_phase = 2*np.pi*x*frequency/SIZE + warp + .065*np.sin(2*np.pi*y*3/SIZE + broad*.7)
+                h += .045*np.sin(grain_phase) + .018*np.sin(2*np.pi*x*(frequency*2)/SIZE + medium*.75 + broad*.35)
+        elif fam in ("stone", "brick"):
+            if fam == "brick" or any(k in n for k in ("tile","roof","brick")):
+                course_y = y + 2.4*broad + .8*medium
+                row = np.floor(course_y/64)
+                local_y = np.mod(course_y,64)
+                stagger = np.mod(row,2)*64
+                course_x = x + stagger + 2.0*medium
+                local_x = np.mod(course_x,128)
+                joint_y = np.minimum(local_y,64-local_y)
+                joint_x = np.minimum(local_x,128-local_x)
+                joints = np.maximum(np.clip((4.0-joint_y)/3.0,0,1),np.clip((4.0-joint_x)/3.0,0,1))
+                h += .10*(1.0-joints) - .12*joints
+            else:
+                strata = np.sin(2*np.pi*(y*3.0 + 3.0*broad + .7*medium)/SIZE)
+                fissure = np.maximum(0,np.abs(np.sin(2*np.pi*(x*2.0+y*1.3)/SIZE + medium*1.4))-.965)
+                pits = np.maximum(0,fine-1.45)
+                h += .045*strata - .10*fissure - .025*pits
         dx = (np.roll(h,-1,1)-np.roll(h,1,1))*.5*2.2
         dy = (np.roll(h,-1,0)-np.roll(h,1,0))*.5*-2.2
         dz = np.ones_like(dx)
