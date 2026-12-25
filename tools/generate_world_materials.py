@@ -178,12 +178,26 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
                 plate_fissures = np.clip((.17-np.abs(plate_wave))*4.2,0,1)
                 plate_fissures *= np.clip(.58 + .22*medium + .12*fine,0,1)
                 plate_lift = np.maximum(0,np.sin(plate_phase + .72 + .18*fine)-.70)
-                rgb -= plate_fissures[...,None]*np.array([18.0,14.0,10.0])
-                rgb += plate_lift[...,None]*np.array([4.0,3.0,1.8])
+                # Give the broad plates a readable color silhouette as well
+                # as normal-map relief. Keep the value shift restrained so the
+                # bark remains natural at game-camera distance.
+                rgb -= plate_fissures[...,None]*np.array([23.0,18.0,13.0])
+                rgb += plate_lift[...,None]*np.array([5.2,4.0,2.4])
+                # Broken transverse checks split long plates into irregular
+                # scales. Integer spatial frequencies and periodic noise keep
+                # the pattern seamless at all four texture edges.
+                cross_phase = 2*np.pi*y*12/SIZE + .48*np.sin(2*np.pi*x*5/SIZE + broad*1.1) + .24*medium
+                cross_checks = np.clip((np.sin(cross_phase)-.91)*7.0,0,1)
+                cross_checks *= np.clip(.30 + .45*(1.0-np.abs(plate_wave)) + .12*fine,0,1)
+                rgb -= cross_checks[...,None]*np.array([5.0,4.0,3.0])
+                # Subtle warm/cool variation across plate faces prevents a
+                # flat striped look while preserving the species' bark palette.
+                plate_mottle = .65*broad + .30*medium + .12*fine
+                rgb += (plate_mottle*np.clip(1.0-plate_fissures,0,1))[...,None]*np.array([2.2,1.7,1.1])
                 # Fine vertical fibers sit inside each plate, not across the
                 # dark seams, to preserve a readable bark scale at game distance.
                 plate_fiber = np.sin(2*np.pi*x*43/SIZE + medium*.55 + .18*broad)
-                rgb += (plate_fiber*np.clip(1.0-plate_fissures,0,1))[...,None]*np.array([1.0,.72,.42])
+                rgb += (plate_fiber*np.clip(1.0-plate_fissures,0,1))[...,None]*np.array([1.15,.82,.48])
         else:
             # Wrapped knot rings stay seamless at every texture edge.
             knot_mask = np.zeros((SIZE,SIZE),dtype=np.float32)
