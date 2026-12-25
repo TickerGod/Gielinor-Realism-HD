@@ -1,0 +1,77 @@
+name: Scheduled Gielinor Realism HD audit
+
+on:
+  schedule:
+    - cron: "17 8 * * 1" # Mondays at 08:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gielinor-realism-hd-scheduled-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: world-overhaul
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+      - name: Install pinned image dependencies
+        run: python -m pip install --disable-pip-version-check -r requirements.txt
+      - name: Install pinned vulnerability scanner
+        run: python -m pip install --disable-pip-version-check -r requirements-security.txt
+      - name: Verify Python dependency consistency
+        run: python -m pip check
+      - name: Scan installed Python dependencies for known vulnerabilities
+        # Pillow has no published PyPI fix yet; the affected ImageMath path is never used.
+        run: pip-audit --ignore-vuln CVE-2026-137940
+      - name: Run static security audit
+        run: python tools/security_audit.py
+      - name: Generate protected alpha textures
+        run: python tools/generate_textures.py
+      - name: Regenerate non-alpha material textures
+        run: python tools/generate_world_materials.py --refresh-generated
+      - name: Validate complete 117 HD texture inventory
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          root = Path("materials")
+          inventory = json.loads((root / "117hd-material-inventory.json").read_text())
+          manifest = json.loads((root / "manifest.json").read_text())
+          expected = {entry["filename"] for entry in inventory["materials"]}
+          files = {p.name for p in root.glob("*.png")}
+          assert len(expected) == 419, f"Unexpected inventory count: {len(expected)}"
+          assert files == expected, f"Missing: {sorted(expected-files)}; extra: {sorted(files-expected)}"
+          assert len(manifest["materials"]) == 419, "Manifest must contain every root texture owner"
+          assert {Path(e["file"]).name for e in manifest["materials"]} == expected
+          for filename in sorted(expected):
+              with Image.open(root / filename) as im:
+                  assert im.format == "PNG", filename
+                  assert im.size == (512, 512), (filename, im.size)
+                  assert im.mode in ("RGB", "L"), (filename, im.mode)
+          print("PASS: all 419 upstream texture owners have one 512x512 PNG.")
+          PY
+      - name: Run material quality checks and create preview sheet
+        run: python tools/validate_material_quality.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: Gielinor-Realism-HD-weekly-audit-pack
+          path: |
+            pack.properties
+            licenses.txt
+            docs/private-test-install-windows.md
+            materials/*.png
+            materials/manifest.json
+            qa/material-contact-sheet.jpg
+          if-no-files-found: error
+          retention-days: 30
