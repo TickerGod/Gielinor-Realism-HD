@@ -169,6 +169,21 @@ def generate(name: str, category: str, role: str = "color") -> Image.Image:
             rgb -= fissures[...,None]*np.array([23,18,13])
             ridges = np.maximum(0, np.sin(grain_phase*.62 + medium*.5)-.58)
             rgb += ridges[...,None]*np.array([3.2,2.6,1.5])
+            if "stonepine" in n:
+                # Stonepine bark is plate-like and scaly, not a smooth set of
+                # narrow parallel grooves. Build long, broken vertical plates
+                # from periodic fields so both axes still wrap seamlessly.
+                plate_phase = 2*np.pi*x*8/SIZE + .62*np.sin(2*np.pi*y*3/SIZE + medium*1.05) + .28*broad
+                plate_wave = np.sin(plate_phase)
+                plate_fissures = np.clip((.17-np.abs(plate_wave))*4.2,0,1)
+                plate_fissures *= np.clip(.58 + .22*medium + .12*fine,0,1)
+                plate_lift = np.maximum(0,np.sin(plate_phase + .72 + .18*fine)-.70)
+                rgb -= plate_fissures[...,None]*np.array([18.0,14.0,10.0])
+                rgb += plate_lift[...,None]*np.array([4.0,3.0,1.8])
+                # Fine vertical fibers sit inside each plate, not across the
+                # dark seams, to preserve a readable bark scale at game distance.
+                plate_fiber = np.sin(2*np.pi*x*43/SIZE + medium*.55 + .18*broad)
+                rgb += (plate_fiber*np.clip(1.0-plate_fissures,0,1))[...,None]*np.array([1.0,.72,.42])
         else:
             # Wrapped knot rings stay seamless at every texture edge.
             knot_mask = np.zeros((SIZE,SIZE),dtype=np.float32)
